@@ -1,5 +1,5 @@
 {
-  "_leia": "IDs no RetroAchievements dos jogos (e subsets) em caça. A ordem aqui é a ordem dos painéis no site. Depois de adicionar um ID, rode o workflow Atualizar Central (ou espere a rodada diária).",
+  "_leia": "IDs no RetroAchievements dos jogos (e subsets) em caça. A ordem aqui é a ordem dos painéis no site. Salvar este arquivo já dispara o workflow Atualizar Central, que baixa os dados e publica o site.",
   "jogos": [
     2738,
     2772,
