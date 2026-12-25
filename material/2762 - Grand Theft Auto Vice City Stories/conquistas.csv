@@ -9,7 +9,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336209,You Stupid Gorilla,"Finish Turn on, Tune in, Bug out",3,progression,2023-08-25 05:56:54,782,7331,8
 336210,You passed stupid and kept on going,Finish Where it Hurts Most,10,progression,2023-08-28 01:03:03,703,7331,9
 336211,Family Is What Matters,Finish Light My Pyre,10,progression,2023-09-01 03:16:32,646,7331,10
-336212,"I Love You Man, Like a Son, or a Dog",Finish Havana Good Time,10,progression,2023-08-25 02:42:24,1034,7331,11
+336212,"I Love You Man, Like a Son, or a Dog",Finish Havana Good Time,10,progression,2023-08-25 02:42:24,1035,7331,11
 336213,"What's Popping, Partner?",Finish The Bum Deal,10,progression,2023-08-25 03:45:22,975,7331,12
 336214,Too Much Love in the Air,Finish Kill Phil: Part 2,10,progression,2023-08-26 07:00:48,720,7331,13
 336215,"Once You've Been With Reni, Nothing Compares",Finish In the Air Tonight,5,progression,2023-08-28 02:52:54,667,7331,14
@@ -48,7 +48,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336237,We Built This City,Own all 30 empire sites,25,,2023-08-26 06:43:42,570,7331,62
 336238,Ultimate Badass,Complete 15 jobs on the Protection Racket business,5,,2023-08-24 08:23:06,731,7331,63
 336239,Crim Reaper,Complete 15 jobs on the Loan Shark business,5,,2023-08-24 07:45:10,721,7331,64
-336240,Mack Daddy,Complete 15 jobs on the Prostitution business,5,,2023-08-27 12:34:15,752,7331,65
+336240,Mack Daddy,Complete 15 jobs on the Prostitution business,5,,2023-08-27 12:34:15,753,7331,65
 336241,Smack Daddy,Complete 6 jobs on the Drugs business,5,,2023-08-27 13:45:01,510,7331,66
 336242,Pirate Captain,Complete 6 jobs on the Smuggling business,5,missable,2023-09-30 01:10:51,469,7331,67
 336243,Heist Meister,Complete 6 jobs on the Robbery business,5,missable,2023-08-27 22:21:26,451,7331,68
@@ -142,7 +142,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,341,7331,163
 336375,'Cause That's My Fun Day,Get a FP/PP Black Quad from 'When Funday Comes',5,missable,2026-11-30 04:40:55,333,7331,164
 336376,Should Have Run When You Could,Get an H Bobcat after finishing 'Takin' Out the White-Trash',5,missable,2026-11-30 05:07:31,348,7331,165
-336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1051,7331,166
+336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1052,7331,166
 336378,That Ain't Workin',Get a FP Cream Pony from 'Money for Nothing',1,missable,2023-08-24 07:04:50,381,7331,167
 336379,That's the Way You Do It,Get a PP Light Blue Pony after finishing 'Money for Nothing',3,missable,2023-08-24 07:14:32,406,7331,168
 336380,Ebony and White Cream,Get a White Comet after finishing 'Leap and Bound',2,missable,2023-08-25 03:37:54,472,7331,169
@@ -162,7 +162,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336271,'Cause I Wonder Where You Are,Find the Easter Egg #7,1,,2023-09-30 01:45:34,348,7331,184
 336272,And I Wonder What You Do,Find the Easter Egg #8,1,,2023-09-30 01:49:20,316,7331,185
 336273,But Let Me Start by Saying,Find the Easter Egg #9,1,,2023-09-30 01:52:44,327,7331,186
-336274,I Found You,Find the Easter Egg #10,1,,2023-08-23 03:58:26,837,7331,187
+336274,I Found You,Find the Easter Egg #10,1,,2023-08-23 03:58:26,838,7331,187
 336275,And You Too,Find the Easter Egg #11,1,,2023-08-23 00:43:21,407,7331,188
 336276,But Not You,Find the 'Nothing Here' message,1,,2023-09-30 01:25:59,361,7331,189
 336277,"I Can Phil It, Collin in the Air Tonight",You saved Phil Collins! Now pay your entrance and enjoy the concert,1,,2023-09-06 03:42:14,420,7331,190
