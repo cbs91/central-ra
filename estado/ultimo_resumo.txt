@@ -1,12 +1,7 @@
 === RESUMO ===
 Jogos que mudaram:
-- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 22 -> 26 de 195 (faltam 169)
-- Grand Theft Auto: San Andreas: 191 -> 192 de 261 (faltam 69)
-Conquistas novas (5), horário UTC:
-- 2026-12-25 05:26:07 · Grand Theft Auto: San Andreas · There are no Easter Eggs up here. Go away (1 pts)
-- 2026-12-25 05:33:32 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Baggage Box (5 pts)
-- 2026-12-25 05:33:32 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Baggage Box (Open) (5 pts)
-- 2026-12-25 05:33:32 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Farm Plow (5 pts)
-- 2026-12-25 05:33:32 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Tug Stairs (5 pts)
+- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 26 -> 27 de 195 (faltam 168)
+Conquistas novas (1), horário UTC:
+- 2026-12-25 14:59:15 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Stratum (3 pts)
 Nenhum jogo novo.
-Posição no ranking: #13434 de 177683
+Posição no ranking: #13434 de 177712

@@ -77,7 +77,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154434,Flame Thrower,Find a flamethrower and fire it,4,,2022-02-19 23:00:39,317,4685,0
 154435,Shotgun,Find a shotgun and fire it,3,,2022-02-20 23:07:43,133,4685,0
 154436,Molotov Cocktail,Find a molotov cocktail and fire it,3,,2022-02-20 03:10:19,414,4685,0
-154437,Grenade,Find a grenade and throw it,4,,2022-02-20 23:07:42,80,4685,0
+154437,Grenade,Find a grenade and throw it,4,,2022-02-20 23:07:42,81,4685,0
 154438,Rocket Launcher,Find a rocket launcher and fire it,4,,2022-02-20 01:08:59,409,4685,0
 154439,ElectroGun,Find an electrogun and fire it,4,,2022-02-20 23:07:42,94,4685,0
 154440,Extra Lives,Reach 10 Lives,5,,2026-12-02 16:33:22,94,4685,0
@@ -98,8 +98,8 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155140,Bonus E Cleared,Clear the fifith bonus level killing all pedestrians,10,,,53,4685,0
 155141,Bonus F Cleared,Clear the sixth bonus level killing all pedestrians,10,,,42,4685,0
 155143,Bonus G Cleared,Kill at least 90 targets on the seventh bonus level,10,,2026-12-06 10:06:18,47,4685,0
-155144,Bonus H Cleared,Kill at least 90 targets on the eighth bonus level,10,,,38,4685,0
-155145,Bonus I Cleared,Kill at least 90 targets on the ninth bonus level,10,,2026-12-15 20:35:49,37,4685,0
+155144,Bonus H Cleared,Kill at least 90 targets on the eighth bonus level,10,,,39,4685,0
+155145,Bonus I Cleared,Kill at least 90 targets on the ninth bonus level,10,,2026-12-15 20:35:49,38,4685,0
 155148,Back-To-Front Bonus,Drive backwards with wanted level of 4 or more for enough time,5,,2026-12-02 17:05:51,82,4685,0
 155149,Accuracy Bonus,Shoot pedestrian 25 times with bullets or rockets without missing,5,,2026-12-02 15:57:33,155,4685,0
 155150,Car Jacka,Steal 75 Cars in one session without saving,5,,2022-02-20 00:52:00,92,4685,0
