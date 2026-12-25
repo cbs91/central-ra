@@ -225,3 +225,4 @@ details.mc-grupo[open] > summary { margin-bottom: 10px; }
 .rc th.ord-desc::after{content:" ▼";color:var(--rc-acc)}
 .rk-paineis{display:contents}
 @media(max-width:600px){.rc-top h1{font-size:clamp(20px,7.6vw,34px)!important;overflow-wrap:anywhere}}
+.pc-stats .rc-card{container-type:inline-size}.pc-stats .rc-card .big{font-size:clamp(18px,16cqi,32px)!important;white-space:nowrap}
