@@ -10,6 +10,7 @@ Painel de caça de conquistas do `cassiobs91`, atualizado sozinho todo dia pelo 
 | Material da curadoria (`conquistas.csv`, `comentarios.txt`) | `material/` | mesmo workflow, só para jogos novos |
 | Curadoria dos painéis | `curadoria/<id>.json` | Antigravity (PC), ou Gemini + editor do GitHub |
 | Validação da curadoria | `scripts/validar_curadoria.py` | workflow *Validar curadoria*, em todo PR |
+| Resumo em texto, para uma IA comentar | `docs/resumo.html` | mesmo workflow |
 | Site | `docs/` | workflow *Publicar site*, no fim de cada coleta |
 
 ## Configuração (uma vez)

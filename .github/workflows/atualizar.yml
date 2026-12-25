@@ -3,6 +3,7 @@ name: Atualizar Central
 on:
   schedule:
     - cron: "47 2 * * *"   # todo dia às 23h47 em Brasília (02h47 UTC)
+    - cron: "23 10 * * *"  # reserva às 7h23: o GitHub às vezes atrasa ou pula um agendamento
   workflow_dispatch:
     inputs:
       comentarios:
@@ -14,6 +15,7 @@ on:
     paths:
       - "caca.json"
       - "curadoria/**"
+      - "scripts/**"
 
 permissions:
   contents: write
@@ -52,11 +54,14 @@ jobs:
       - name: Montar painéis do site
         run: python scripts/montar_site.py
 
+      - name: Resumo em texto (para IA comentar)
+        run: python scripts/gerar_resumo.py
+
       - name: Salvar no repositório
         run: |
           git config user.name "central-ra[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data estado material
+          git add docs/data docs/resumo.html estado material
           if git diff --cached --quiet; then
             echo "Nada mudou."
             exit 0
