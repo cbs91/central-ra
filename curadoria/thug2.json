@@ -1,0 +1,1048 @@
+{
+  "id": "thug2",
+  "titulo": "Tony Hawk's Underground 2",
+  "console": "PlayStation 2",
+  "sets": [
+    19804
+  ],
+  "nomes_sets": {
+    "19804": "Jogo base"
+  },
+  "grupos": [
+    "Antes de tudo",
+    "Story Mode · cidades",
+    "Story Mode · zerar e pontos",
+    "Story Mode · stats",
+    "Classic Mode",
+    "Segredos das fases",
+    "Interações",
+    "Desafios de habilidade",
+    "Parques prontos (Create-a-Goal)",
+    "Gaps por fase"
+  ],
+  "truques": "**Gaps por último:** fechar todos os gaps do jogo libera cheats e trava conquistas.\n**Confira o RA conectado** antes de zerar: conquista de zerar perdida pode exigir save novo.\n**Trials:** pedem os 7 objetivos do stat num combo só; salve antes e recarregue.\n**Free Skate:** várias interações só dispararam nele (ou no High Score Run), não no Classic.\n**Triangle** só abre pelo Classic Mode.",
+  "alertas": [],
+  "avisos": [
+    {
+      "t": "⚠ Não feche todos os gaps ainda",
+      "d": "Isso libera cheats e trava as conquistas no save. Deixe o último Tour pro final de tudo.",
+      "some_com": 263682
+    }
+  ],
+  "checklists": {
+    "263682": [
+      {
+        "h": "Tours de fase (deixe um por último)"
+      },
+      {
+        "l": "Training Tour",
+        "a": [
+          263676
+        ]
+      },
+      {
+        "l": "Boston Tour",
+        "a": [
+          263668
+        ]
+      },
+      {
+        "l": "Barcelona Tour",
+        "a": [
+          263669
+        ]
+      },
+      {
+        "l": "Berlin Tour",
+        "a": [
+          263670
+        ]
+      },
+      {
+        "l": "Australia Tour",
+        "a": [
+          263671
+        ]
+      },
+      {
+        "l": "New Orleans Tour",
+        "a": [
+          263672
+        ]
+      },
+      {
+        "l": "Skatopia Tour",
+        "a": [
+          263673
+        ]
+      },
+      {
+        "l": "Pro Skater Tour",
+        "a": [
+          263674
+        ]
+      },
+      {
+        "l": "The Triangle Tour",
+        "a": [
+          263675
+        ]
+      },
+      {
+        "l": "School Tour",
+        "a": [
+          263677
+        ]
+      },
+      {
+        "l": "Philadelphia Tour",
+        "a": [
+          263678
+        ]
+      },
+      {
+        "l": "Downhill Jam Tour",
+        "a": [
+          263679
+        ]
+      },
+      {
+        "l": "Los Angeles Tour",
+        "a": [
+          263667
+        ]
+      },
+      {
+        "l": "Canada Tour",
+        "a": [
+          263680
+        ]
+      },
+      {
+        "l": "Airport Tour",
+        "a": [
+          263681
+        ]
+      }
+    ]
+  },
+  "checklist_principal": 263682,
+  "conquistas": [
+    {
+      "id": 263951,
+      "t": "Warning!",
+      "g": 0,
+      "tip": "**Não complete todos os gaps do jogo antes de terminar todo o resto.** Fechar todos libera os cheats, e aí as conquistas travam naquele save. Deixe um Tour por último."
+    },
+    {
+      "id": 262250,
+      "t": "Blood, Sweat & Tears",
+      "g": 1
+    },
+    {
+      "id": 262252,
+      "t": "The First American",
+      "g": 1
+    },
+    {
+      "id": 262253,
+      "t": "Vanilla Gorilla",
+      "g": 1
+    },
+    {
+      "id": 262255,
+      "t": "Nice Catch, Dumbass",
+      "g": 1
+    },
+    {
+      "id": 262256,
+      "t": "The Destruction of Boston",
+      "g": 1
+    },
+    {
+      "id": 262257,
+      "t": "Torero",
+      "g": 1
+    },
+    {
+      "id": 262258,
+      "t": "Hurricane Steve",
+      "g": 1
+    },
+    {
+      "id": 262260,
+      "t": "Rookie Swap",
+      "g": 1
+    },
+    {
+      "id": 262261,
+      "t": "The Destruction of Barcelona",
+      "g": 1
+    },
+    {
+      "id": 262262,
+      "t": "Abstract Artist",
+      "g": 1
+    },
+    {
+      "id": 262263,
+      "t": "Wheels of Fury",
+      "g": 1
+    },
+    {
+      "id": 262265,
+      "t": "Rad to the Mizzax",
+      "g": 1
+    },
+    {
+      "id": 262266,
+      "t": "The Destruction of Berlin",
+      "g": 1
+    },
+    {
+      "id": 262267,
+      "t": "Happy Hour",
+      "g": 1
+    },
+    {
+      "id": 262268,
+      "t": "Pipe Frame Flashback",
+      "g": 1
+    },
+    {
+      "id": 262271,
+      "t": "Seeing Double",
+      "g": 1
+    },
+    {
+      "id": 262272,
+      "t": "The Destruction of Australia",
+      "g": 1
+    },
+    {
+      "id": 262273,
+      "t": "Fou Du Roi",
+      "g": 1
+    },
+    {
+      "id": 262274,
+      "t": "Bootleg Jigsaw",
+      "g": 1
+    },
+    {
+      "id": 262277,
+      "t": "The Equalizer",
+      "g": 1
+    },
+    {
+      "id": 262278,
+      "t": "The Destruction of New Orleans",
+      "g": 1,
+      "tip": "Se não conseguir a 'Girls Gone Crazy Parade', suba no veículo do Jester antes de jogar os colares."
+    },
+    {
+      "id": 262279,
+      "t": "Shecks",
+      "g": 1
+    },
+    {
+      "id": 262280,
+      "t": "R.P.G. (Rocket Propelled Gorilla)",
+      "g": 1
+    },
+    {
+      "id": 262282,
+      "t": "The Destruction of Skatopia",
+      "g": 1,
+      "tip": "**Mountain Top Manual:** troque pro Bigfoot, suba o morro, comece o manual e segure **L1+R1**. Ele não sai do skate, então o medidor não derruba."
+    },
+    {
+      "id": 262283,
+      "t": "Get Shrek'd",
+      "g": 2
+    },
+    {
+      "id": 262284,
+      "t": "Master Hand's Reject Cousin",
+      "g": 2,
+      "tip": "A conquista depende da liberação do personagem. Se falhar (queda do RA), quem resolveu teve que refazer num save novo. Confira se está conectado."
+    },
+    {
+      "id": 262285,
+      "t": "Last Man Standing",
+      "g": 2,
+      "tip": "Cada dificuldade libera um personagem diferente. Se cair a conexão e o personagem já estiver liberado, não dispara de novo: precisa de save novo. Confira o RA antes do final."
+    },
+    {
+      "id": 262286,
+      "t": "Trade Offer: Polygons ↔ Nostalgia",
+      "g": 2
+    },
+    {
+      "id": 262287,
+      "t": "Underground Flex",
+      "g": 2,
+      "tip": "Confira se o RA está conectado antes de fechar os pontos."
+    },
+    {
+      "id": 262559,
+      "t": "Air Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://m.youtube.com/watch?v=DP4n5Ljmnh4)\nComeçar na piscina do meio facilita."
+    },
+    {
+      "id": 262560,
+      "t": "Master of Air",
+      "g": 3,
+      "tip": "Na área do inferno (fase Pro Skater), spine pro poço central, focus, revert e faça o Indy 900 girando no QP oposto."
+    },
+    {
+      "id": 262561,
+      "t": "Spin Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://m.youtube.com/watch?v=_9MVLmMVv6k)"
+    },
+    {
+      "id": 262562,
+      "t": "Master of Spin",
+      "g": 3,
+      "tip": "Poço central do inferno (Pro Skater): grabs de um lado e do outro, repetindo."
+    },
+    {
+      "id": 262563,
+      "t": "Lip Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://m.youtube.com/watch?v=PHIvPoMiDXM)"
+    },
+    {
+      "id": 262564,
+      "t": "Master of Lip",
+      "g": 3,
+      "tip": "**BS Boneless lip:** suba o QP e segure direita + grind. Pra repetir, troque de lip e volte com grab-flip."
+    },
+    {
+      "id": 262565,
+      "t": "Ollie Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://m.youtube.com/watch?v=UIwE2z34PCo) e use focus.\nAs transições do metrô de Boston ajudam nas tarefas de 20 pés."
+    },
+    {
+      "id": 262566,
+      "t": "Master of Ollie",
+      "g": 3
+    },
+    {
+      "id": 262567,
+      "t": "Run Trial",
+      "g": 3,
+      "tip": "Pode ser feito no Easy. Timing apertado: pule assim que terminar o tag."
+    },
+    {
+      "id": 262568,
+      "t": "Master of Run",
+      "g": 3,
+      "tip": "Os 7 arremessos podem ser na mesma pessoa."
+    },
+    {
+      "id": 262569,
+      "t": "Speed Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://m.youtube.com/watch?v=QrTKQ9C157s)"
+    },
+    {
+      "id": 262570,
+      "t": "Wanna See Some Real Speed?",
+      "g": 3,
+      "tip": "Área do inferno (Pro Skater) ou o cemitério de New Orleans: combos longos de grind e lip."
+    },
+    {
+      "id": 262571,
+      "t": "Master of Speed",
+      "g": 3
+    },
+    {
+      "id": 262572,
+      "t": "Flip Trial",
+      "g": 3,
+      "tip": "Comece pelos telhados de Boston."
+    },
+    {
+      "id": 262573,
+      "t": "Master of Flip",
+      "g": 3,
+      "tip": "Mesmo esquema do Master of Spin, com flips."
+    },
+    {
+      "id": 262574,
+      "t": "Switch Trial",
+      "g": 3,
+      "tip": "[▶ Vídeo](https://www.youtube.com/watch?v=ClOpD39VZvE)"
+    },
+    {
+      "id": 262575,
+      "t": "Master of Switch",
+      "g": 3,
+      "tip": "O que conta é o **multiplicador x100**: varie as manobras. A área do inferno é a mais indicada."
+    },
+    {
+      "id": 262576,
+      "t": "Rail Trial",
+      "g": 3,
+      "tip": "Natas Spin só conta quando a barra de equilíbrio aparece. Em Boston, destrua os bloqueios perto do hospital, salve, e use o hidrante + o rail."
+    },
+    {
+      "id": 262577,
+      "t": "Master of Rail",
+      "g": 3,
+      "tip": "Natas 5x: os postes azuis de Barcelona. Rail de 25 s: o círculo de boias de Barcelona."
+    },
+    {
+      "id": 262578,
+      "t": "Manual Trial",
+      "g": 3,
+      "tip": "Salve antes: se errar, é só carregar pra resetar os objetivos."
+    },
+    {
+      "id": 262579,
+      "t": "Master of Manual",
+      "g": 3
+    },
+    {
+      "id": 262580,
+      "t": "Rookie of the Year",
+      "g": 3,
+      "tip": "Leia os cards dos 10 stats. Teve relato de stat não disparar, então confira cada um."
+    },
+    {
+      "id": 261849,
+      "t": "Old Skool Barcelona",
+      "g": 4
+    },
+    {
+      "id": 261850,
+      "t": "Barcelona MAX",
+      "g": 4
+    },
+    {
+      "id": 261851,
+      "t": "Shrimp on the Bombie",
+      "g": 4
+    },
+    {
+      "id": 261852,
+      "t": "Old Skool Australia",
+      "g": 4
+    },
+    {
+      "id": 261853,
+      "t": "Australia MAX",
+      "g": 4
+    },
+    {
+      "id": 261854,
+      "t": "Old Skool Skatopia",
+      "g": 4
+    },
+    {
+      "id": 261855,
+      "t": "Skatopia MAX",
+      "g": 4
+    },
+    {
+      "id": 261856,
+      "t": "Tear Down This Wall",
+      "g": 4
+    },
+    {
+      "id": 261857,
+      "t": "Old Skool Berlin",
+      "g": 4
+    },
+    {
+      "id": 261858,
+      "t": "Berlin MAX",
+      "g": 4
+    },
+    {
+      "id": 261859,
+      "t": "Knowledge on the Go",
+      "g": 4
+    },
+    {
+      "id": 261860,
+      "t": "Old Skool Airport",
+      "g": 4
+    },
+    {
+      "id": 261861,
+      "t": "Airport MAX",
+      "g": 4
+    },
+    {
+      "id": 261862,
+      "t": "Old Skool School",
+      "g": 4
+    },
+    {
+      "id": 261863,
+      "t": "School MAX",
+      "g": 4
+    },
+    {
+      "id": 261864,
+      "t": "Supersonic",
+      "g": 4
+    },
+    {
+      "id": 261865,
+      "t": "Old Skool Downhill Jam",
+      "g": 4
+    },
+    {
+      "id": 261866,
+      "t": "Downhill Jam MAX",
+      "g": 4
+    },
+    {
+      "id": 261867,
+      "t": "Work Hard, Play Hard",
+      "g": 4
+    },
+    {
+      "id": 261868,
+      "t": "Old Skool New Orleans",
+      "g": 4
+    },
+    {
+      "id": 261869,
+      "t": "New Orleans MAX",
+      "g": 4
+    },
+    {
+      "id": 261870,
+      "t": "Old Skool Training",
+      "g": 4
+    },
+    {
+      "id": 261871,
+      "t": "Training MAX",
+      "g": 4
+    },
+    {
+      "id": 261872,
+      "t": "Radical Revolution",
+      "g": 4
+    },
+    {
+      "id": 261873,
+      "t": "Old Skool Boston",
+      "g": 4
+    },
+    {
+      "id": 261874,
+      "t": "Boston MAX",
+      "g": 4
+    },
+    {
+      "id": 261875,
+      "t": "Eh, I'm Walkin' Here!",
+      "g": 4
+    },
+    {
+      "id": 261876,
+      "t": "Old Skool Canada",
+      "g": 4
+    },
+    {
+      "id": 261877,
+      "t": "Canada MAX",
+      "g": 4,
+      "tip": "No stat dos fios altos, dá pra descer do skate, se pendurar e subir na mão."
+    },
+    {
+      "id": 261878,
+      "t": "Old Skool Philadelphia",
+      "g": 4
+    },
+    {
+      "id": 261879,
+      "t": "Philadelphia MAX",
+      "g": 4
+    },
+    {
+      "id": 261880,
+      "t": "Home of the Rich and Famous",
+      "g": 4
+    },
+    {
+      "id": 261881,
+      "t": "Old Skool Los Angeles",
+      "g": 4
+    },
+    {
+      "id": 261882,
+      "t": "Los Angeles MAX",
+      "g": 4
+    },
+    {
+      "id": 261883,
+      "t": "Devil's Triangle",
+      "g": 4
+    },
+    {
+      "id": 261884,
+      "t": "Old Skool Triangle",
+      "g": 4,
+      "tip": "A pontuação Sick sai usando a mesma linha das letras COMBO."
+    },
+    {
+      "id": 261885,
+      "t": "The Triangle MAX",
+      "g": 4
+    },
+    {
+      "id": 261886,
+      "t": "Take Me to Your Leader",
+      "g": 4,
+      "tip": "Não precisa dos pontos de stat."
+    },
+    {
+      "id": 261887,
+      "t": "Space Monkey Junkie",
+      "g": 4
+    },
+    {
+      "id": 261888,
+      "t": "What's in Your Head?",
+      "g": 4
+    },
+    {
+      "id": 261893,
+      "t": "Classic Flex",
+      "g": 4
+    },
+    {
+      "id": 262254,
+      "t": "Fire in the Hole",
+      "g": 5
+    },
+    {
+      "id": 262259,
+      "t": "Caged Rage",
+      "g": 5
+    },
+    {
+      "id": 262264,
+      "t": "Off the Rails",
+      "g": 5,
+      "tip": "Suba na borda do prédio amarelo, vá até a esquerda e grinde o rail amarelo que liga ao trem."
+    },
+    {
+      "id": 262269,
+      "t": "Killer Kenny",
+      "g": 5
+    },
+    {
+      "id": 262270,
+      "t": "Skate and Destroy",
+      "g": 5
+    },
+    {
+      "id": 262275,
+      "t": "Creature From the Deep",
+      "g": 5
+    },
+    {
+      "id": 262276,
+      "t": "Divine Light",
+      "g": 5
+    },
+    {
+      "id": 262281,
+      "t": "Sick Sasquatch",
+      "g": 5
+    },
+    {
+      "id": 262288,
+      "t": "Origins",
+      "g": 5,
+      "tip": "Na sala verde dos aliens meditando, dê sticker slap nos dois botões vermelhos."
+    },
+    {
+      "id": 262289,
+      "t": "Disturbing the Peace",
+      "g": 5,
+      "tip": "No templo, Natas Spin nos dois pinos que seguram as cordas da pedra."
+    },
+    {
+      "id": 262290,
+      "t": "Land Down Under",
+      "g": 5,
+      "tip": "Grafite os 5 totens de macaco (3 dentro, 2 fora do templo)."
+    },
+    {
+      "id": 262291,
+      "t": "Ruins of Reprieve",
+      "g": 5,
+      "tip": "Lip nos dois ossos ao lado da estátua satânica, depois sticker slap nos dois botões dos pilares."
+    },
+    {
+      "id": 262251,
+      "t": "Fear the Force",
+      "g": 5,
+      "tip": "Grinde o míssil do lado esquerdo do helicóptero quebrado. Triangle só abre pelo Classic Mode."
+    },
+    {
+      "id": 263864,
+      "t": "Feel the Power!",
+      "g": 6
+    },
+    {
+      "id": 263868,
+      "t": "Soul of Boston",
+      "g": 6
+    },
+    {
+      "id": 263873,
+      "t": "Armed and Dangerous",
+      "g": 6
+    },
+    {
+      "id": 263872,
+      "t": "What's the Tea?",
+      "g": 6
+    },
+    {
+      "id": 263874,
+      "t": "Poo Cocktail Supreme",
+      "g": 6
+    },
+    {
+      "id": 263867,
+      "t": "Public Transit",
+      "g": 6
+    },
+    {
+      "id": 263866,
+      "t": "Feel the Beat",
+      "g": 6,
+      "tip": "Faça o 'Tagger Skillz' com o grafiteiro pra abrir a Galerie e fale com o DJ."
+    },
+    {
+      "id": 263869,
+      "t": "Soul of Berlin",
+      "g": 6,
+      "tip": "Perto da escada onde troca pro Paulie."
+    },
+    {
+      "id": 263860,
+      "t": "Put a Sock in It",
+      "g": 6,
+      "tip": "O barco fica atrás do cemitério: fique em cima dele. Se não disparar no Classic, use Free Skate."
+    },
+    {
+      "id": 263870,
+      "t": "Soul of New Orleans",
+      "g": 6
+    },
+    {
+      "id": 263865,
+      "t": "Dance With the Devil",
+      "g": 6
+    },
+    {
+      "id": 263871,
+      "t": "Tetrad Tremor",
+      "g": 6,
+      "tip": "Grinde os rails em volta da igreja. Faça em Free Skate."
+    },
+    {
+      "id": 263859,
+      "t": "Oh No, I Don't Wanna Die!",
+      "g": 6,
+      "tip": "Ramp Kid no fim do mapa, perto da alavanca do half pipe escondido. Use Free Skate."
+    },
+    {
+      "id": 263875,
+      "t": "Get Out of Me Swamp!",
+      "g": 6
+    },
+    {
+      "id": 263879,
+      "t": "Rain Dance",
+      "g": 7,
+      "tip": "Não recarregue a cada erro: treine a rota. Uma que funcionou: desça o morro da direita, vá à direita embaixo, boneless no QP de trás em ângulo e, após o 3º sprinkler, pule à esquerda pros do bowl."
+    },
+    {
+      "id": 263933,
+      "t": "Unlimited Powerrr!!!",
+      "g": 7,
+      "tip": "Depois que o míssil do helicóptero abrir o buraco, entre e faça o special no rail."
+    },
+    {
+      "id": 263897,
+      "t": "Tribute to the King",
+      "g": 7,
+      "tip": "Comece já em cima do ledge, a pé, e vá de boneless.\n[▶ Vídeo](https://www.youtube.com/watch?v=vSsdV5Q2dAM)"
+    },
+    {
+      "id": 263931,
+      "t": "You Spin Me Round",
+      "g": 7,
+      "tip": "Free Skate no **Easy** faz muita diferença. Pegue carona num carro (skitch) pra ganhar velocidade."
+    },
+    {
+      "id": 263932,
+      "t": "Vicarious Vertigo",
+      "g": 7
+    },
+    {
+      "id": 263898,
+      "t": "Whoa Dude!",
+      "g": 7,
+      "tip": "Teve quem só conseguiu no Classic ou no High Score Run, não no Free Skate. Canada tem duas pedras."
+    },
+    {
+      "id": 263950,
+      "t": "High Score Heaven",
+      "g": 7,
+      "tip": "Boas fases: Berlin, Barcelona, Canada ou Training no Easy."
+    },
+    {
+      "id": 263828,
+      "t": "Owned Iced Out",
+      "g": 8,
+      "tip": "Não entre por 'Create a Park'. Vá em Create Modes > Create a Goal > Play Current Goals e escolha o mapa com martelo. Vale pra todos os parques."
+    },
+    {
+      "id": 263829,
+      "t": "Iced Out Tour",
+      "g": 8
+    },
+    {
+      "id": 263830,
+      "t": "Owned False Pigs.",
+      "g": 8,
+      "tip": "'Golden!' pede os dois manuais e também o gap Golden."
+    },
+    {
+      "id": 263831,
+      "t": "False Pigs. Tour",
+      "g": 8,
+      "tip": "[▶ Gap hard-to-find](https://www.youtube.com/watch?v=Pa04xmnu8-I)"
+    },
+    {
+      "id": 263832,
+      "t": "Owned Park of Doom 8",
+      "g": 8,
+      "tip": "No objetivo da mesa, use manual normal, não nose manual."
+    },
+    {
+      "id": 263833,
+      "t": "Park of Doom 8 Tour",
+      "g": 8,
+      "tip": "Pede 15 de 16: o 'No Skill' de 700 pontos parece impossível."
+    },
+    {
+      "id": 263834,
+      "t": "Owned Sik Park",
+      "g": 8
+    },
+    {
+      "id": 263835,
+      "t": "Sik Park Tour",
+      "g": 8,
+      "tip": "Pede 7 gaps: o segundo 'Wall Boost Launch' parece inalcançável."
+    },
+    {
+      "id": 263836,
+      "t": "Owned England",
+      "g": 8,
+      "tip": "Hidden WMD: pule o poço à esquerda da entrada."
+    },
+    {
+      "id": 263837,
+      "t": "England Tour",
+      "g": 8,
+      "tip": "[▶ Vídeo dos gaps](https://youtube.com/watch?v=MGUSsJ3WAyY)"
+    },
+    {
+      "id": 263838,
+      "t": "Owned No Idea",
+      "g": 8,
+      "tip": "Na corrida de checkpoints, use L1+R1 pra voltar ao skate em vez de flip."
+    },
+    {
+      "id": 263839,
+      "t": "Owned CTF Showdown",
+      "g": 8,
+      "tip": "Jogue no Easy."
+    },
+    {
+      "id": 263840,
+      "t": "CTF Showdown Tour",
+      "g": 8
+    },
+    {
+      "id": 263841,
+      "t": "Owned Swamp-tastic",
+      "g": 8
+    },
+    {
+      "id": 263842,
+      "t": "Swamp-tastic Tour",
+      "g": 8
+    },
+    {
+      "id": 263843,
+      "t": "Burnin' Rubber Tour",
+      "g": 8
+    },
+    {
+      "id": 263844,
+      "t": "Owned Montana",
+      "g": 8
+    },
+    {
+      "id": 263845,
+      "t": "Owned Daytoner XBLR",
+      "g": 8
+    },
+    {
+      "id": 263846,
+      "t": "CTF Facing Tour",
+      "g": 8,
+      "tip": "É um gap a pé, na rampa atrás de você no spawn.\n[▶ Vídeo](https://www.youtube.com/watch?v=fk5DoAlpu88)"
+    },
+    {
+      "id": 263847,
+      "t": "Owned D00d Land",
+      "g": 8
+    },
+    {
+      "id": 263848,
+      "t": "D00d Land Tour",
+      "g": 8
+    },
+    {
+      "id": 263849,
+      "t": "Owned Slacka Land 2",
+      "g": 8
+    },
+    {
+      "id": 263850,
+      "t": "Owned Fun Towers",
+      "g": 8,
+      "tip": "'Skate Tricks' é a pior: desça do skate entre as manobras e segure o combo no half pipe."
+    },
+    {
+      "id": 263851,
+      "t": "Fun Towers Tour",
+      "g": 8
+    },
+    {
+      "id": 263852,
+      "t": "Owned Da Hizzy",
+      "g": 8
+    },
+    {
+      "id": 263853,
+      "t": "Da Hizzy Tour",
+      "g": 8
+    },
+    {
+      "id": 263854,
+      "t": "Owned Ji Land 4",
+      "g": 8
+    },
+    {
+      "id": 263855,
+      "t": "Ji Land 4 Tour",
+      "g": 8,
+      "tip": "'Sick Grind!': comece ollie no banco branco até o primeiro banco de madeira.\n[▶ Vídeo](https://www.youtube.com/watch?v=7-Vh3Z1XkQY)"
+    },
+    {
+      "id": 263676,
+      "t": "Training Tour",
+      "g": 9
+    },
+    {
+      "id": 263668,
+      "t": "Boston Tour",
+      "g": 9,
+      "tip": "Chatos: Yellow Pipe Climb, Riboff 2 Church e Boston By Wire."
+    },
+    {
+      "id": 263669,
+      "t": "Barcelona Tour",
+      "g": 9
+    },
+    {
+      "id": 263670,
+      "t": "Berlin Tour",
+      "g": 9
+    },
+    {
+      "id": 263671,
+      "t": "Australia Tour",
+      "g": 9,
+      "tip": "O gap 'peace off' só funciona depois de começar os pro goals."
+    },
+    {
+      "id": 263672,
+      "t": "New Orleans Tour",
+      "g": 9
+    },
+    {
+      "id": 263673,
+      "t": "Skatopia Tour",
+      "g": 9
+    },
+    {
+      "id": 263674,
+      "t": "Pro Skater Tour",
+      "g": 9
+    },
+    {
+      "id": 263675,
+      "t": "The Triangle Tour",
+      "g": 9
+    },
+    {
+      "id": 263677,
+      "t": "School Tour",
+      "g": 9
+    },
+    {
+      "id": 263678,
+      "t": "Philadelphia Tour",
+      "g": 9
+    },
+    {
+      "id": 263679,
+      "t": "Downhill Jam Tour",
+      "g": 9
+    },
+    {
+      "id": 263667,
+      "t": "Los Angeles Tour",
+      "g": 9
+    },
+    {
+      "id": 263680,
+      "t": "Canada Tour",
+      "g": 9
+    },
+    {
+      "id": 263681,
+      "t": "Airport Tour",
+      "g": 9
+    },
+    {
+      "id": 263682,
+      "t": "[Post-Game] World Destruction Tour",
+      "g": 9,
+      "tip": "**É a última de todas.** Fechar todos os gaps libera cheats."
+    }
+  ]
+}

@@ -1,0 +1,1184 @@
+Grand Theft Auto: San Andreas [Subset - Master Save] - comentarios do RetroAchievements - jogo 37786
+
+======================================================================
+All's Fare (25 pts) - id 572688
+Complete 50 Taxi fares before clearing the first story mission.
+3 comentario(s)
+
+- (2026-08-17) does this mean 50 consecutive fares within a single mission or not?
+- (2026-08-21) Thankfully not. I got out of the cab to get a chili dog at 43 fares not remembering it would cancel the mission
+- (2026-08-21) Thanks, man
+
+======================================================================
+Out of the Fire (25 pts) - id 572689
+Complete all 12 Firefighter levels before clearing the first story mission.
+2 comentario(s)
+
+- (2026-01-11) https://youtu.be/pCAy6mXYxHo?t=94
+- (2026-01-17) The multiset update *does* work. Excellent. The fact that I only saw the base achievements pop up in PCSX2 threw me off.
+
+======================================================================
+Medical Prodigy (25 pts) - id 572690
+Complete all 12 Paramedic levels before clearing the first story mission.
+16 comentario(s)
+
+- (2026-01-16) This one is gonna be hard, no more angel pine, but im sure it is doable
+- (2026-01-19) Do it in Montgomery
+- (2026-01-20) Montgomery is the way ..... but make sure you eat before you start.... *sigh*
+- (2026-01-20) Thanks for the tips
+- (2026-01-20) For quality of life: punch the doors off before you start
+- (2026-01-21) I just did it in central LS first try, very doable
+- (2026-01-31) I went through absolute hell with this. Lost in LS on about level 9 as the guy was in a narrow alley and wouldnt get in quick enough.
+
+
+
+Went to Montgomery being much a smaller place and got up to level 11, wasnt paying attention coming back from Dillimore and drove straight into the river, game over. If it couldnt get any worse I did the exact same thing on my next run on level 12 thinking I could cut a corner....
+
+
+
+Then I died running out of health on level 9 or 10 before finally getting it.
+
+
+
+ It's not hard, just a test of patience and concentration. A single mistake ruined me twice, on the same section.
+- (2026-02-01) I would avoid the hospital in East Los Santos and just do it at the All Saints General Hospital in West Los Santos or at the clinic in Montgomery
+- (2026-02-04) Doing this in montgomery is easy, go for the furthest patients first, they give tons of time for you to be able to pick up other people afterwards.
+- (2026-05-26) Pode ter sido por sorte do RNG, mas não tive problemas para completar em Los Santos. Os NPCs apareciam sempre em grupos próximos. Um grupo perto do aeroporto, outro próximo do hospital e outro na área dos Vagos. A maior dificuldade em Los Santos é dirigir o melhor possível para evitar que ela exploda, diferente das missões de Taxi, não dá para restaurar a ambulância. 
+
+It might have been due to RNG luck, but I had no problems completing it in Los Santos. The NPCs always appeared in nearby groups. One group near the airport, another near the hospital, and another in the Vagos area. The biggest difficulty in Los Santos is driving as best as possible to prevent it from exploding; unlike Taxi missions, you can't restore the ambulance.
+- (2026-05-30) Did in Montgomery, wasn't even challenging just incredibly boring lol. I drove relatively well but still crashed a bit and always had big amount of time left.
+
+The weird thing is while doing the Taxi one, I constantly had to repair the car because I kept crashing but with the Ambulance I didn't had this issue. Car didn't even get white smoke on it, don't know why.
+- (2026-08-23) ^The answer is because your ambulance gets healed every time you pick up a patient and drop them off at the hospital, since you can't repair special vehicles in Pay'n'Spray. Same applies to Firetruck and Police vehicles. It also kinda applies to the pimp mobile but instead it gets healed when you start the mission.
+- (2026-08-23) If you want to spice things up a little, you can try flipping your ambulance on the side (by either rocking the car or driving over some elevated driveways/ledges/etc) and waiting just long enough for the patients to get out and free up the seats. They will still count as pick up patients so be careful to not run them over. Very useful as it saves the drive back to the hospital and saves crucial time.
+- (2026-08-24) Very easy to do when starting the mission from southwest Los Santos... But it also took ~30 minutes.
+- (2026-08-30) +1 for Montgomery. Though it might be a good idea to spend a bit of time at the vending machine first to build up your fat reserves.
+- (2026-09-18) i finished it
+
+======================================================================
+Same Old Job (10 pts) - id 572691
+Complete all 10 Pimping levels before clearing the first story mission.
+1 comentario(s)
+
+- (2026-11-03) this achievement is bugged or something? i just did the pimping side mission and it didnt unlock
+
+======================================================================
+Police Protection (50 pts) - id 572692
+Complete 12 Vigilante levels before clearing the first story mission.
+22 comentario(s)
+
+- (2026-01-13) if you don't have Barbara's ranger you will have hard time getting this
+- (2026-01-14) A very easy achievement if you picked up two miniguns in Las Venturas.
+- (2026-01-14) And you also need to establish a relationship with Katie to avoid losing all your weapons.
+- (2026-01-17) Take a police motorcycle, go to the el corona safehouse, start the mission, go in the house, and in the closet to change clothes, repeat
+- (2026-01-17) Sorry, dont change clothes, just exit the room and go back in
+- (2026-01-18) Barbara's Ranger does make this a lot easier, but you'll need to get used to driving and aiming out the window.  Get's a lot more complicated when the police begin ramming into you too.
+- (2026-01-21) I just raw-dogged this using a police motorcycle and the MP5 you get at the Jefferson Motel roof. If anyone else is doing this challenge, a Youtuber named Rhetam did his own run of the Master Save challenge. It's a useful reference guide on what to expect.
+- (2026-01-22) You can complete it without Barbara"s car if you:
+
+1. Have MP5 Hitman level with around 2500 ammo
+
+2. Have Max. Bike skill (using a police motorcycle)
+
+3. Reduce wanted level to 1 or 0 star
+
+4. Use Vending Machines and Body Armor to increase your health and armor.
+
+5. Try to hit the car fuel tank while chasing
+- (2026-01-31) this is still hard af even with the all proof ranger, they do not give you much time
+- (2026-01-31) Did this with the police bike, around 1,500 SMG rounds from the Doherty Garage (extra just incase and switched weapon with MP5) and had around 15 of the heat seeking rocket launcher rounds from inbetween the 2 tanks at the edge of San Fierro Airport. Do it in Los Santos and pull up a map of bribe stars if you need to, you get plenty of time. If you get a small amount of time with level 1 just quit and restart vigilante.
+- (2026-02-01) Whoever from Rockstar came up with this, fuck you over and over and over ,and some more.
+
+
+
+ This is the worst thing I've ever done on this site. I spent hours upon hours attempting this utter cancer and popped a gasket when getting fucked twice on Level 12.
+
+
+
+I'm not blaming the set dev  as its not their fault at all but this is absolutely vile and completely disgusting and I will never play the game again just for this alone.
+- (2026-02-04) The method @blink182 suggested works, very epic
+- (2026-02-14) blink 182's greatest hit right here on this board
+- (2026-02-14) the interior glitch really works - i guess that's why there are folks with 1000+ missions on the leaderboard - but it's inconsistent. Make shure you wait a few seconds on the bike while the enemies spawn in new missions. The Corona safe house is a great location because you can go between 2 interiors in few seconds, and have a garage in case you need it.
+- (2026-02-17) The biggest problem with this achievement is the tedious task of collecting MP5 ammo! I have 1040 ammo, but I ended up falling for the glitch, and from what I've seen it's not consistent and you waste more time than collecting 2000 ammo and completing the mission... the glitch works in nightclubs when leaving and entering, or in CJ's house. This police achievement is easy for me, I think I shouldn't have wasted time with the glitch ANYWAY...
+- (2026-03-09) I used blink182's method. I just kept going in and out of the dressing room. Go back to the motorcycle when there are 20 seconds left. 
+
+This is my video: https://www.youtube.com/watch?v=aWFefncKwCQ
+
+
+
+Have fun!
+- (2026-04-25) Pickup minigun four time in Las-Venturas + Complete Paramedic side-mission + Have armor. Use Paint Spray to throw off the cops (use any passing car).
+There's more than enough time, so drink soda from the soda machines when you're low on health.
+I was rushing through it so I died a few times, but in the end it only took me 3 tries.
+- (2026-05-18) To avoid "breaking" the glitch (where the targets wont die even if you do everything like stated before) wait on the bike, once you get to the next level, as long as it says "suspects last seen in vicinity of...". if you stay on the bike at least for the duration of that text on the bottom you should be fine.
+
+another trick, i used fast forward once i was going in and out of the closet room, you can speed up with 400% no problem (or even more when you feel comfortable enough) and hold the stick down, cj will always turn around and use the door immediatly again. once the timer hit 29 seconds or so i went back for the bike. (IN the mission it doesnt seem to matter for how long you stay on the bike, its only a problem once you go from e.g. level 6 to 7)
+- (2026-07-20) Did it this way without any glitches back in January and wanted to share if anyone is still having issues. https://www.youtube.com/watch?v=pudzEvP8Fbs (starts at 3:06:30) Just do the photo collectables in San Fierro first to get your smg ammo unlocked at the Doherty Garage first to make sure you have enough, and date Katie and Barbara to make sure you don't lose your ammo if you die or get busted. Would also recommend grabbing the heat seeking rockets between the tanks at San Fierro Airport.
+- (2026-07-22) If you want to complete this achievement using the police bike, use the SMG and make sure to reach Hitman level with it first. I farmed 5k ammo, spent 600 to level up to Hitman, and used 1,500 for the Vigilante missions, so around 3,500 ammo should be more than enough.
+
+When you reach the last 3 levels, enemy shotguns will deal a lot of damage. If you lose your body armor or are low on health, go grab the armor behind Sweet's house and drink from the soda vending machines. Also, don't forget to pick up the Police Bribes (stars) around the map to lower your wanted level. The cops will shoot at you if you have 2 stars or more, and you don't want to lose health needlessly if you're attempting it this way.
+
+Here is a video of me completing the last 3 levels:
+↓↓↓
+https://youtu.be/Alq4mwXI_jk?is=FmnAPcPIawBEyz4A
+- (2026-08-19) @Bulpy it's a placebo solution, doesn't matter how long you stay on the bike after starting a new level, there is still a chance the target(s) won't die right away. Your best bet is shuffling between safehouse interior, wardrobe interior and going outside (or driving away from the safehouse for a bit) so that the game would respawn the targets closer to you.
+- (2026-11-07) yeah Police bike + 2500 SMG is the Strat, but also I recommend starting vigilante in eastside of Los Santos ideally in Willowfield or Grovestreet. Mainly because it reduces the chances of having the spawns going outside of Los Santos.
+
+======================================================================
+Neighborhood Courier (10 pts) - id 572693
+Complete Roboi's Food Mart's courier mission before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+Seismic Delivery (25 pts) - id 572694
+Complete Hippy Shopper's courier mission before clearing the first story mission.
+11 comentario(s)
+
+- (2026-01-11) I thought this would be easier than the burger shot one once I actually got started, because it's a better bike right? nope :)
+
+
+
+the way I got to this in the first place was by taking the parachute from the LS tower and stealing a dodo, then flying just outside the main map border while gaining height, and gliding all the way down right next to the bike. get at least max health, some armor, and high bike skill of course.
+
+
+
+the strategy is essentially the same as hunted down, but you have to respect the dense, hilly environment while making your rounds. cops have a lot more places to build up speed and will drive faster overall because your bike is faster. they also have an advantage in surprise attacks as the hills and buildings can obscure them. the same goes for roadblocks, which seem to spawn a lot more frequently in SF.
+
+
+
+you'll probably have to repair the bike at spray shops once or twice, but the good news is that there's one on each end of the city, usually not too far out of the way from your drops. overall, if you were able to do hunted down, you can do this as well. good luck.
+- (2026-01-11) not that hard at all when you drive slow and never cut the lights so fast slow down and if you hear and police car chasing you full stop so they don't drop you from the bike 
+
+bike skills is really important here !
+- (2026-01-11) also i highly suggest to have Katie as girlfriend so when you die or fail you can return fast and spawn in SF
+- (2026-01-11) i'm pretty sure katie's respawn benefit doesn't apply if you haven't unlocked SF. i've died there plenty of times and it didn't work, but i still keep my weapons since i have a save with all girlfriends on the memory card.
+- (2026-01-14) some areas in SF if you died there you will spawn in LS 
+
+it doesn't work if you get busted by police only work if you die and i just farmed gun skills by dying many times and spawn next to her house
+- (2026-02-01) stressful but managed this first try, i remember having suprisingly little trouble in the base set version of this challenge too. they give you plenty of time just take it easy and focus on dodging the roadblocks, and don't be shy about visiting the pay n sprays if you're nearby, even if you don't necessarily need a fix
+- (2026-02-18) One very strange thing I noticed in this challenge is that the police seem much more annoying than usual compared to Las Venturas. Even when you're going from one point to another, the fighter jets relentlessly chase you with missiles, forcing you to make risky maneuvers. Another interesting point is that, depending on your attempt, there are many obstacles nearby, or simply more police than usual trying to take you down... Anyway, I think I've been a bit unlucky in my last attempts, with too many police getting in the way! Anyway, with patience you can do it, I'll manage it another time. Good luck to you who are going to try.
+- (2026-05-23) just pressed R3 and canceled the mission because i wanted to look backwards.... i was almost done with it too.... unbind R3 guys. the keybinds in this game aged like milk.
+- (2026-05-24) took me another 6 tries or so because once you are unlucky, you are unlucky. on the last round on the last ring, they shot my rear wheel and i almost got busted like 5 times because the thing wouldnt accelerate. i somehow managed the biggest clutch ever and got to the pay n spray.
+- (2026-08-06) I was doing this one when i just spotted a group of ballas in SF, bug or rare found? XD
+- (2026-09-07) fucking game decides to crash when i finish it and die....
+
+======================================================================
+Running from the Heat (25 pts) - id 572695
+Complete Burger Shot's courier mission before clearing the first story mission.
+3 comentario(s)
+
+- (2026-01-11) "hunted down" encore
+- (2026-07-12) This achievement also appears in main set but with different name. I think it should not be in main set.
+- (2026-07-26) Easier than San fierro
+
+======================================================================
+Easy Rider (5 pts) - id 572696
+Complete the BMX Challenge before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+Dry Diving (10 pts) - id 572697
+Complete the NRG-500 Challenge before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+The Hardest Climb (25 pts) - id 572698
+Beat all 3 routes in the Chiliad Challenge before clearing the first story mission.
+9 comentario(s)
+
+- (2026-01-19) I recommend to brake with RB, not square
+- (2026-01-22) 1. Get Sniper Rifle.
+
+2. Casually cycle to the end.
+
+3. Hop off bike.
+
+4. Snipe oppenents.
+
+5. ????
+
+6. Cross finish line and win.
+- (2026-02-14) What an absolute jank mess. It's not the hard but the controls are a disaster
+- (2026-05-25) i managed to bug the whole thing. my timer started at 1753min WTF i cant move, the opponents just took off lol. what a mess...
+- (2026-05-25) lost all my oyster progress because of this stupid bug.... wow.... here we go again....
+- (2026-05-25) i was at 49/50 oysters, i didnt wanna pick the last one, so i could progress the gfs more efficiently when moving on to main set. RIP me
+- (2026-07-08) Gyakon advice is nice, it's a better way to control the bike
+Also is harder to get to the top of Mount Chilliad than doing this, the last one the police blasted the 2 other guys and made me cheese it
+- (2026-08-14) здесь сложность добраться до миссии с учётом того что они стартуют с 7 до 18, а чтобы добраться без происшествий (или с минимумом оных) - потребуется какое-то время.
+- (2026-10-27) Mountain bike controls terrible, but it's not that hard. Trust the other comment and don't bother using square to brake.
+
+======================================================================
+Stock Car Driver (10 pts) - id 572699
+Get 1st place in 8-Track before clearing the first story mission.
+2 comentario(s)
+
+- (2026-05-26) São muitas voltas, não se desespere no início. Os carros colidem muito e são pouco resistentes, então tente conseguir o máximo de colocações fazendo curvas fechadas e depois dirija com muita calma. Não se estresse caso a CPU tente realizar a manobra PIT, dá tempo de recuperar. 
+
+There are many laps, don't panic at the beginning. The cars collide a lot and are not very durable, so try to get the highest positions by taking tight turns and then drive very calmly. Don't get stressed if the CPU tries to perform the PIT maneuver, there is time to recover.
+- (2026-09-05) idk if its just me, but the game loves to crash on that race.. already happened twice
+
+======================================================================
+Murder on Wheels (10 pts) - id 572700
+Complete the Blood Bowl before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+Stunt Rider (10 pts) - id 572701
+Get a score of 26 in Kickstart before clearing the first story mission.
+1 comentario(s)
+
+- (2026-02-19) unintentionally, but intentionally, 57 points, the first time.
+
+======================================================================
+Taking the Gold Medal Home (10 pts) - id 572702
+Get 1st place in Dirt Track before clearing the first story mission.
+1 comentario(s)
+
+- (2026-01-17) Stadium in Blackfield, Mondays and Wednesdays
+
+======================================================================
+Getting Up (25 pts) - id 572703
+Spray all 100 Tags before clearing the first story mission.
+7 comentario(s)
+
+- (2026-02-17) follow a map and somehow missed two tags. Then i followed the map again, still one missing. Then i realized that i didn't go all the way trough one of these tags. Now i have to respray each one of them to find out the missing one.....
+- (2026-04-11) @roldo I have this same problem, did you manage to solve it (find the tag)?
+- (2026-05-12) If I complete the tags and save, will there be a conflict when I reach the story mission, or will I be able to complete the mission normally?
+- (2026-08-17) https://www.youtube.com/watch?v=YoAlipVW1tQ
+- (2026-08-19) If you missed something and don't know what exactly: make a save, convert your memory card to a folder (can be done through PCSX2 itself), find the folder with San Andreas saves (should be named something like [SLOT NUMBER] [MISSION NAME].b) and upload your most recent save to gtasnp.com. It'll show what you're missing on the collectibles map.
+- (2026-09-05) https://www.gta-sanandreas.com/guides/tagsmap/map.php
+- (2026-10-09) it could be worse, like 100 tiny pigeons
+
+======================================================================
+War Zone Photographer (50 pts) - id 572704
+Take all 50 Snapshots before clearing the first story mission.
+7 comentario(s)
+
+- (2026-01-11) i highly highly highly suggest to first have Katie as girlfriend if you didn't you will have to get back from LS to SF all the way and wasting time 
+
+
+
+here is video for quickest https://www.youtube.com/watch?v=QXbfo6ulz8A
+- (2026-01-26) I strongly recommend doing this after getting Barbara's All Proof Ranger stored in Doherty's Garege, take snapshots then bring back the Ranger to LS for the other Achievement
+- (2026-01-31) i had the same thought as doing this with the all proof ranger but don't bother, it's way too easy to get owned by just one shotgun cop or get distracted and get busted after getting run over and have to reload and redo everything
+- (2026-01-31) also the car is not flip proof, it will still explode if flipped
+- (2026-04-23) I've covered wars, you know.
+- (2026-09-05) https://www.gta-sanandreas.com/guides/snapshotsmap/map.php
+- (2026-11-09) Get Katie and Barbra as GF and focus on getting on NRG-500 or any motorcycle ASAP
+As soon as you hop into the bike the enemy accuracy is significantly reduced even when you get off the bike. This will make your life so much easier to navigate around and take photos.
+
+Also don't forget to use your horn to stun the cops if they get too close to busting you.
+I also find shooting the cops helps with crowd control so don't skip on that, get M4 and SMG and use it when you are getting overwhelmed.
+
+======================================================================
+Feeling Lucky Yet? (50 pts) - id 572705
+Collect all 50 Horseshoes before clearing the first story mission.
+16 comentario(s)
+
+- (2026-01-13) well do ya, punk?
+
+
+
+i'm not sure if this is the best way, but i was able to get most of them on a BMX using the superjump (shoot immediately after jumping), although 4 of them didn't seem possible that way so i skydived to each one over 4 runs.
+
+these were the two at come-a-lot, the one on the billboard, and the one on top of the emerald isle.
+- (2026-01-13) i did it with Seasparrow much easier you can find it near the airport next to the military base
+- (2026-01-13) huh... i'm surprised at the hydra's inaccuracy and the seasparrow's durability. over all 50 though? i'm not sure, but it would be more convenient for the troublesome 4.
+- (2026-01-15) The amount of times i died doing this shit...ridiculous.
+- (2026-01-16) Can i do this without getting wanted stars?
+- (2026-01-16) You can't. 
+
+You can go around LV using a plane or a boat without getting 4 stars to reach the seasparrow above the abandoned airstrip but that's about it.
+- (2026-01-18) OK there are at least 43 horseshoes than can be obtained on foot, I recommed to use a bike cause accelerates quickly and is less likely for cops to pop your tires.
+
+You have to get the rest skydiving:
+
+-Get the parachute from the tallest building in LS
+
+-Save near LS airport (consider it a checkpoint)
+
+-Steal the Shamal and fly as high as you can (don't worry about the incoming missiles)
+
+-Drop ODST style, be aware that the parachute makes you fall diagonal
+
+-Rinse and repite
+
+I recommend to use webs like mapgenie.io cause it tracks your progress fitting your current walkthrough
+
+Good luck
+- (2026-02-01) and here's me thinking oysters was gonna be the tedious part of the collectathon, i forgot how obnoxious some of these locations are. bmx seems to be the easier route, seasparrow is too big and it takes forever to take off leaving you way more vunerable
+- (2026-02-15) Hold jump button on bmx and wait until carl is done getting ready to jump->release jump button->shoot smg right when you see carl start moving up
+- (2026-05-24) there is a glitch to get into area 69 and out of it, but idk if the jetpack spawns or if it has a mission spawn condition. i will try it out and report back later
+- (2026-05-25) dont bother my attempt, i just went ahead and glitched into area 69, there is no jetpack yet, its a mission trigger... this would have made things so much easier...
+- (2026-05-25) finally got it done. this was really annoying. dont try anything fancy, collect the horseshoes doable with ground vehicles first and then get the water heli up north for the unreachable horseshoes. for the last horseshoe which is most likely gonna be the billboard one, dont try to drop directly on it, you can land the heli on top of the billboard on the 2 billboards that make a V shape. get out and fall inbetween the billboards, you cannot fall through the bar/grid. make your way around and collect it that way. i have fallen 2 times because i tried to drop directly on the horseshoe.
+- (2026-07-05) The shamal in the LS airport gives you a parachute automatically so you don't need one from the LS tower. Another tip I'd give to people is to use mapgenie's full map view of the horseshoes since it has pictures so you can quickly see what's on a rooftop or not. Fly over with a Shamal and skydive onto any rooftop one then drop down and drive around collecting ground ones. One tip I didn't see here though which saved me at least a half dozen trips is to drive to the LV airport towards the back and grab the leviathan helicopter. Fly it low and get to any rooftop horseshoes you still need. The hydras don't spawn often and when they do they very often miss due to the density of the city, but it can also tank at least 1 missile. With the heli I could consistently collect 3+ more per trip which was a massive time save.
+- (2026-08-05) This is likely the toughest collectible challenge in the game, so preparation is key.
+
+-Max out your health and armor
+-Get a pilot license so you always have a parachute
+
+When dealing with a 4-star wanted level, your main survival strategy is speed and staying topped up on health and armor. After landing, securing a reliable vehicle is essential.
+
+The airport will be your best ally. It offers two easy armor pickups and consistent plane spawns
+
+I strongly recommend completing the Kickstart challenge in the LV stadium to unlock the Dune. It has excellent acceleration and handling, but more importantly, it’s heavy and durable. The Dune can easily ram SWAT vehicles while staying stable, and it helped me collect 3+ horseshoes on the west side of Las Venturas.
+
+Another solid option is the PCJ-600 at the abandoned airport. If it doesn’t spawn immediately, leave the area and come back - there’s a high chance it will appear.
+- (2026-09-05) https://www.gta-sanandreas.com/guides/horseshoesmap/map.php
+- (2026-09-08) easier than i expected... only anoying part was having to go back everytime to the airport to get another plane for a parachute jump, even though i havent missed any jump
+
+@paliashuk 's tip for the dune helps alot for the land ones
+
+also just a reminder, aways prioritize bikes, since the cop's aim goes down whenever you use a bike and goes up when you pick any other vehicle
+
+======================================================================
+Contents Under Water (50 pts) - id 572706
+Collect all 50 Oysters before clearing the first story mission.
+4 comentario(s)
+
+- (2026-01-16) Can i do this without getting wanted stars?
+- (2026-01-24) No you can't.
+- (2026-02-05) You can actually get almost all of them without any wanted stars. As long as you're swimming in the water (without a boat) and don't touch the ground, you can swim around the entire map without getting a star. Only a few oysters require you to get out of the water.
+- (2026-09-05) https://www.gta-sanandreas.com/guides/oystersmap/map.php
+
+======================================================================
+1337 H4x0r (50 pts) - id 572707
+Achieve 13.37% progress before clearing the first story mission.
+4 comentario(s)
+
+- (2026-01-11) This is the last achievement you will get
+- (2026-01-12) Not necessarily, because things like stunt jumps, girlfriends and maxing out stats don't affect your completion percentage.
+- (2026-01-25) This will probably help
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2349623340
+- (2026-01-25) I literally link the original version of this guide in the forum OP.
+
+======================================================================
+On-Call Nursing (5 pts) - id 572708
+Get Katie as a girlfriend before clearing the first story mission.
+5 comentario(s)
+
+- (2026-05-02) Note once you start dating Katie, if you die in SF, you will spawn at her house, with an immediate 4 stars. This is handy when going for the snapshots, and annoying when you want to leave
+- (2026-08-25) Requires 50 appeal points to start dating. Separate from sex appeal value, the formula is 1 x sex appeal% +- 0.5 x muscle and/or 0.5 x fat (depending on preferred body type).
+
+In case of Katie, her preferred body type is Fit, so for every muscle value above 40% you will get bonus points to your appeal points, and points will be deducted for every muscle value below 40%. Fat only matters to her if you have more than 50%, then you'll get points deduction.
+
+Of course, if you have high enough sex appeal, you can tank points deduction due to low muscle/high fat. It's all just a minmaxing game.
+- (2026-08-29) how do i trigger her appealing?
+- (2026-11-06) Note, if she gets killed while you are conversating with her just drive far away and get back she will re-spawn
+- (2026-11-07) Also note, if you go to Kate's location on foot it will start and cancel date immediately, while it seems bad it's good because this unlocks Fast Food restaurants before doing the Ryder mission. All restaurants will be accessible but no icon in map. This is super helpful for emergency healing and hunger without relying on vending machine.
+
+======================================================================
+Get Out of Jail Free Card (5 pts) - id 572709
+Get Barbara as a girlfriend before clearing the first story mission.
+1 comentario(s)
+
+- (2026-08-25) Requires 45 appeal points to start dating. Separate from sex appeal value, the formula is 1 x sex appeal% +- 0.5 x muscle and/or 0.5 x fat (depending on preferred body type).
+
+In case of Barbara, her preferred body type is Obese, so for every fat value above 50% you will get bonus points to your appeal points, and points will be deducted for every fat value below 50%. Muscles don't matter to her.
+
+Of course, if you have high enough sex appeal, you can tank points deduction due to low fat. It's all just a minmaxing game.
+
+======================================================================
+Training Montage (5 pts) - id 572711
+Max out your Muscle before clearing the first story mission.
+2 comentario(s)
+
+- (2026-01-17) The beach area has a gym
+- (2026-08-20) Fastest way to get max muscle is: select 20 lbs dumbbells, do 40 reps, quit and run away till you see dumbbells despawn, go back and repeat the whole process. Running away "resets" your fatigue that forces your out of exercising and displays the "You've worked out enough today, come back tomorrow!" message, so this way you don't have to spend time going to the safehouse, saving till next day and going back to the gym, and can get max muscle in about 10 minutes. Source: Mehaniq Gaming on YouTube.
+
+======================================================================
+Keeping up Appearances (5 pts) - id 572712
+Max out your Stamina before clearing the first story mission.
+1 comentario(s)
+
+- (2026-05-23) used fast forward 1000% to get fully fat twice at a vending machine (you can hold triangle) and then went on the ergometer at normal speed. since i already had stamina leveled a little 2 times fat was all it needed.
+
+======================================================================
+Off and on Again (10 pts) - id 572713
+Max out your Sex Appeal before clearing the first story mission.
+7 comentario(s)
+
+- (2026-01-11) if you don't know how to get this 
+
+just go to your house and change your clothes 
+
+take off everything and just wear t-shirt and take it off repeat this until you reach 50%
+
+now get some muscles max out your muscles and go to the house where you start cesar vialpando racing mission you will find car parking there when you get in the car you will get this achievement
+- (2026-01-15) My methods is different, i'm in Santa Maria Safehouse, and using @EEez trick but with removing all clothes with exact repeating like 35-40 changing t-shirt and remove, Then after that repeating just get in any car my sex appeal bump to MAX.
+- (2026-01-22) In my case, after following @EEez, and getting a Blade car, just made this pop-up
+- (2026-03-24) Apparently a cheetah isn't as sexy as a sultan. TIL
+- (2026-06-25) ^This is false, both Cheetah and Sultan grant 50% sex appeal (as do all sports car with the exception of Phoenix). Also note that you can only get up to 50% sex appeal from clothes/tattoos/haircuts, the rest has to be from the cars.
+- (2026-08-22) metodo rapido:
+tuve el marcador en 0 y todas las ostras
+fui a la casa cerca del aeropuerto y cambie mio ropa como 30/40 veces, luego agarre el BLADE que estaba cerca de la casa y listo
+- (2026-10-08) I got into a Stretch that I found close to the beach after getting Sex Appeal to 50% and it popped
+
+======================================================================
+Beating the Trauma (10 pts) - id 572714
+Max out your Lung Capacity before clearing the first story mission.
+3 comentario(s)
+
+- (2026-01-11) Collecting all 100 Oysters maxes this out automatically, so I'd focus on that
+- (2026-02-07) I unintentionally got this trying to max out the flying skill, wasn't paying attention and crash landed in the ocean so I turned on frame skipping trying to get back to land and did this at the same time. Drown yourself when done if youre too far away
+- (2026-08-01) For those not in the know, CJ had a traumatic incident when swimming in the beach as a kid where he somehow got a used and thrown away condom stuck on his face, so he swore off swimming for years.
+
+======================================================================
+Armory Specialist (50 pts) - id 572715
+Reach the skill level of Hitman with all weapons before clearing the first story mission.
+6 comentario(s)
+
+- (2026-01-17) How are you supposed to do this
+- (2026-02-01) shooting tires is a fast way to grind this, it's just a matter of finding the weapon spawns but the wiki has you covered for that with a handy map
+- (2026-02-01) There are many spawn weapons in Los Santos that are good for leveling up: AK-47, SMG, Micro-SMG, 9mm pistol, silenced 9mm pistol, sawed-off shotgun. 
+
+
+
+As “geordie” says, shooting continuously at a tire on a car or motorcycle is a quick way to level up.
+
+
+
+In San Fierro, I always got the shotgun that you get when you collect 50 photos, which always gives you 120 shots, and around the corner I got the Desert Eagle and always leveled it up. It's best to have Katie as your girlfriend, because the good thing is that when you die, you always spawn at Katie's and can continue to get the shotgun and the Desert Eagle and level them up.
+
+
+
+In Las Venturas, I started leveling up the combat shotgun and the M4, which you get as a reward when you collect 50 horseshoes. But first, you need to have a lot of AK-47s from Los Santos and shotgun ammunition that you collected earlier in San Fierro.
+
+
+
+Finally, I leveled up the sawed-off shotgun, because the ammunition is taken over from the previous shotgun, and since you easily have over 1000 shots if you picked up a lot of shotguns in San Fierro, it's easy to level up.
+
+
+
+You should already have both Katie and Barbara at this point, because then your weapons won't be taken away if you get arrested or die.
+
+
+
+That's how I did it, and it went surprisingly quickly.
+- (2026-02-03) The only weapon that you can't  in LS is the combat shotgun.
+- (2026-07-03) https://youtu.be/Q5vLEwhsCCE?si=M6XxVfjK5Gh6oz9j
+- (2026-08-23) You start with poor skill level, or 0 points, and reach hitman skill level after getting 1000 points. You get points for landing shots that deal damage (so the AP Ranger is useless for this). These are not 100% precise numbers but they still help to calculate how much ammo you need to get beforehand to avoid additional grind.
+
+1) Pistol skill is increased by about 0.5 to 1 points per damage shot landed;
+2) Micro SMG (and Tec-9) skill is increased by about 0.5 points per shot;
+3) M4 skill by 2 points per shot;
+4) AK-47 skill by 3 points per shot;
+5) Deagle by 3 points;
+6) Shotgun by about 4 to 9 points;
+7) Combat Shotgun by about 3 to 5 points;
+8) Sawn-off Shotgun by about 3 to 7 points;
+9) SMG by about 1 to 3 points;
+10) Silenced Pistol by 5 points.
+
+======================================================================
+Performance Enhancer (5 pts) - id 572716
+Max out your Cycling Skill before clearing the first story mission.
+1 comentario(s)
+
+- (2026-08-19) Bhoping and/or superjumping while cycling is the fastest way to max this out.
+
+======================================================================
+Reliable Rider (10 pts) - id 572717
+Max out your Bike Skill before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+Well Travelled (25 pts) - id 572718
+Max out your Driving Skill before clearing the first story mission.
+13 comentario(s)
+
+- (2026-01-13) For this achievement, I’d strongly suggest using Los Santos Airport. You don’t have to deal with traffic, and it gives you a nice long road to drive on (don’t worry if it feels like it’s not going up—it just takes a really long time).
+- (2026-01-30) Here's my distance travelled by car stat when I got the achievement: 2,475,920ft
+- (2026-02-11) method i used:
+
+finish Firefighter,paramedic,pimping and taxi should be short of able to partcipate in 8track race
+
+win it 
+
+get yourself hotring car 
+
+go to airport los santos (jump over gate trick)
+
+drive roughly 3 hours or so around
+- (2026-05-26) wow. i have every other cheevo unlocked and only half of the driving bar is full from passively progressing it. this takes forever
+- (2026-05-26) anyways, i took the luggage cart on the airport and put a rubber band around my stick that would also hold A. this was tedious af could have been faster if i actually drove at high speed since that gives you a bonus to the skill, but i just used my time differently instead while CJ was doing small circles on the airport. this stat is waaaaay out of place compared to the others.
+- (2026-07-26) This was very annoying and boring but I just got a Sultan and circled on the LS Airport with 500% emulation speed. Full throttle and handbrake once in each end.
+- (2026-07-28) tip on how driving skill works
+
+driving fast or slow gives you points 500 per second (needs to be fast as tractor top speed to gain points)
+every 300k gives a +driving skill and you need 15m to max it out
+
+i tried stuff like driving wrong side and very fast it doesnt change anything
+
+best way to do it is fast forward and empty space like an airport
+safe to assume the other vehicles work the same way
+- (2026-07-29) using macro you can set X and left/right to make the car to spin in perfect circles making afk farming possible
+- (2026-08-05) Finished this using @Benutzername tip. I filled almost half of the driving skill bar just by doing other things around the map, like firefighter, taxi, and paramedic missions, and did all 100 tags using a car. I filled the rest of the bar using the airport method; the distance I traveled for that was 2,891,351.00 ft. Wow xD
+- (2026-08-17) In general, driving skill gets upgraded by 2% every 10 minutes of driving a car. However, if you're slow driving, it doesn't count, and if you're driving fast, it gets upgraded at a faster rate. Air time also increases the upgrade rate. Saving and loading resets the upgrade timer (applies to every other skill as well).
+- (2026-08-20) Find a forklift, find a car (I used Blade for this as it has a fixed spawn near Verdant Bluffs safehouse), drive both of these to the small ramp-like signs in LS Airport (one of the USJs uses them).
+Now park the forklift between those signs, then drive the car over the sign in such a way that the rear is suspended in the air and the front is on the forklift blades.
+Get into the forklift and raise the blades so that the front of the car is high enough to not touch the ground but low enough to not roll back.
+Now get back in the car and just wait lol. Since the game thinks you're in the air, you will receive driving skill points.
+If it bounces up and down, that's fine, just don't let it slip out. It's basically 99% AFK farm, took me like an hour and a half to get from like 15-20% driving skill to 100% (280% speed since I played on 60 fps but this works on 30 fps as well), 2 hours if you include the testing.
+- (2026-09-04) @SuperBlackWhite can u share a print/video of the setup?
+- (2026-09-05) https://www.youtube.com/watch?v=wSU4dxOoWcw&t=6666s
+
+======================================================================
+Amateur Ace (10 pts) - id 572719
+Max out your Flying Skill before clearing the first story mission.
+7 comentario(s)
+
+- (2026-01-17) https://www.youtube.com/watch?v=ZUvzFIUbDVA
+- (2026-02-06) ultra boring
+- (2026-02-18) macros to afk #1 Cross toggled ON + #2 Left Stick Right or Left>26% pressure>every 200 frames. Fly high then enable it
+- (2026-07-18) This can take about 1 to 2 hours.
+I used the Shamal from the Los Santos airport, the one near the end on the right. I kept flying over Los Santos at an altitude below the clouds, close to the buildings.
+
+A 30-minute video I recorded just in case you want to see how long it takes for the Flying skill bar to increase:
+
+↓↓↓
+https://youtu.be/IcGroE1BDQo?is=Kwpoeqw2Ogtq8l-W
+- (2026-08-06) So for this one here's a tip:
+
+- Get the shamal on LS airpot
+- Fly towards to the gta sa "infinite" sea
+- Set your macro button to keep pressing "X" button
+- Make sure to adjust your plane in the in the air so that your plane doesn't go down and fall into the water.
+- And ta-da, let your plan fly alone while the flying skill bar starts fill from every few minutes
+- (2026-08-18) I wouldn't recommend heading out to the infinite ocean and flying around waiting for the bar to fill up. When I did that, my Flying skill bar went up extremely slowly. But when I stuck to flying right over Los Santos below the clouds, it leveled up considerably faster. Since I did everything manually without macros, I noticed a clear, distinct difference—flying over the infinite ocean was a crawl, while staying over Los Santos was much faster.
+- (2026-08-25) Los Santos before completing the first story mission?
+
+======================================================================
+House Regular (5 pts) - id 572720
+Max out your Gambling Skill before clearing the first story mission.
+9 comentario(s)
+
+- (2026-01-28) How do you do this? Every time I enter the casino I just get constantly shot - the guards appear to endlessly spawn
+- (2026-01-28) caligula's the cops don't seem to care once you're on the casino floor
+- (2026-01-31) my caligulas cops did care, I got shredded lol
+- (2026-02-08) I think that only 1 game is available each time you visit a casino. It's 1% every 50k you bet.
+- (2026-05-25) very soon you can wager up to 10k, once you can do that just hit a BJ table and fast forward emulator at 1000% and just keep spamming X to stick with your hand. you dont have to care about winning and this will get you to max in no time.
+- (2026-07-29) If you don't wanna lose too much money. This video could do you a favor
+
+https://youtu.be/X-N7l2pAh1M?si=m4C-PWU_x6EorGPT
+- (2026-09-01) How do you complete this? for me is literally impossible cause' the guards and the police don't stop bother
+- (2026-09-02) Ok, so what i do is the next thing. First of all, you need to go to Caligula's Casino (in my case worked going first for a airplane in LS, its optional if you want to go there in parachute or parking the airplane outside of the casino or even in the roof). And then, if there are polices shooting you inside, don't shoot them, you need to go faster as possible in the first table you can gambling (100 dollars). Only in that way the police gonna stop shooting you and you can complete this achievement easy (can be complete the blackjack achievement using the same trick)
+- (2026-11-16) You can also just play video poker and bet 50k everytime instead of having to look for a table that you can play at with 0% skill.
+
+======================================================================
+Real Estate Trust Fund (10 pts) - id 572722
+Buy all properties that are available in the beginning of the game before clearing the first story mission.
+0 comentario(s)
+
+
+======================================================================
+Nice Run (50 pts) - id 572723
+Find all 70 Unique Jumps and do all 69 possible ones before clearing the first story mission.
+16 comentario(s)
+
+- (2026-01-12) it seems the impossible one is that SF one where you jump off the scaffolding and into the water, you get invisi-walled almost immediately
+- (2026-01-12) Jump #69 (camel's toe east) NEEDS the NRG-500, but there's no easy way to get one in or to LV.
+
+
+
+I managed to find this jump (https://www.youtube.com/watch?v=y9E_dEV74Mc) that lets you take one from LS and jump from the northernmost part of red county to just barely make it over. It looks scary in the video, but it's more lenient if you do the leaning speed trick.
+
+
+
+(An FCR-900 might also work and can be found in LV, but you'd have to rely on random spawns.)
+- (2026-01-12) https://youtu.be/C72LVQGtJJc?t=3738
+
+
+
+this is the 70th impossible jump
+- (2026-01-13) i'm at 68 and it feels frustrating ...
+- (2026-01-13) WOW! catalina's jump was the one i was missing
+- (2026-01-30) The Gant Bridge jump in San Fierro is the impossible one, invisible wall.
+- (2026-02-02) that one at the camels toe is so incredibly stupid, the only two vehicles that can make it is the NRG or infernus
+- (2026-02-02) https://youtu.be/3Nv3ybBxt8A?si=Iar5nloywWUgdqu1&t=246 a significantly easier way to getting the NRG to LV, i couldn't get that jump from above to work that video is not helpful at all with positioning
+- (2026-02-03) of course i miss 1 even when following an interactive map, god these are a pain
+- (2026-02-10) I noticed my NRG-500 is slower than in the video. What's causing this? Is it even possible to find Infernus in Las Venturas? 69 jump is a pain, I don’t know why my motorcycle flies very low even at high speeds.
+- (2026-02-11) I figured out the problem, thanks to the guys for the advice in PM. You need to quickly move the stick forward for faster speed, but on the 69th jump, you need to press it in the opposite direction and lift the front wheel slightly before impact with a ladder.
+- (2026-02-22) if you end up missing 1 or 2 upload your save from memory card folder to gtasnp.com and go to collectible map
+- (2026-02-27) I have found all Unique Jumps 70 and done 69 but i don't receive the achievements yet
+- (2026-02-27) The one at camels toe wasnt that bad, got it first go  but I had more issues with the one west of katies house and some of the airport ones, the game's shitty draw distance can make some of these a problem
+- (2026-05-26) i followed joshimuz gta marathon video and still managed to miss 2 even though he didnt lol. luckily i was using the mapgenie and i knew which ones. i lost a lot of time when i thought the ramp under the intersection were 2 individual unique jumps....
+- (2026-09-03) laughed at the pic
+
+======================================================================
+Long Shot (2 pts) - id 572724
+Bet on the horse with the lowest odds and win at Inside Track Betting before clearing the first story mission.
+14 comentario(s)
+
+- (2026-01-15) That took like half an hour!!....and I need to do it again for a mil!!
+- (2026-01-30) LOL 2nd attempt and ive never even done this before. Which only means I will spend hours upon hours trying to get the royal flush when I attempt it
+- (2026-02-06) First try shockingly
+- (2026-02-10) i got it on my first try with some cheesy pausebuffering
+- (2026-02-13) terceira vez obrigado deus
+- (2026-02-22) High-stakes bet, won on the first try...
+
+
+
+https://drive.google.com/file/d/15l4gXl6fb2TBWP6Ok0uqJJq3EgArTyIC/view?usp=drivesdk
+
+
+
+https://drive.google.com/file/d/1_LWmGhp1UgwoU019jkAf_1iJ9lG-AAHZ/view?usp=drivesdk
+- (2026-05-02) First try
+- (2026-06-15) wow during my OG set playthru this took me like a hour but i just hit this on the 2nd try and hit another right after im the best gambler
+- (2026-06-26) When your horse is in first place, spam the pause button and it will be harder for the rest to chatch yours, this works really well on pc, on ps2 it's harder but it's doable, first try
+- (2026-08-31) Chocolate Starfish, my 1st try GOAT!
+- (2026-09-05) 1st try
+- (2026-09-27) FIRST TRY TOO!
+
+https://drive.google.com/file/d/1RTuIF6mbOeHp0eQEoWRxaVxywJPex3fq/view?usp=sharing
+- (2026-09-29) iih rapaziada, cassinagem no Brasil está proibida kakakakkak
+Consegui na terceira tentativa
+- (2026-10-08) First try what a rush
+
+======================================================================
+What Happens in Venturas... (3 pts) - id 572725
+Win a hand of Blackjack before clearing the first story mission.
+3 comentario(s)
+
+- (2026-02-06) Genuinely how do I even get close to the casino without getting shot? Do I take the airplane at the airport and fly to the roof?
+- (2026-02-06) @TvNerd3452 yeah, but you can land the plane in front of the caligulas and run inside
+
+then head straight to the bj tables, once you start the blackjack the cops won't shoot anymore
+- (2026-02-07) ooh good idea. thaank you
+
+======================================================================
+Preparing for the Future (25 pts) - id 572726
+Store a Patriot in the garage at the El Corona Safe House before clearing the first story mission.
+8 comentario(s)
+
+- (2026-01-11) Firefighter mission play until you find one
+- (2026-01-18) Confirmed this is a viable method.  Got it on Firefighter Level 1.  Best to do it on the East Beach section, as the cars are usually on a straight strip, so it's easy to cycle back an dforth.
+- (2026-01-19) If you don't want to rely on RNG you can use the method for getting the Barbara car, stealing the Patriot at Easter Basin
+
+https://youtu.be/dUI8rtdH1G8?list=PLnFYuYwRteIM2yQv1nDmK3BL6vLZ2cSY3&t=715
+- (2026-07-17) This should be 5 or 10 points, because with the Firefighter method its very fast and no difficulty
+- (2026-08-23) The actual safehouse you need to park this at is Verdant Bluffs, because there is no El Corona safehouse.
+- (2026-09-16) Got it on Firefighter Level 2, around El Corona. I was dumbfounded, haha!
+- (2026-10-18) what's this chevo "preparing for", anyway?
+- (2026-11-11) can confirm firefighter method is quickest and easiest, took me like 6 attempts just start and check burning vehicle if not patriot quit mission and restart. try not to accidentally blowup the patriot by cancelling the mission before putting the fire out :D
+
+======================================================================
+Early Millionaire (5 pts) - id 572710
+Accumulate $1,000,000 before clearing the first story mission.
+1 comentario(s)
+
+- (2026-01-16) I would just use firefighter submission since it's easier and more guaranteed than the horse betting method
+
+======================================================================
+Snatch and Run (10 pts) - id 572721
+Steal a total worth of $10,000 in Burglary missions before clearing the first story mission.
+3 comentario(s)
+
+- (2026-02-22) Luckily, I found a resurgence of the infinite TV in the second house invasion. It was easy.
+
+
+
+https://drive.google.com/file/d/1wE83G_EujC4lFpMhqNSnB7z_LuLveGkA/view?usp=drivesdk
+- (2026-10-05) if you're looking for a quick route to do this in one night, you can grab the boxburg, and wait on grove street for the 8pm start time, there should be a good number of houses to run into, and take what rightfully belongs to you
+
+after clearing out grove street, you can drive to playa de seville (the area right next to the drop off zone for burglary missions) and run through those houses as well, and assuming your item spawns are good, or you're able to burgle a large number of houses, you should be able to do this in one night
+
+the smaller houses dont really warrant worrying about the stealth mechanic, as you get a 10 second countdown before cops spawn (3 star wanted level), and it resets everytime you exit/enter any home, so you can run in and out quick enough with each item, that cops are never a concern
+- (2026-10-29) If you steal items from house A then go into house B, items at house A will respawn. You can just start this near the drop off garage and alternate between two closest houses. You'll need to steal 23 items (amounts to $10580) to pass the mission.
+
+======================================================================
+The Ultimate Law Enforcer (50 pts) - id 572727
+Steal Barbara's All-Proof Ranger and store it in the garage at the Santa Maria Beach Safe House in one sitting before clearing the first story mission.
+161 comentario(s)
+
+- (2026-01-11) this one really confused me
+- (2026-01-13) Joshimuz - True 100%+ - Episode 18
+
+
+
+https://www.youtube.com/watch?v=dUI8rtdH1G8&list=PLnFYuYwRteIM2yQv1nDmK3BL6vLZ2cSY3&index=18
+- (2026-01-13) Man, i got it first try but you need some planet alignment luck for this one, i had to softcore practice a lot, you need to: Luck so you dont get too many cops to shoot you during the date, luck to spawn barbara, luck so barbare doesnt drives off, luck so you reach doherty garage safely
+- (2026-01-14) If for some unholy reason you mess up driving it back onto land and it gets stuck on the coast like I did, you can swim behind it to very slowly push it back so you can get back in and drive. Might not look like you're pushing it, but it will take irl minutes.
+- (2026-01-14) This really should be put in an exploit showcase subset, or at the very least relocated to the subset designed for taking vehicles to specific garages no?
+
+
+
+The amount of time, RNG and exploits needed for something that gives no game% seems completely out of place here; at the very least you could have mentioned in the description the names of the exploits people would need to learn to pull it off instead of leaving it incredibly vague.
+
+
+
+I see now why people were disabling hardmode for this achi in order to set it all up, honestly I don't blame them.
+- (2026-01-21) Ngl, this should be worth 100p
+- (2026-01-22) Tbh, for me this was fairly easy, got it first try, go and see Joshimuz True100% Episode 18 Video and copy his strat, look closely where he drives when getting of the water, I recommend getting this Ranger, keep it in San Fierro, Save the Game, take the 50 snapshots with it, take the car to LS and do Vigilante. Like a walk in the park.
+- (2026-01-23) Does anyone know if jealous dates happen once all the oysters have been picked?
+- (2026-01-25) Yes, they do
+- (2026-01-26) For those who would rather read than watch a 40min video, but I recommend watching the whole series it's great. 
+
+
+
+The way to get this car takes advantage of the Jealous Girlfriend script. If CJ has 2 or more GFs, there's a chance another GF spawns during a date. The GF is driving her own All-Proof vehicle and you're supposed to not get caught. You might never have seen because if the script doesn't trigger during a date, it will never trigger again so beware of that. 
+
+
+
+Here are some tips In addition to Levenber great advice: 
+
+
+
+Katie can be dated from 12:00 to 00:00. 
+
+
+
+To get the AP Ranger, you need to get caught by Barbara just after driving to Katie's home marker, here's a timestamp of that on Josh's video https://youtu.be/dUI8rtdH1G8?t=366 If you do it wrong, the Ranger will lose its AP properties. Don't let it go out of the camera, as it's quick to despawn after the date. 
+
+It seems she's less likely to spawn on you if you're driving a bit. 
+
+
+
+To drive it back to LS, you'll need to do the undrowning glitch. There's some water missing at the bottom and falling through that part allows CJ to run underwater and stop drowning. Drive the Ranger off into the water, trigger the glitch (timestamp here: https://youtu.be/dUI8rtdH1G8?t=734 ) and wait for the Ranger to go do down to the bottom. Then push it towards that spot where it's missing water and drive it to the Santa Maria Beach Safehouse. 
+
+
+
+Now just need to do that myself, I have Michelle in my save so I have half the normal chance, and I already lost the Ranger once due to a buggy Doherty garage :c 
+
+Try to push the car as far inside as possible.
+- (2026-01-28) This should be rescored to 100 points. This achievement is much more difficult and complex than the other 50-point achievements.
+- (2026-01-29) so i accidentally triggered a date with barbara after getting her and have since saved over that file, did i lock myself out of achieving this? in the video he states that if a jealous girlfriend does't show on a first date she'll never appear again
+- (2026-01-30) this is indeed unobtainable if you happen to trigger a date while having only 1 girlfriend. i almost got this first try but the stupid garage door wouldn't open and the cops killed me, ever since it's been awful luck with roadblocks spawning right in front of me
+- (2026-01-31) This one should be marked as missable as the jealousy events can become permanently disabled if you go on a date while you only have 1 girlfriend. I accidentally walked into Katie's marker before I got Barbara and didn't know about this till afterwards RIP.
+- (2026-01-31) that was hard
+- (2026-02-05) I don't quite understand why you can screw up this achievement by collecting all the oysters? Is it possible to collect the horseshoes without consequences?
+- (2026-02-06) I just tried this and got it back to LS but it didn't unlock after putting it in the beach house... so done with this shit.
+- (2026-02-06) Whoever thought it would be a wonderful idea putting this achievement in has some serious issues. How is this even fun? I managed to do it and the achievement didn't unlock.
+- (2026-02-08) I can't believe I managed to achieve this. It was incredibly difficult to do, so why even bother adding such pain to the site? There was little pleasure in it, and when there's an element of randomness, it's incredibly painful. This achievement once again made me realize that I shouldn't touch the subsets on this site again due to their frustration. Well, at least the reward in the form of this car is funny.
+
+
+
+https://www.youtube.com/watch?v=wf7GdnbCXV4
+
+I highly recommend this video; it was very helpful. At 9:30, it shows a more convenient hole in the texture where you can more easily navigate using the minimap. The texture has a pattern in the shape of the letter "G" and it was easier for me to perform this glitch there.
+
+
+
+I was very emotionally burned out by this, if you are going to take on this subset, study this achievement and think a hundred times whether you need it.
+- (2026-02-12) 5th try
+
+thanks Joshimuz for peak series "true100%"
+- (2026-02-15) Getting all Oysters is your best bet dealing with the Girlfriends. If you're going for their AP Vehicles when they show up as Jealous Girlfriends, you need to understand the two time dating scripts. Like, if a Jealous Girlfriend does NOT show up, you must reload. If one shows up, but you already got their Vehicle and need another Girlfriend to spawn instead, you will also need to reload. If you go on a Date prior to having TWO OR MORE GIRLFRIENDS active, then that will disable the scripts and you'll never see any Jealous Girlfriend show up.
+
+
+
+The Girlfriends, despite reaching 0% Progress and DISAPPEARING from the Stats Menu doesn't mean they are dumping CJ. It actually has to reach -20%, which won't show in the Stats, though, for them to actually dump CJ. All Girlfriends are able to be re-dated except Denise and Millie. If they dump CJ or you kill them, they are gone for good...
+- (2026-02-16) Do people know why the Doherty Garage is closed whenever i try to open it? I stored the towtruck so that I can go for date attempts but whenever i try to retrieve the truck, the door is closed.
+- (2026-02-16) @XYOIMIYA Looks like it's a glitch- "You’ve either put too many vehicles in that one garage or it’s just taking a while to load because you have so many other vehicles parked in other garages"
+
+
+
+https://www.reddit.com/r/GTA/comments/u1s1ay/why_wont_the_garage_in_dorothy_open/
+- (2026-02-16) hmm @dons3598 is that so? That's an interesting glitch if i ever seen one. I'll be sure to check that when i go for another attempt
+- (2026-02-16) Can someone tell me if youre allowed to get all the oysters before attempting this or does it lock you out? I dont really understand
+- (2026-02-16) Well I was able to get the jealous GF script to work even with 50 oysters so take thag as you will. I’d advise making a separate save file just in case
+- (2026-02-16) thanks for the info. I assumed collecting all oysters wouldnt be an issue but @SonozakiReina's comment made me really unsure. I already saved to another file prior to attempting it as I was that paranoid.
+- (2026-02-19) You might think I'm crazy, but this was actually very easy for me!
+- (2026-02-20) fascinating cheevo, I had never done the underwater glitch and this taught me it in a way that I'll never forget
+- (2026-02-20) @pixelclub that just sounds even harder and more complex than what is actually required
+- (2026-02-20) Dons3598
+
+
+
+It's true that it seems complex and time-consuming at first glance, but once you have everything prepared you realize it's more fun than difficult. The biggest problem is the police and roadblocks, but it's possible to overcome them by slowing down and going as fast as possible.
+- (2026-02-21) But does it actually make this easier?
+- (2026-02-22) Can someone tell me if getting the ranger into the water is easier than doing so with the patriot or any other vehicle, being AP?
+
+ I mean only from the point you take it out of the garage, not the bit with the date
+- (2026-02-24) Can confirm that collecting all oysters does not prevent barbara from spawning. Copied my completed save (with all 50 oysters) to another file to practice on softcore and she appeared first go. Despite what @SonozakiReina said about it screwing you over.
+- (2026-02-26) I tightened the requirements for this a little bit. You have to do the whole thing in one session which was always my intention.
+- (2026-02-26) What you mean in one session? Can I save the car in the garage in SF, die one or more times, spawn in LS, get the car from the garage and take it to santa maria? Or you cannot die/load at all?
+- (2026-02-26) Cannot die/load at all. I had to do it this way to avoid people just cheesing in softcore.
+- (2026-02-26) Are you saying that this wouldve worked by save stating all the way to the doherty garage, saving the game and then reloading and doing the rest in hardcore?
+- (2026-02-26) Even by save stating all the way to santa maria then taking the car out and in the garage again in hardcore, I guess.
+- (2026-03-11) This might be a stupid question, but I'd like to clarify. If I'm not mistaken, the achievement was originally related to dating Barbara. You had to raise your relationship with her and get a car from her. I started raising her relationship, but later decided to focus on other achievements and put off completing the dates until a better time. Now that the achievement has been changed, I can't get the jealous girl event through Ketia. Is there another way to summon Barbara, or do I have to start the entire save from scratch?
+- (2026-03-12) BanditMan956
+
+
+
+I think you're mistaken about how to get the achievement; the achievement itself was never about getting Barbara's car keys. You need to do exactly as described and follow the steps in the comments.
+- (2026-03-12) @PixelClub Got it, thanks. It was my mistake, though. I'll have to make a new save and try to get that achievement.
+- (2026-03-12) This shit sucks, why the hell it's not tagged as missable?
+- (2026-03-15) Do I need to save the car in the Doherty garage? I saved it in the Doherty garage, then made a bug with water and brought it to the Santa Maria Beach garage, all without dying or saving, and the car doesn't take damage, but I didn't get the achievement. What did I do wrong?
+- (2026-03-15) You need to do this in one session. I think it's no longer possible to leave the car in the San Fierro garage and then save, and if you happen to make a mistake, go back to the save again...
+- (2026-03-15) That's why it says "all at once".
+- (2026-03-15) So, just to be clear, you must:
+
+a) be dating two girlfriends at the same time, Barbara and someone else
+
+b) complete a positive date, triggering the 50% jealous Barbara event with the other girlfriend
+
+c) tow Barbara's AP Ranger to the designed garage
+
+If I'm not mistaken, the problem is that you can't do this in LS because there are no girlfriends other than Denise (that you unlock by completing Burning Desire). In other words, all this has to be done with a permanent 4-star wanted level, from outside LS, with any of the other girlfriends, towing the car AAAAAL THE WAY BACK TO LS.
+
+
+
+Can somebody confirm this?
+
+
+
+Thank you guys.
+- (2026-03-15) Hey Kratos! It's not about dating two girls at the same time. Read my previous comment, now regrouped at the top of the comments, you'll see how to do it. You don't have to do absolutely everything...
+- (2026-03-15) @JohnnyTheHotGuy Basically, get Katie and Barbara as your girlfriends, store a Towtruck on Doherty garage and save at El Corona. Then the absolute bullshit RNG fest begins.
+
+You fly to Doherty, grab the Towtruck and ride to Katie's house, if you're unlucky with police barricades you load and try again, you WILL die a lot of times.
+
+When you start a date with Katie there's 50% chance of Barbara appearing, if she does you have to let Barbara's Ranger touch your Towtruck at the same exact moment your deliver Katie to her house, IF you manage to do that, tow Barbara's Ranger to Doherty, enter it and proceed to do the underwater glitch and take it do LS.
+
+And if by some god forsaken curse your invincible Ranger stops being invincible on the way, good luck, try again.
+
+I "managed" to do it, while on my way to the underwater glitch my Ranger got beat up, I feel down, flipped a lot of times and no smoke came out, so I assumed everything was right, but nah, stored it on LS and no achievement popped.
+
+Being 50 points is just not worth it, and there's no icon on screen to indicate if you did the first glitch correctly and got an invincible Ranger.
+- (2026-03-16) @JohnnyTheHotGuy You need to attempt this without having gone on a date prior or else you won't be able to trigger the jealous GF script
+
+
+https://gta.fandom.com/wiki/Girlfriends_in_GTA_San_Andreas
+- (2026-03-16) Thank you very much guys. Sounds like a sh*t cheevo tbh XD.
+- (2026-03-16) Hi @Blumenshtein, I think there was a bit of a mix-up in what you wrote. You mentioned that in the video, the girlfriend enters immediately and then the date ends. I’m not sure if that happened because of the translation, but anyway:
+
+Actually, you need to take Katie out on a date and drive the car over the neighbors' lawns/gardens. This will make the 'jealousy date' trigger quickly. If it doesn't activate, just reload your save and try again. Most of the time, Barbara will show up! After that, you need to drive the car to the garage, grab the armored car, and go to the spot to perform the glitch."
+- (2026-03-18) There is only a 50% chance of Barbara spawning if you've followed the criteria listed on the wiki, so it's kind of shitty
+
+Even in the garage you have to careful, this is where I got busted but thankfully I did it hours before the requirements got changed, so my ranger was still stored.
+- (2026-03-22) Holy crap the amount of things that can go wrong with this cheevo.
+
+
+
+The Hydras, landing on the garage without dying, getting to Katies with the tow truck, the SWAT that can spawn right in front of Katies house which is an instant game over. And I haven't managed to get Barbara towed yet!
+- (2026-03-22) Oh my god... I had it, I managed to do the girlfriends trick, BUT THE RANGER WOULDN'T ATTACH! By the time it finally hooked to my towtruck it was almost dead, hit a SWAT roadblock and it was game over. God damnit!
+- (2026-03-22) I GOT IT! Right when I got to Doherty, an Enforcer rammed into the garage and blew up with the Towtruck, and right as I was about to die it disappeared, the garage door closed and there's the Ranger!
+
+
+
+The rest of the cheevo was fairly easy, driving to the undrown glitch and then to Santa Maria. Only when I was pushing the Ranger into the glitch I was stressing because of the Mavericks shooting at me and I had almost no health left. Jesus... what an achievement.
+- (2026-03-28) Please bump this to 100 points as it's the hardest achievement in the set, way harder than stuff like Vigilante which can easily be glitched.
+- (2026-04-05) Not really nice that one cannot save anymore after getting the Ranger RNG-based to the Doherty garage...
+- (2026-04-10) Honestly, this was the hardest achievement I've completed so far............... and it definitely deserves more than 50 points.
+It's not just about knowing how to perform the glitch to make the Ranger invincible. You also need a lot of luck, both to trigger the jealousy event and to successfully apply the glitch. And if it doesn’t work… well, congratulations, you’ll have to start all over again until you manage to store the vehicle in a garage and then transport it to the specific location needed to finally bring it to the Santa Maria Beach safehouse.
+
+To make things a bit easier and reduce the frustration:
+Complete all 12 Paramedic levels (to increase your maximum health)
+
+Get at least 100 homing rocket launcher ammo from the San Fierro airport (Here, you will need to already be dating Katie and Barbara.)
+
+Use it to complete all 12 Vigilante levels with a police bike
+
+With this, you will have:
+2x health
+150% body armor
+
+This makes a huge difference, especially since you’ll likely be dealing with high wanted levels.
+
+I also recommend saving the game in El Corona before starting, then flying to San Fierro to set everything up.
+
+Finally, I highly recommend the video:
+"True 100%+ Episode 18: Jealousy" by Joshimuz — it helps a lot in understanding the method.
+
+
+
+
+
+
+Good luck… you’re going to need it.
+- (2026-04-11) In the end, it was fine. One gets better in each try. The street blocking SWATs do really suck. With Joshimuz guidence, one gets more often Barbara. It also helps if Michelle isn't a girlfriend.
+- (2026-04-13) Como faz pra liberar o conjunto bônus??
+- (2026-04-16) Do mind the part where it says "in one sitting"... The moment I stored the Ranger in the garage at San Fierro I immediately when to save the game so I didn't have to get it again in case I missed, and so I had to repeat it. Once you get into the Ranger the hard part is over anyways.
+- (2026-04-19) Lo que me costo este logro no tiene nombre. Entre lo frustrante que era que no apareciera barbara o que no me saliera el glitch del agua. Incluso hubo veces en que no se abría el garaje de doherty. Pero bueno, pude completarlo, solo es cuestión de armarse de paciencia y práctica. Muchas gracias por los consejos a todos los que escribieron sobre este logro, también ayudaron mucho.
+- (2026-04-19) Wow, this one took me probably 10 to 12 hours, and I thought it would be much easier. I don’t think it’s that hard once you get the hang of it, but I had really bad luck, and I’m terrible at attaching the Ranger to the Tow Truck.
+
+Some tips, assuming you have a save with the Tow Truck inside Doherty Garage and you are in El Corona between 12:00 and 15:00:
+
+1. You need to reach the Tow Truck with full health and armor. Practice your landing until you can do it consistently. If you take too much damage before reaching the Tow Truck, it’s better to reset.
+
+2. Avoid steep roads between Doherty Garage and Katie’s house. Sometimes the Tow Truck doesn’t have enough power to climb, and with the police chasing you, it will probably explode. I found this to be the best route in both directions: https://imgur.com/a/NOEmdcH
+
+3. If you see a line of Enforcers near Katie’s house, drive away a bit and come back, otherwise it’s an instant fail. It’s fine if there are only two of them, like in the screenshot below.
+
+4. You don’t have to do it like Joshimuz and make Barbara go all the way around the houses. Face west, with the passenger door right in front of Katie’s house. When she gets in, reverse a couple of houses back and wait for Barbara to appear. Keep the camera on her and get close to the marker. Stop on it right before she hits you. If the police don’t get in the way, your truck will be almost perfectly aligned with the Ranger: https://imgur.com/a/yKOr1UR
+
+5. Sometimes Barbara will try to drive away after the cutscene. If you heard her speaking almost like it was part of Katie’s cutscene the AP Ranger is ready, so you can still get the Ranger even if she drives away, so chase her and don’t lose sight of her.
+
+6. Watch Joshimuz’s video and practice the undrowning location before doing anything else. Having max lung capacity from collecting all 50 oysters is almost mandatory. You don’t want to drown after doing everything else right.
+
+Good luck
+- (2026-04-20) Here's an extra tip on how to safely reach the tow truck and how to navigate the roadblock near Katie's house! Get off the plane near the ship and jump into the water and grab the NRG. After that, when you see a roadblock to the right of Katie's house, don't hesitate to go back and try again; the roadblock should have disappeared by then. As soon as you're walking along the sidewalk and Barbara appears, have her drive the car as quickly as possible, guiding her to the objective while looking back at the car!
+- (2026-04-25) As I understand it, this achievement can be earned in Softcore mode, and after delivering the car to the garage, save the game (memcard), just reboot the emulator in Hardcore mode, and unlock this cheevo. That's funny, this can make cheevo easier to get.
+- (2026-04-25) @VanderWhy not anymore. It was updated on February 26th, and now you have to do it all in one sitting. That also means you can’t save the AP Ranger at the Doherty garage.
+- (2026-04-25) @Perdurabo ok, thanks. Yeah, that's more fair.
+- (2026-04-25) Wow, I just did it on my first try! First I tried it in softcore mode, and then on my first try in hardcore mode.
+Thank you guys so much for all your advices! <3 <3
+- (2026-04-28) Man this achievement is evil T-T...
+- (2026-05-02) I just want to clarify this, do I NEED to do a completely fresh save since I've saved on my current master save or is there a certain point that I can't save?
+- (2026-05-02) @cambromo if you saved after the first mission in your master save slot, you can't do master save no more
+- (2026-05-02) Sorry I meant in context to this achievement saying in one sitting, I've saved and stopped but I don't know if I can use my current master save to start this since I've closed the game and saved.
+- (2026-05-03) @cambromo you shouldn’t have any problem using your save. To save time, it’s best to do this after collecting all oysters and while having a tow truck parked at Doherty. The only things that would make this achievement impossible are:
+
+Completing the first mission
+Having a date with any girlfriend
+
+As for the “one sitting” requirement, it’s pretty straightforward: you need to steal the AP Ranger, take it to Doherty so you can drive it, and then deliver it to Santa Maria without loading at any point in between. You can save and close the game beforehand as much as you want, If you fail at any point, just load the save with the tow truck and try again.
+
+If you’re unsure about anything, check out Joshimuz’s video. He explains and demonstrates exactly what needs to be done https://youtu.be/dUI8rtdH1G8?si=v-Pq-0EDBldioBrs
+- (2026-05-06) Took me about five hours. I do think it should either be scored higher (100) or allow saving again - this is noticeably more difficult and RNG than the rest of the set.`
+
+I almost managed it my first two attempts, on one I died to chopper fire while trying to find the drowing spot, the other I got stuck in the water when trying to drive up onto the beach. It took me over four more hours to finally get it after that, with constant bad luck.
+
+The hydra would shoot me before I even got there. I kept having this glitch where 30% of the time, the doherty garage door just wouldn't open for me to get the tow truck, so instant reset. Then you have the swat blockades causing you to drive around, barbara only spawning half the time, sometimes she spawns behind the houses and so is facing the other way. Lining up/getting busted while trying to tow. Police ramming her free when towing to the garage. And one time I flipped the ranger when driving to the ocean.
+
+Glad to be done with it, but I left this till last and it somewhat soured the experience for me
+- (2026-05-08) Goddamn this achievement was a pain in the ass,took me several attempts to get it.thanks god it's over.
+- (2026-05-10) when i finally got the ranger in the santa maria garage, the big cop van blocked the exit, thankfully i survived and got the achievement at the end. cheevos like this are gonna give me a heart attack one day...
+- (2026-05-10) 1st try: Barbara rolls off the hill as soon as she spawns and blows up lol
+2nd try: cop car blocks katie and she cant get into my car and date insta fails and barbara dont spawn
+3rd try: got barbaras car but she got out of it and when delived to garage it wasnt all proof :(
+4th try: EZ WIN
+- (2026-05-12) In my playthrough, I got Michelle, and every time the jealous girlfriend event triggered, Michelle appeared instead of Barbara. Do I need to start a new game or just keep trying until she appears? And when I store the car in the garage, can I go back to Los Santos to save and then return to retrieve the car, or does it have to be done in one playthrough?
+- (2026-05-13) Dude, you're doing it wrong, unfortunately. Actually, you need to start dating Katie. You need to redo everything, I think... and you need to take the car to the garage/house without saving it all at once.
+- (2026-05-13) Oops, correction, "you're doing it wrong".
+- (2026-05-15) Man, I'm sooooooo happy I managed to get this cheevo.
+- (2026-05-24) It's not that absurd.
+- (2026-05-30) I'm starting to think I'm going to regret having started this set, right? I hope the RNG gods help me with this one later
+- (2026-06-03) If you collected all oysters in before and saved game and meet Katie date (Barbara will start chase car waiting for you) Jealous girlfriend will works even collected all oysters. But... if you fail in first time jealous girlfriend script and caught you and fail to collect car Barbara and died. Jealous girlfriend will lock permanent in only that slot save even not saved. meaning you screwed up and will have to start new game or load other save slot previous different. I tried load game will not work I tried 20 times nothing happened (Just don't collect oysters! let 49/50 for final or grab everything in later.)
+
+> Start new game and go for paramedic first until level 12 finished
+> Buy first safe house "Verdant Bluffs" and save in slot different (don't overwrite save slot! Save in different slot!)
+> Go earn horse betting all money you earned you can repeat if you want but only needed for 30,000
+> Buy 2nd safe house Santa Maria Beach
+> Don't forget to meet 2 dates of Katie and Barbara (Katie only likes 50% Sex appeal and body don't matter) (Barbara only wants CJ fat 50%)
+> Get lung capacity maxed
+> Go to Angel Pine near (Mount Chiliad in Junkyard) there Tow Truck parked get it
+> Put Tow Truck to Doherty Garage (Don't worry even you don't own property it saves to you
+> Go back to LS then save game in safe house near airport
+- (2026-06-03) why tow this in doherty garage? i thought you need to save in santa maria beach house?
+- (2026-06-04) @Adriano69 Because If you store Towtruck in doherty garage and save safe house in LS. (You can't save in SF because safe house are locked. also GF Jealous is 50% chance that is not always trigger script in first time.) when you load the game from LS Verdant Bluffs (plane is close to your safe house)
+
+> Now go arrive in SF around time 12:00 in your stored towtruck saved in doherty garage. instead of going all way back to Junkyard to katie (Not necessary that, only if you wish lose big time).
+
+> Use towtruck to meet katie and tow to Barbara girlfriend jealous ranger AP car (to prevent flee by towing car.) then go to doherty garage store towtruck with barbara's car inside garage and close garage and open garage (to make vanish girlfriend control car to allow you drive barbara's car) then grab car ranger AP to LS in near where glitch underwater area then make barbara's car drive underwater glitch go to santa maria beach safe house and store garage there. That is.
+
+If you unsure, I made video attempt achiev to make easier to who are struggling this achievement.
+https://www.youtube.com/watch?v=O9BEUkesXhA
+
+But I don't forget. all credit goes to Joshimuz for this: https://www.youtube.com/watch?v=dUI8rtdH1G8
+- (2026-06-14) It took me 4 days to get this one. Think about a ton of bad RNG. I've never been so unlucky with a chevo this way before. Hated every second of it.
+- (2026-06-30) Tough challenge, I'm glad I got it done after 5ish hours of attempts. You should add a "Max respect" achievement too.
+- (2026-07-05) definitely the hardest one of this set, best advice i can give combined with the others above it's if you see a barricade with police enforcers that you turn around and drive to despawn them, they easily demolish your towtruck in a few shots, 80% of my fails came from them spawning right as i took a curve
+- (2026-07-07) I followed Josh’s video & got it back to beach house garage, however the achievement didn’t pop
+
+I’ve shot the car all over & no damage so it is the ap version 
+
+Have a missed a step, or do I need to put in for a manual unlock?
+- (2026-07-07) This one was challenging, but only took a few tries. Even still I got more hyped to get this one done than any other achievement thus far. I still think it should be moved into it's own subset of special vehicles since it has nothing to do with a master save, but still.
+- (2026-07-08) @D3CODErUK something similar happened to me. I got Barbara's Ranger and all the way between Doherty's Garage and Santa Maria Beach the vehicle was intact, it tumbled, got hit and not a single scratch or smoke.
+I stored the vehicle on Santa Maria thinking the achievement would trigger and it didn't, only after this the vehicle suddenly became 'normal' again and it got exploded.
+I just gave up on the set after this tbh.
+- (2026-07-09) @D3CODErUK @AnotherMedium I thought I was the only one here having the same problem. I did all this in one sit yet the cheevo didn't pop up despite the ranger being AP. It's very frustrating.
+- (2026-07-09) @AnotherMedium @JackFireheart I had two successful attempts however neither of them counted, I have tested the car both times after being in the garage & it kept the AP properties.
+
+I put a ticket in for a manual unlock, I need to provide save states & a recording of the run but have said to close it as I’m not sure when I’ll next get to play & I didn’t want the dev having an open ticket for that time.
+- (2026-07-09) Annoyingly, having attempted probably 30+ times tonight I haven’t even been able to get the car away from Katie’s. Think I’m rather burnt out with this now.
+
+I checked the ranger achievement on the vehicle enthusiast subset & can see myself & everyone else who has commented with issues/or has unlocked this achievement has that one also, which proves the car has been at least brought to the garage before taken to  the beach house.
+
+Very disheartening but I think I’m going to have to give up on this subset for now, I haven’t got the patience!
+- (2026-07-10) The attempt I mentioned, I was able to record when I stored the car on Santa Maria Beach, I asked for a manual unlock and got refused. After that I just dropped the set, not worth fighting against the RNG to maybe get the Ranger again and something goes haywire after I store it.
+- (2026-07-12) Half of the times the towtruck gets destroyed by the police in the way to the date, then half of the times you get there, nothing happens, and two times the game decided that the Ranger was not bulletproff anymore, one time Barbara just despawned...
+I understand the existence of the achivement, but this was really hard to get... Now it's going to be a walk in the park
+- (2026-07-20) I wanted to share my attempt from January incase anybody is struggling with knowing exactly what to do. https://www.youtube.com/watch?v=pudzEvP8Fbs (starts at 2:18:15)
+- (2026-07-28) This took me all day screw this achievement lmao
+- (2026-08-05) Welp, I see I'm going to have to prepare a lot for when this one's turn comes XDD
+- (2026-08-06) Done! So hard omg
+- (2026-08-07) I read the comments and i'm in crine rn, pls tell collecting oysters doens't affect your chances to get this cheevo, i don't wanna start a new game and do all again X'D
+- (2026-08-08) @EminelThePlayer
+I had to go back to an old save to make it work for me the jelous girlfriend event stoped working on my most recent save. I don’t think it had anything to do with the oysters though. Just don’t ever save when starting a date until you get the car
+- (2026-08-08) @DaddyDandy
+
+I don't think there something to do with the oysters, but depends on the rng for me. But hey, i just got the cheevo yaaaaay! Just took me a few tries XD
+- (2026-08-14) After reading all the coments I was already dreading having to do this, but then after just a few tries I end up doing quite easily (though I would be lying if I said I wasn't stressed the whole time).
+- (2026-08-14) @EminelThePlayer
+@Krakorin
+Noice
+- (2026-08-15) Até que é mais fácil do que parece, só é um pouco chato devido o RNG de não aparecer o Ranger e da polícia com seus bloqueios, de resto é questão de prática. Recomendo muito que você faça o glitch do Undrowned uma vez antes de fazer sua tentativa de pegar o Ranger (perdi uma vez porque errei o Glitch). O guincho que você precisa para pegar o Ranger pode ser obtido nessa localização: https://www.youtube.com/shorts/65fPuw51aRs
+
+Aqui fica o registro de quando consegui executar tudo: 
+
+https://www.twitch.tv/videos/2846789047
+- (2026-08-20) Absolute garbage of an achievement that gives you nothing of use, unless you hate driving the police bike (despite the latter being more versatile overall). I'd recommend to stock up on minigun and/or shotgun ammo before doing this, it might save your attempt if you resurface at the wrong place on Santa Maria Beach (I know that because I did exactly this). You can just take a car parked nearby, PnS it and drive it into the ocean, but not too far, just enough to be close to the Ranger and for you to be able to stand on its roof. Then you can just push it with your shots and then, if necessary, with your body. Time consuming but better than to indulge this tomfoolery again.
+- (2026-08-22) Resumen:
+Debes terminar la cita de Katie antes de que Barbara te vea, pero Barbara debe estar bien cerca para que haga su animacion y se quede el coche quieto.
+tengo las 50 ostras y la escena de celos se activo a los 7 segs
+- (2026-08-24) Got mad but managed to do it after a few tries. It should be marked as missable.
+- (2026-08-25) disgusting
+- (2026-08-25) After finally getting this disgusting achievement, here are some tips I learned along the way:
+
+-When a barricate spawns, just brake and go the opposite until they vanish from the render, then just go again, it is very usefull to clean Kattie's street.
+-When you start the date with Kattie, keep the X or [ ] pressed, otherwise the date will immediatly end.
+-You can manipulate Barbara's Spawn. I did by just going a little backwards until the first tree, with the camera facing foward. This makes her spawn just beside the marker.
+-You can start the ending cutscene before, not at the same time, Barbara will hit you and start her cutscene, this will still make her car invulnerable, I never had problems with it.
+-She doesnt despawn unless she is both: Outside your render distance + outside your vision. I once saw her get away from my grip, going all the way around the construction site and then I pushed her to the garage without gripping her again.
+-Do not, never, shot, this will scare her and loose the grip. Same for any heli gettint too close.
+-When going to the water spot, go on the rails until the truck side-quest place, it is easier to go from there.
+-When underwater, if you do not shot, the heli will lose sight of you and wont fire until you fire again. It is better and faster to just push it if you do not have the minigun.
+-Once at the beach, don't go too fast outside the water neither too slow, too fast will make you bump in the small hills and remove the underwater glitch from you and your car.
+-The achievement pop when you close the garage.
+- (2026-08-27) I was having a lot of fun until this achievement now I'm giving up on this set
+- (2026-08-28) yall git gud
+- (2026-08-28) Any other bright ideas?
+- (2026-08-29) is fast forward allowed?
+- (2026-08-29) yes
+- (2026-08-31) No Water Glitch Method By Me
+https://www.youtube.com/watch?v=KEJ-36Bln9o
+- (2026-09-05) даже без глюка с водой это всё равно ооочень завязано на рандоме. повезёт или не повезёт. я решил наплевать на эту ачивку.
+- (2026-09-06) I f#@ng did it! Whoever created this achievement, I hope they realize the damage they've done to me.
+- (2026-09-08) I've made some changes to hopefully reduce the friction in this:
+
+- There is now a challenge icon: when you get into Barbara's car after successfully stealing it, an icon will show up on your screen to let you know you're in the right track (and in the right car). Entering a different car (including another Ranger) will make the icon disappear. If the car is not proofed the icon won't show up.
+
+- I've changed the way the car is detected in the garage a bit to hopefully be more consistent, although I don't believe there was a real issue there.
+
+If you believe you got the right car and the icon doesn't show up when you get in it, please immediately make a save state and send in a ticket.
+- (2026-09-08) Done all the requirements and drove it to the garage in Santa Maria but the achievement did not unlock. The icon was there and all so I don't know why it didn't work.
+- (2026-09-08) Yup I had the same issue, I think it’s because @ryoxd broke it with some changes, obviously wasn’t broken before.
+- (2026-09-08) I've tweaked the logic around the Challenge Icon a bit so it should be more reliable now.
+
+Please send in a ticket with a Save State / Memory Card so I can investigate more.
+- (2026-09-08) Just as a reminder: the Challenge Icon will disappear if you get into a different car but just get back into the correct Ranger and it'll show back up.
+- (2026-09-08) Honestly, biggest fuck around ever, flying multiple times over to get Barbara to appear is already a pain. Thanks for fixing something that probably wasn’t an issue, because now I have to try and do it again and hope it works. If you update it, maybe you should test it yourself to make sure it actually works
+- (2026-09-08) I've reported my case to the Unlock Team GreatGoroGoro. Just scroll to the bottom of the page and click Contact Us then message em. Hopefully they'll unlock it for you. I sure as heck don't want to attempt doing this achievement myself again. Other than that this set's been really fun to do but I simply don't understand why this achievement has to be all done without even being able to save after storing the car in Doherty. I hate that it has to all be done in one sitting without reloads for what's basically a car I'm probably not even going to use.
+- (2026-09-08) Oh yeah, achiev should definitely be flagged as missable too since you can only get the jealous girlfriend event once per playthrough.
+- (2026-09-09) Again, please send in a ticket with save states / memory cards if it didn't work for you. I'll take a look and provide due support.
+- (2026-09-10) Does towing Barbara's Ranger cancel it out if you put it in another garage to despawn her? Cause I followed the video of @Ja750uk and it didn't pop when I put it in the garage, might try again later but for now that was really disheartening after 3 hours of attempts
+- (2026-09-10) I am struggeling right now with the same issue, after possibly 50 attempts I finally managed to succeed in everything reaching the safe house at the beach, but the achievement wont pop up, I created a save state and can provide my memory card.
+- (2026-09-10) doherty garage was working all the game long... now that im about to do the cheevo it doesnt open anymore to pick my tow truck and to despawn barbara...
+
+
+any help?
+- (2026-09-11) Straight BS of an achievement. Of course the master save subset includes something that isn't even part of the master save. Not fun or challenging when there's a huge element of RNG involved, it's just extremely frustrating and a huge waste of time. Horrible choice to include this achievement and I hope for everyone's sake that you remove it completely. Such a let down on what was otherwise a good set
+- (2026-09-11) Lil update since my last comment about it, managed it, but had to restart my whole save over again, admittedly not sure if it was worth it though :/
+- (2026-09-11) @ustanaktr00 yeah it's annoying, just pick a car and go in front of it, it should open it
+- (2026-09-11) this game is bullshitting me... now that i manage to open the garage, katie is never home.... even when she should be
+
+i skipped a few days, waited for some hours (finishing pilot and driving skill) and still she refuses to spawn
+- (2026-09-11) Would honestly prefer if this was a part of a completely different subset, maybe something that requires the player to get all sorts of All-Proof cars from different missions and other rare variations of cars or something. It just really doesn't fit here.
+- (2026-09-11) agreed with @potatoboih
+
+remove that from master save since it doesnt even belong to it, and move to the car collection cheevos while removing the "before first mission" part of it
+- (2026-09-11) I have to honestly agree with the other two here, it is a challenge to be quite fair, but I don't personally believe it fits the Master Save subset
+- (2026-09-16) So, you're telling me that you have to,
+
+1. Steal a tow truck from whetstone
+2. Take the tow truck to Katie date
+3. Hope to god Barbara spawns with a literal once a playthrough event like getting caught cheating.
+4. Tow her car to doherty garage to Despawn Barbara
+5. Then take said Car to Santa Maria Beach property where all the bridges are closed off? 
+
+All while managing a 4 star wanted level? 
+
+I get this being a challenge and all, but putting this in a master save list is actually evil and I might have to give up on this set entirely because of this one cheevo. There's no forums or anything online getting any tips on this specific achievement, only for getting the Ranger while dating Denise and that's obviously not an option here.
+
+I might be doing something wrong and I'm the idiot here. But all the flying around the map just to trigger this one achievement really takes the piss.
+- (2026-09-16) another thing that can be done is like a subset for glitches/bugs, in that case: stealing an all-proof vehicle from a gf (or form anywhere else)...
+
+other stuff that can be done that comes to my mind are:
+
+-do a slidewalk with a 2-handed gun
+-starting the game with (almost) everything unlocked by using the jetpack cheat at the start of the game
+-walking on the ocean floor
+-unlocking gang wars in all the map by flying into the infinite ocean
+-doing cellphone stacking (or whatever it is called)
+-getting inside the blue hell (void)
+-going to liberty city through the glitched world (getting inside a building and jumping off the world)
+-letting mad dogg die in las venturas by using any pedestrian cheat (forgot the quest name)
+-riding on the glitched train during the crash mission to kill the reporter (i suck at remembering names)
+-skipping the mission where you have to escort the van to the crack factory by stealing it (i did that)
+
+and many more other glitches that the game has and can be done
+
+it would be more fitting for what this cheevo tries to propose doing
+- (2026-09-18) да-да, я полностью согласен. из-за этой ачивки я даже не стал добивать оставшееся в сабсете. она слишком фрустрирующая. даже с учётом того что ТЕПЕРЬ иконка сопровождает тебя в процессе - всё равно фрустрация бешеная. всё СЛИШКОМ завязано на рандоме.
+
+одно дело ачивки связанные напрямую с рандомом типа казино и автоматов, другое дело - вот этот бред...
+- (2026-09-25) oh my fuckin god, it shouldn't have been THAT LONG to accomplish. But its DONE AND DUSTED.
+- (2026-10-09) Does the patch that's required for this subset actually fix this event and make it repeatable so that you cannot miss it? Friend kept running into jealous gfs after doing this achiev which shouldn't happen.
+- (2026-10-14) Man i fucking hate this achievement
+- (2026-10-18) Use save states.
+- (2026-10-25) Okay guys i found a way to get it after it doesnt pop even when its in your santa maria garage. Go back to San Fiero and trigger the NRG 500 mission it and should show the icon for the ranger that the achievement is active. Next thing you should do is let yourself be killed and spawn at katie. If its active, then just go back to LS to the santa maria garage. When you go inside the ranger it should be active and after that just park it outside and go inside again and the achievement should pop. Figured this one out while i was doing stunt jumps and oysters. This will save a lot of time for people...
+- (2026-11-02) This achievement sucks lol 
+
+Took me like 50 tries between the bug with the Doherty garage door not opening, cops blowing the tow truck up, jealous girlfriend RNG, getting the Ranger's orientation right as it floats underwater, and not going the right speed up Santa Maria Beach and getting stuck as I come out of the water. Managed to finally land it though, should make the vigilante missions a hell of a lot easier lmao
+- (2026-11-04) ah, another of those "someone did it, therefore everyone can" type of achievements that sadly plagues this site. but adding the "in one sitting" is brutal because you need the 50 oysters first and according to the author everything must be done without dying and loading so it could take like 7ish hours to try this and if you fail you need to start a new save. lol
+- (2026-11-05) What?
+
+You don't need the 50 oysters, and "in one sitting" doesn't means you can't save or die beforehand. The try itself it's what it had to be done in one sitting, which technically starts once you get inside the ranger, but it basically starts from your last save.
+
+Apart from it being apparently buggy the cheevo is not that bad, it has some RNG at the start regarding the jealous event and driving to the garage, but once you get inside the ranger it's (or it should) be done.
+- (2026-11-05) You absolutely need to collect 50 oysters first, otherwise you don't have enough relationship % with girlfriends to get special dates, so you can't even do the damn glitch. You also don't need to do all the preparations and execute the glitch in one sitting, only the latter needs to be, so you can just collect oysters, get Katie and Barbara, park the tow truck in Doherty garage, and save.
+
+Goes without saying that the requirement (and the achievement itself) is utter nonsense as you have almost no control over anything for 90% of the time, so it's just RNG-fiesta. Not to mention that you apparently can go through this hell and get nothing because the achievement is buggy, very cool.
+- (2026-11-05) You don't the need the 50 oysters, I did it without them. Not sure what do you mean with "special dates", but you only need to be able to start a normal date (it being the first one) to get a chance for the jealous event, which is possible as long as you have more than 0% relationship (I did it with 7% in my case). The only thing the 50 oysters do in this context is to make girlfriends say yes automatically when you first asks them to be your girlfriend, which is not that hard to begin with.
+- (2026-11-06) Worst part is getting the truck from stop floating after that EZ PZ
+- (2026-11-09) Fuck this achievement! Fuck who put it in the site! I proud of myself 'cuz I did it but I don't like the guy who came up with it. It's all I wanna say after +14 hours trying! I love y'all. Congrats anyone who did this crazy shit too
+- (2026-11-09) "Once store the AP Ranger in the garage in Doherty and die you can continue, just don't load the game." Then what the fuck is the point in clarifying this must be done in one sitting, just confusing everyone for absolutely no reason (not to mention this directly goes against dev's own comment LMAO). And idk what I was on about talking bullshit about needing all oysters, 1 test is all it took to disprove this, this only applies if you want to max out relations with Michelle. Still garbage achievement, however.
+- (2026-11-09) I think the point of mentioning "must be done in one setting" is because cheaters could use save states to store the AP Ranger then load game in hardcore to do the easy part. That's why loading the game will deactivate the achievement and needs to be done in one setting. Dying doesn't eliminate your session. Loading the game will. I wanted to make it clear to everyone that it's ok to die if you successfully done the hardest part which is towing the Ranger to the garage once that's done the rest should be easy if you are careful with the navigation and the undrowning method.
+- (2026-11-09) That would be a sound logic if not for the fact that dying also supposed to deactivate the achievement, as per the dev's comment: "ryoxd / Feb 26, 2026, 18:17 / Cannot die/load at all. I had to do it this way to avoid people just cheesing in softcore." Hence the mass confusion.
+- (2026-11-09) I have commented that based on the stream I watched, the streamer died multiple times after storing the AP Ranger, and still got the achievement after. 
+
+I did not die in my playthrough though... so maybe the dev changed it after the stream was recorded and shared oh boy....... i'll alter my previous comment then to prevent further misunderstanding my bad D:
+- (2026-11-09) Updated My Previous Comment Sorry: 
+
+The comments has intimidated me from this achievement,
+but I got it in my second attempt.
+
+
+There are loads of misinformation being spread and I will make it clear to everyone once and for all.
+
+1) if you fail the caught cheating segment such as barbra caught you too early or failed the towing segment you need to load the game (That's all no need to do anything else).
+Mainly because the cheating script can only happen once in a playthrough.
+
+
+2) I have 0 Oysters, so no Oysters required at all and my relationship to Katie was 12% and Barba was 15%
+
+
+
+I have followed and combined two Youtube videos that are shared here,
+for the Dating Katie and getting caught cheating Strat I followed Ja750uk's Video
+
+Link:
+https://youtu.be/KEJ-36Bln9o
+
+Once you start the date with Katie in Tow Truck hold reverse and wait next to the tree hold the horn to stop the cops from busting you. This will manipulate Barba's spawn point making her spawn in an easy consistent location, and follow the video's towing path it's safest route.
+
+
+
+As soon as I have successfully towed the AP Ranger into the garage in Doherty,
+
+I have followed Prince Lovecraft's stream which is the undrowning method, I have timestamped it.
+
+Time Stamp: 2:18:21
+Link: https://youtu.be/pudzEvP8Fbs
+
+I used the location in the stream for the Undrowning.
+
+Honestly I had an absolute blast doing this achievement, and it taught me a very cool new glitch that i never knew about in this game!
+
+
+Also before you attempt this I suggest practicing the undrowning method, maxing out your lung capacity and health.
+
+
+Also, I am curious though will dying after storing the AP Ranger in Doherty garage will de-activate the achievement? let me know!!  I know loading the game will obviously, but the streamer died a few times and got away with it i wonder if the dev has ironed this out or not :D
+- (2026-11-12) this not that hard but rng based, did it without all oysters or maxing out lung capacity, good luck guys
+

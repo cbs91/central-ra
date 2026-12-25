@@ -1,0 +1,1556 @@
+Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] - comentarios do RetroAchievements - jogo 35111
+
+======================================================================
+Mothership (5 pts) - id 552541
+Store a Mothership in the garage at The Johnson House.
+10 comentario(s)
+
+- (2025-10-24) The Mothership (Truth's Camper) can only be gotten during "Are you going to San Fiero?" and "Riot".
+
+
+
+Currently though, there is a slight bug with the cheevo where it may not unlock if the Mothership is accompanied by another vehicle in the Johnson's House Garage.
+- (2025-10-25) It didn't unlock right away after storing one inside the garage (I had no other car there). Had to enter the Johnson's house, save (maybe not needed), go back out, open the garage and let it close again for it to unlock.
+- (2025-10-26) For godsake i hate this. For this Cheevo make sure your Mothership full Vinyl (White Based). Any color changed in windows will not count. Maybe this need some extra line in Achievement Description.
+- (2025-10-26) I drove from Truth farm to the garage and then i read Inferno comment but no problem, just blast Truth brains through the window to fail the mission so you can deposit it without issue
+- (2025-10-27) Just wanted to add some information regarding Truth's Mothership. You can actually obtain this vehicle in 3 different storyline missions:
+
+
+
+1. Are You Going to San Fierro? 
+
+2. Black Project
+
+3. Riot
+
+
+
+If you do care about this specific Mothership. I recommend obtaining it from the Black Project story mission rather than the other 2 story missions. It's because this specific story mission has true special properties applied to that vehicle that cannot be gotten from other story missions. Oh, and it's (kinda) indestructible by using bare hands or firearms if you'd care. 
+
+
+
+https://youtu.be/4g-_vFa87Xg?si=ubqk48NxOqzsgVAP
+
+
+
+For cheevo requirements, I recommend getting it way late from Riot mission than Are You Going to San Fierro. It's because much closer to park Mothership to CJ's house rather than driving it back from Leafy Hollow to Ganton.
+- (2025-10-27) To expand on Inferno and Johan comments, what happens is, this vehicle is spawned by the mission script and hence becomes a mission vehicle. Those has some special properties, but the important ones are that they are not considered for being saved by the garages, and are set to be despawned as soon as mission ends (at least that was the case with VC which was very aggressive with it, but I'm pretty sure it still happens). So, when you put it into the garage while still in mission, it won't actually be considered for saving, but after Truth being killed, mission ends and this mission tag gets removed, then it can. I still suggest getting back into the car after this, so it's marked personal, so it won't get randomly despawned in some freak accident lol
+- (2025-11-08) I got 3 variants of the mothership in "Are You Going To San Fierro." 
+
+
+
+1. Red and Black windows
+
+2. Red and Black windows with the raised roof.
+
+3. Fully Blue windows.
+
+
+
+None of them are working at the moment :(
+- (2025-12-03) And it begins... Honestly not sure why people are having issues this worked no prob, I was having issues until I read @Johan comment about killing truth lol as soon as I did and walked away it unlocked.
+- (2025-12-03) Getting the Mothership wasn't the issue for me. Cheevo just wouldn't unlock when you stored it. Shoutout to @RyCuLe for getting it fixed
+- (2026-04-05) Got the car during Riot mission.
+Guys, keep in mind that you don't have to be on mission. Just park the car in the garage and complete the mission. After that, return to the garage, open and close it, and you should get the achievement
+(Or, I think you can fail the mission, it doesn't matter, the main thing is to keep car in the garage).
+I got the achievement even though I had an NRG in my garage.
+
+======================================================================
+S.W.A.T. (5 pts) - id 552542
+Store a S.W.A.T. in the garage at The Johnson House.
+3 comentario(s)
+
+- (2025-10-25) If you mastered the main set you shoud already have one of this in your garage
+- (2026-01-29) Thanks for the heads up! For the core set it does have to come from a specific mission, but can be stored anywhere. Luckily I had it in the Johnson garage already.
+- (2026-02-07) I try to put this in the garage on the last mission but it doesn't save? For some reason it also does not fix it either...
+
+======================================================================
+Bike (1 pts) - id 550968
+Store a Bike in the garage at the Redsands West Safe House.
+0 comentario(s)
+
+
+======================================================================
+BMX (1 pts) - id 550969
+Store a BMX in the garage at the Redsands West Safe House.
+3 comentario(s)
+
+- (2025-11-05) There is a BMX bike located at the northern most Burger Shot in Las Venturas
+- (2026-04-15) @zramy1 Thank you! Otherwise I would have to go to Los Santos, but your location is much closer
+- (2026-08-17) Well I needed the cycling skill anyways so I took the long route from grove street lol
+
+======================================================================
+Mountain Bike (1 pts) - id 550970
+Store a Mountain Bike in the garage at the Redsands West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Coastguard (3 pts) - id 553308
+Strand a Coastguard on the land bridge in Shady Creeks.
+2 comentario(s)
+
+- (2026-01-29) For those wondering where this land bridge in shady creeks is, it's right here https://imgur.com/a/XHfNObM you just need to drive on it with the boat
+- (2026-04-15) Thank you man
+
+======================================================================
+Dinghy (1 pts) - id 553309
+Strand a Dinghy on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Jetmax (3 pts) - id 553310
+Strand a Jetmax on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Launch (5 pts) - id 553311
+Strand a Launch on the land bridge in Shady Creeks.
+13 comentario(s)
+
+- (2025-10-27) To reach the land bridge alive, you need to get past the 3 boat cops and then drive slowly so they are still behind you til the bridge, if you go too fast you will despawn them and new ones will spawn in front of you, dealing too much damage
+- (2025-10-29) You can leave the boat near Fort Cartson and go to the paint shop in a vehicle.
+- (2025-11-08) Or you can play a mission that disables wanted levels and do it that way, so you're not having to try and avoid police boats
+- (2025-11-17) It's very easy, take the ship at the San Fiero military site. Then go to the house "Tierra Robada" And save the game there, because the water is very close to the storage place.
+- (2025-11-26) i didn't even know this boat existed until today. it's incredible, a game you can play for years, even decades, 100%, and still learn more.
+- (2026-01-09) I went with Infernothefox's idea of playing a mission that disables a wanted level. For me it was... "Are you going to San Fierro?", which is actually one of the only ways to get the Mothership for another achievement. Two birds with one stone :)
+
+
+
+I started the mission, got into the Sadler that spawns at the start of Truth's driveway, followed the train tracks to San Fierro and got to the naval base with 2 minutes to spare, looking for the boat.
+- (2026-03-09) i had to start a new game until i got to drive by and took it then, it's borderline impossible otherwise
+- (2026-06-20) just do it like randiaristiawan3 said. take it, drive straight ahead up to the tierra robada save house, save, get back into the launch and have a cozy drive
+- (2026-06-28) 6 years I played this game... And never knowed about this boat LOL, even after 20 years you can found new things, and that's a great thing for a old game!
+- (2026-07-04) You can take it in the military base on SF and save the game really close in Toreno's place so the police does not annoy you
+- (2026-09-13) pra mim esse foi o mais chato de conseguir pegar
+- (2026-10-12) Pra mim foi fácil, salva em doherty e depois pega algum veículo e entra no complexo militar, quando eu sempre entrava com algum veículo os policiais não vinha atrás só quando eu saia do veículo, pega a lancha e sempre fica pressionando a esquerda para a cidade e fica colada nela e vai indo assim que não vai surgindo as polícias (NÃO SEI SE FOI BUG TUDO ISSO).
+- (2026-10-18) Excellent achievement. I learnt something new.
+
+======================================================================
+Marquis (1 pts) - id 553312
+Strand a Marquis on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Predator (5 pts) - id 553313
+Strand a Predator on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Reefer (1 pts) - id 553314
+Strand a Reefer on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Speeder (1 pts) - id 553315
+Strand a Speeder on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Squalo (1 pts) - id 553316
+Strand a Squalo on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Tropic (1 pts) - id 553317
+Strand a Tropic on the land bridge in Shady Creeks.
+0 comentario(s)
+
+
+======================================================================
+Blista Compact (3 pts) - id 551354
+Store a Blista Compact in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Bravura (1 pts) - id 551355
+Store a Bravura in the garage at the Palomino Creek Safe House.
+1 comentario(s)
+
+- (2026-10-20) This car sometimes spawns on San Fierro Medical Center parking
+
+======================================================================
+Buccaneer (1 pts) - id 551356
+Store a Buccaneer in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Cadrona (3 pts) - id 551357
+Store a Cadrona in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Clover (1 pts) - id 551358
+Store a Clover in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Club (3 pts) - id 551359
+Store a Club in the garage at the Palomino Creek Safe House.
+1 comentario(s)
+
+- (2026-04-10) I managed to spawn one in Las Venturas by entering and exiting the Four Dragons Casino. Other vehicles spawned include the Broadway, Hustler, and Flash.
+
+======================================================================
+Esperanto (1 pts) - id 551360
+Store an Esperanto in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Feltzer (1 pts) - id 551361
+Store a Feltzer in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Fortune (3 pts) - id 551362
+Store a Fortune in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Hermes (3 pts) - id 551363
+Store a Hermes in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Hustler (3 pts) - id 551364
+Store a Hustler in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Majestic (1 pts) - id 551365
+Store a Majestic in the garage at the Palomino Creek Safe House.
+1 comentario(s)
+
+- (2026-08-01) If you conquered all the Ballas territories you can still find one in the parking lot under the Mulholland Intersection, where you fight the Ballas in The Green Sable.
+
+======================================================================
+Manana (1 pts) - id 551366
+Store a Manana in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Picador (3 pts) - id 551367
+Store a Picador in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Previon (1 pts) - id 551368
+Store a Previon in the garage at the Palomino Creek Safe House.
+1 comentario(s)
+
+- (2026-10-16) if youre having problem finding this car, go do the vallet mission, it will ocasionally spawn
+
+======================================================================
+Sabre (3 pts) - id 551369
+Store a Sabre in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Stallion (1 pts) - id 551370
+Store a Stallion in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Tampa (1 pts) - id 551371
+Store a Tampa in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Virgo (1 pts) - id 551372
+Store a Virgo in the garage at the Palomino Creek Safe House.
+0 comentario(s)
+
+
+======================================================================
+Ambulance (1 pts) - id 550971
+Store an Ambulance in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Barracks (5 pts) - id 550972
+Store a Barracks in the garage at Doherty Garage.
+1 comentario(s)
+
+- (2026-09-13) Get one at Easter Basin, careful with the 5 stars
+
+======================================================================
+Enforcer (5 pts) - id 550973
+Store an Enforcer in the garage at Doherty Garage.
+1 comentario(s)
+
+- (2026-04-18) just had this pop on its own while i was in SF hunting snapshots. who says five-oh isn't good for something
+
+======================================================================
+FBI Rancher (5 pts) - id 550974
+Store an FBI Rancher in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Fire Truck (1 pts) - id 550975
+Store a Fire Truck in the garage at Doherty Garage.
+1 comentario(s)
+
+- (2025-10-22) Not sure if this is intended but storing the ladder fire truck also counts for this one.
+
+======================================================================
+Fire Truck (Ladder) (3 pts) - id 550976
+Store a Fire Truck (Ladder) in the garage at Doherty Garage.
+2 comentario(s)
+
+- (2025-11-26) see you around... officer.
+- (2026-06-20) Spawns south of the Doherty Garage, just across the street. sometimes the normal firetruck spawns instead. just drive up and down the road until the right one spawns.
+
+======================================================================
+Police (Los Santos) (1 pts) - id 550977
+Store a Police (Los Santos) in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Police (Las Venturas) (1 pts) - id 550978
+Store a Police (Las Venturas) in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Police (San Fierro) (1 pts) - id 550979
+Store a Police (San Fierro) in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Ranger (1 pts) - id 550980
+Store a Ranger in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Rhino (5 pts) - id 550981
+Store a Rhino in the garage at Doherty Garage.
+0 comentario(s)
+
+
+======================================================================
+Cargobob (5 pts) - id 553288
+Land a Cargobob at the end of the Playa del Seville Pier.
+0 comentario(s)
+
+
+======================================================================
+Hunter (5 pts) - id 553289
+Land a Hunter at the parachute on top of The Emerald Isle.
+4 comentario(s)
+
+- (2025-10-23) If you unlocked both Leviathan and Hunter, approach the desert airport base from the west if you want Hunter to appear. The game is only able to spawn 1 at a time.
+- (2026-01-31) You can start heli hell race in las venturas airport and just fly the hunter you get for the race to emerald isle
+- (2026-02-06) There is no parachute on the top of that casino. I've checked all areas... 😂
+- (2026-04-08) Was taking a minute to unlock, but rotating towards south-east made it pop.
+
+======================================================================
+Leviathan (3 pts) - id 553290
+Land a Leviathan on top of the helipad at Los Santos Tower.
+1 comentario(s)
+
+- (2025-10-23) If you unlocked both Leviathan and Hunter, approach the desert airport base from the east if you want Leviathan to appear. The game is only able to spawn 1 at a time.
+
+======================================================================
+Maverick (1 pts) - id 553291
+Land a Maverick on top of the north side of the San Fierro Tower.
+5 comentario(s)
+
+- (2025-10-30) I don't understand this cheevo. Where do i specifically park it
+- (2025-11-01) https://gta.fandom.com/wiki/San_Fierro_Tower
+
+the building shaped in triangle just land the Maverick facing the north it will trigger the achievement
+- (2025-11-05) oh ok, i will try it rn
+- (2026-02-01) This is where it trigger for me, sorry for not included the cheevo popup, I was too slow taking the screenshot.
+
+
+
+https://imgur.com/a/xPz2CRF
+- (2026-11-24) this is the spot
+https://i.nuuls.com/mrxJo.png 
+https://i.nuuls.com/Xqee1.png 
+imgur alternative for uk
+
+======================================================================
+News Chopper (5 pts) - id 553292
+"Land" a News Chopper on top of the Missionary Hill Radio Tower.
+3 comentario(s)
+
+- (2026-03-01) I was overthinking with this one. You just have to land on one of the straight beams of the triangle just under the antennas.
+- (2026-06-20) Get the heli from the race in LV "Whirly Bird Checkpoint".
+- (2026-09-13) Pegue o heli de "Whirly Bird Checkpoint" lá nas corridas aéreas do Las Venturas. Pouse no triângulo, lá no topo da antena, na parte reta, é mais de boa
+
+======================================================================
+Police Maverick (1 pts) - id 553293
+Land a Police Maverick on top of Cock Rock.
+6 comentario(s)
+
+- (2025-10-29) For some reason, the achievement didn’t pop up. I decided to check the helicopter’s landing positions, and it landed in this spot: 
+
+
+
+https://imgur.com/a/eZ8bYiW
+- (2025-11-02) yeah just keep trying until you get it
+- (2025-11-27) apparently one spawns on top of the LSPD headquarters after "learning to fly" BUT if you're a badass, you can get 3 stars, land on top of a crane (jetpack or parachute), and snatch one right out of the sky. you have to make sure CJ can reach the door without falling, and it has to be a crane so the heli gets confused and can't hover above you.
+- (2026-06-10) Just turn around with L2 or R2 until you get it
+- (2026-10-14) Way too finicky
+- (2026-11-22) how???
+
+======================================================================
+Raindance (1 pts) - id 553294
+Land a Raindance next to the stunt ramp at the peak of Mount Chilliad.
+0 comentario(s)
+
+
+======================================================================
+Sea Sparrow (1 pts) - id 553295
+Land a Sea Sparrow at the parachute on top of Gant Bridge.
+2 comentario(s)
+
+- (2026-01-02) Next stand bridge on gant bridge with no easter and with parachute spawn in the middle
+- (2026-02-21) Look at the Gant Bridge on top left side of the map, the second notch goin up the bridge is the area you need to go. Land the Sparrow at the very top beside the parachute, I had to be right on the parachute for the cheevo to pop.
+
+======================================================================
+Sparrow (1 pts) - id 553296
+"Land" a Sparrow on top of The Big Ear.
+5 comentario(s)
+
+- (2025-10-28) This one weirdly took several MINUTES of flying on the tip-top only to pop after pausing/resuming. If you struggle, try to spam Start I guess?
+- (2026-01-28) @wretzky I also had to pause and unpause to get it to pop.
+- (2026-04-04) What exactly is the "top" of the big ear here?
+- (2026-04-09) The "top" of the Big Ear is the very tip of the giant satellite dish, it looks like a white cone or funnel on the map. I got it by floating over it, pointed west and going N to S.
+- (2026-09-13) Here: https://ibb.co/kt3mW18
+
+======================================================================
+Baggage (3 pts) - id 551329
+Store a Baggage in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Bus (3 pts) - id 551330
+Store a Bus in the garage at the Hashbury Safe House.
+2 comentario(s)
+
+- (2025-10-29) https://youtu.be/OOCmmNff3gw
+- (2026-01-08) Exactamente espere 10 segundos y aparecieron 3 buses
+
+
+
+https://youtu.be/FyJ1sxpPkpc
+
+======================================================================
+Cabbie (1 pts) - id 551331
+Store a Cabbie in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Caddy (3 pts) - id 551332
+Store a Caddy in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Cement Truck (3 pts) - id 551333
+Store a Cement Truck in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Coach (3 pts) - id 551334
+Store a Coach in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+DFT-30 (1 pts) - id 551335
+Store a DFT-30 in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Dozer (5 pts) - id 551336
+Store a Dozer in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Flatbed (1 pts) - id 551337
+Store a Flatbed in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Forklift (3 pts) - id 551338
+Store a Forklift in the garage at the Hashbury Safe House.
+1 comentario(s)
+
+- (2025-12-15) By the hangar. Easter Basin, San Fierro
+
+======================================================================
+Linerunner (1 pts) - id 551339
+Store a Linerunner in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Mower (5 pts) - id 551340
+Store a Mower in the garage at the Hashbury Safe House.
+2 comentario(s)
+
+- (2025-11-11) Tbh 7 years since i played this game i never knew that there was a mower lol
+- (2026-11-07) Me either.
+
+======================================================================
+Mule (1 pts) - id 553304
+Store a Mule in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Packer (1 pts) - id 551341
+Store a Packer in the garage at the Hashbury Safe House.
+1 comentario(s)
+
+- (2026-06-19) dont forget, you can push the back by running into it and push it into the garage diagonally that way
+
+======================================================================
+Roadtrain (1 pts) - id 551342
+Store a Roadtrain in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Securicar (5 pts) - id 551343
+Store a Securicar in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Stretch (3 pts) - id 551344
+Store a Stretch in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sweeper (5 pts) - id 551345
+Store a Sweeper in the garage at the Hashbury Safe House.
+3 comentario(s)
+
+- (2025-10-30) just imagine driving this piece of fecal matter without fastforwarding
+- (2026-08-18) I didn't just imagine it. I did it
+- (2026-11-24) real shame the flying cars cheat isn't allowed for this
+
+======================================================================
+Tanker (1 pts) - id 551346
+Store a Tanker in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Taxi (1 pts) - id 551347
+Store a Taxi in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Tow Truck (3 pts) - id 551348
+Store a Tow Truck in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Tractor (3 pts) - id 551349
+Store a Tractor in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Trashmaster (1 pts) - id 551350
+Store a Trashmaster in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Tug (3 pts) - id 551351
+Store a Tug in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Utility Van (3 pts) - id 551352
+Store a Utility Van in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Yankee (1 pts) - id 551353
+Store a Yankee in the garage at the Hashbury Safe House.
+0 comentario(s)
+
+
+======================================================================
+Blade (1 pts) - id 551321
+Store a Blade in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+Broadway (1 pts) - id 551322
+Store a Broadway in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+Remington (1 pts) - id 551323
+Store a Remington in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+Savanna (1 pts) - id 551324
+Store a Savanna in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+Slamvan (5 pts) - id 551325
+Store a Slamvan in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+Tahoma (1 pts) - id 551326
+Store a Tahoma in the garage at the Prickle Pine Safe House.
+3 comentario(s)
+
+- (2026-10-08) go get that car BEFORE getting all ballas turfs
+- (2026-10-24) Ballas sometimes spawn on street even if you erased them from map in Main set. I found some near Katie house and started gang war. They came with this car.
+- (2026-11-25) yeah if you wipe the ballas out it's ggs, this car becomes incredibly rare for some reason
+
+======================================================================
+Tornado (3 pts) - id 551327
+Store a Tornado in the garage at the Prickle Pine Safe House.
+15 comentario(s)
+
+- (2025-10-23) Marked as missable because, according to the GTA Wiki, the Tornado spawns in enemy gang-controlled areas and thus if you've wiped out every enemy gang forever then the Tornado will no longer spawn without cheats. If anyone has evidence to the contrary, do let the dev know and we'll un-missable it.
+- (2025-10-23) Was this the one  that had the unique skins?
+
+If so, you can still have a chance to aquire this vehicle while doing the vigilante missions. Sometimes a criminal might ride it.
+
+You can still get this car after taking every territory.
+
+I personally did that along time ago
+- (2025-10-23) Can confirm, I got it in vigilante missions. It might take an hour or two, the best strategy is to start the mission, drive to the car and if it isn't a Tornado then simply end and restart the mission.
+- (2025-10-23) yeah, here is a video with an example:
+
+https://youtu.be/HzNmkLKNgLk
+- (2025-11-03) no it shouldn't marked as missable 
+
+i was able to find it where you play the Reuniting the Families mission 
+
+near the house you enter to fight SWAT time inside 
+
+i was driving around and i find one of the vagos member drive it when i took it there was tons of it 
+
+luckily i spend 5 minutes until i find it
+- (2025-11-03) What are you talking about bro. This isn't marked as missable anymore since 24 October 2025....
+
+Our comments were before that change.
+- (2025-11-16) In addition to previous comments -- assuming the Vagos still have gang territories active, you can force this to spawn by driving in circles around the 8-track stadium in East Beach (just circle it inside the fence). The Tornado and Oceanic both have a chance to spawn parked inside the lot, as well as driving around the streets just outside the arena.
+- (2026-01-09) That was the most painful one... I had no luck trying to find this car on my 100% file with all Los Santos territories taken. No random spawns, no vigilante or firefighter missions helped here, relying on those made me stuck for hours.
+
+
+
+Fortunately, I had a few savefiles mid-story, one in the midst of doing Toreno missions. I could unlock the Prickly Pine savehouse by finishing up flying school. Tornado was then available in Los Santos in Vagos territories and I could drive it to the safehouse, mastering the set.
+
+
+
+If you're reading this - good luck!
+- (2026-01-28) I didn't have any luck finding this with my 100% save either. Luckily I made a save just before end of the line with most gang territories still active. Really thanking my past self right now.
+- (2026-06-17) my save game is bugged due to the territory bug (from flying the plane to the edge of the map), so i had vargos gang territory in doherty and this car is spawning left and right. at first i couldnt find it either but it spawns so commonly now
+- (2026-06-30) If you don't have vagos' turfs anymore, you must trigger gang territory glitch. Just fly to any side of map for 20-30 minutes (the best way is fly by Hydra from Ganton if you have already mastered the main SA set), don't pause the game. After 20-30 minutes just die (drow or launch the rocket from Hydra falling to the ocean). After that, random districts must belong to various gangs. Find any Vagos turf but don't trigger the gang war because of weak gangs without their transport. Ride in that turf and you will find random npc driving Vagos' vehicle. I found my Tornado in SF near city hall
+- (2026-07-06) I got all territories doing the turning on and off Vigilante at the start of the third wave and gang members and their cars still spawn on my save, they just don't fight for territory but they keep spawning
+
+During the mission "Saint Mark's Bistro", Bayside Marina usually gets marked as Vago's territory, u can get it there too
+- (2026-08-23) If you use the memcard folder like me (wich i highly recommend), go to the folder with GTA saves, there will be plenty of "deleted" saves that the game makes by itself, deleting the _pcsx2_deleted_ will make the save usable again, just make sure to change the number of the slot before the name of the mission
+- (2026-09-12) If you accidentally take over all Vagos' controlled territories before getting this car, it can still spawn during vigilante mission level 1 and 2. At that point it's the only way of getting it unless you want to try the territory glitch to spawn some more Vagos around. Wouldn't recommend it as that glitch messes around with other cars spawning in the territories it affects.
+- (2026-10-24) Sometimes game glitches without going far into sea. I found some Vagos in San Fierro and started gang war.
+
+======================================================================
+Voodoo (1 pts) - id 551328
+Store a Voodoo in the garage at the Prickle Pine Safe House.
+0 comentario(s)
+
+
+======================================================================
+BF-400 (1 pts) - id 551311
+Store a BF-400 in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Faggio (1 pts) - id 551312
+Store a Faggio in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+FCR-900 (3 pts) - id 551313
+Store a FCR-900 in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Freeway (1 pts) - id 551314
+Store a Freeway in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+HPV-1000 (1 pts) - id 551315
+Store a HPV-1000 in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+NRG-500 (3 pts) - id 551316
+Store an NRG-500 in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+PCJ-600 (1 pts) - id 551317
+Store a PCJ-600 in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Pizzaboy (3 pts) - id 551318
+Store a Pizzaboy in the garage at the Rockshore West Safe House.
+10 comentario(s)
+
+- (2025-11-16) For anyone struggling with this one, there is a tiny parking lot just southeast of the AC Tower hangar (the one with an old trailer), which frequently loads motorcycles of all types. Buzz it back and forth with the jetpack and a Pizzaboy will eventually spawn there.
+- (2026-01-07) Encontre la moto en Ocean Docks, no estaba estacionada, se la robe a un repartidor
+- (2026-01-09) This shi never spawns
+- (2026-01-11) Tip: go to Ocean Docks or the SF airport
+- (2026-02-10) i found pizza guy at fort carson
+- (2026-06-13) https://cdn.discordapp.com/attachments/396504131088547842/1515257777751068824/image.png?ex=6a2e5946&is=6a2d07c6&hm=ab324405821386f733abbc93072ab8f8ff547464461960410e0af4dbfef275a8& Found it exactly here in Fort Carson.
+- (2026-08-01) If possible you can use the one in Ice Cold Killa. If you destroy Jizzy's car before entering the strip club he will escape in a pizzaboy, keep it until you can buy this house and you would skip all the searching.
+- (2026-09-13) Get yourself a Faggio. Go with it to the industrial area in LV where there's a Well Stacked Pizza, on the north. Just drive through there for a couple of minutes and a Pizzaboy will appear
+- (2026-10-13) Managed to steal one while doing the Baggage car mini-train contraption near the freeway in Hunter Quarry. Cant believe how insanely rare this bike is.
+- (2026-10-28) I know this is not how it works but honestly, marking it as missable would've done more good than harm considering the alternative is a rare RNG check.
+In the end I just got it from ice cold killa and I'll store it once I unlock LV again, but I kinda wish I could've done this in my original playthrough.
+Was also lucky with the tornado because I had some saves at the flying school and the car can still spawn even if gang territories aren't active
+
+======================================================================
+Sanchez (1 pts) - id 551319
+Store a Sanchez in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Wayfarer (1 pts) - id 551320
+Store a Wayfarer in the garage at the Rockshore West Safe House.
+0 comentario(s)
+
+
+======================================================================
+Bandito (3 pts) - id 551304
+Store a Bandito in the garage at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+BF Injection (1 pts) - id 551305
+Store a BF Injection in the garage at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Dune (5 pts) - id 551306
+Store a Dune in the garage at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Monster (3 pts) - id 551307
+Store a Monster in the garage at the Abandoned AC Tower.
+1 comentario(s)
+
+- (2026-06-19) can be gotten from import board.
+
+======================================================================
+Monster (Yellow Checkered) (5 pts) - id 551308
+Store a Monster (Yellow Checkered) in the garage at the Abandoned AC Tower.
+1 comentario(s)
+
+- (2026-04-25) This is at the LS Forum parking lot after completing 8-Track
+
+======================================================================
+Monster (White Checkered) (5 pts) - id 551309
+Store a Monster (White Checkered) in the garage at the Abandoned AC Tower.
+4 comentario(s)
+
+- (2025-10-23) Was this michelle car?
+
+If so this isn't actually missable.
+
+Even if you kill her, you can still respawn Michelle and try to date her again after collecting all the oysters.
+- (2026-06-19) Yep, its the michelle one. i think i also figured out how the gf spawns work. i think this has to do with the prevention of losing gf progress when you are not in the city, so if you havent been in the same city a consecutive time, they dont spawn. so save in a SF a couple times in a row to skip 7 days of "city activity" and she and katie spawn. you can also get busted or wasted to skip days, i think saving X times is faster.
+- (2026-07-02) I don't know why this Monster doesn't spawns for me. I playing the save I made after mastering the main set (Michelle's relationship on 100%). I skipped 10 days in SF by saving/loading in SF, waited near her house, but Monster still doesn't spawns
+- (2026-07-02) Ok, fixed it after loading save that I made on other slot. On this save also I made gang territory glitch
+
+======================================================================
+Quad (1 pts) - id 551310
+Store a Quad in the garage at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+AT-400 (5 pts) - id 551294
+Enter the AT-400 whilst in Verdant Meadows.
+7 comentario(s)
+
+- (2025-10-26) Location: Las Venturas Airport in the Giant Hangar on the south
+
+
+
+In case you dont want to get the stairs just to do this, you can use the stuntplane nearby to reach the door and enter lol
+- (2025-11-02) You can also reach the plane using the Rustler from getting all Bronze in the Pilot School
+- (2025-11-10) You can also park the at-400 on top of the collapsed house at the end of the runway and get in that way
+- (2026-03-15) just spent a good 20 minutes trying to finangle it into the hangar, and then i realized the achievement just wants you to enter it while in the airfield XD Goes to show you should always read the description carefully
+- (2026-06-10) Landed close to one of abandoned plains near the runway. The door of at-400 must be very close to an abandoned plane. Exit and re-enter. Easy peasy!
+- (2026-09-13) Careful when driving this thing. Do as Klius said and it will be fine
+- (2026-09-15) tks Kilus, that was perfect
+
+======================================================================
+Beagle (3 pts) - id 551295
+Store a Beagle in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Cropduster (3 pts) - id 551296
+Store a Cropduster in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Dodo (1 pts) - id 551297
+Store a Dodo in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Hydra (5 pts) - id 551298
+Store a Hydra in the hangar at the Abandoned AC Tower.
+2 comentario(s)
+
+- (2026-02-25) Start the air race Military Service in Las Venturas. The race will start you in a Hydra at your airfield hanger. Park the Hydra inside, run out the hanger and let the doors close before the timer runs out from you being away from the plane. Then just go back to your hanger, open and close the doors and it will pop.
+- (2026-06-01) Theres always one available at abandoned ac tower airfield after the mission "Vertical Bird"
+
+======================================================================
+Nevada (3 pts) - id 551299
+Store a Nevada in the hangar at the Abandoned AC Tower.
+5 comentario(s)
+
+- (2025-11-19) Getting the nevada in the hangar was a pain i the ass it should be a three instead of a one point
+- (2026-01-10) Agreed, this shouldve been a 3 pointer
+- (2026-02-02) This one isn't that hard, just position it diagonally so most of it is inside the hangar, then get out and push it inside on foot.
+- (2026-07-19) I got this achievement while doing Base Set. I stored this plane for fun. How it's possible without Compatibility Patch?
+- (2026-10-05) PELO AMOR DE DEUS QUE AVIÃO DESGRAÇADO
+
+======================================================================
+Rustler (1 pts) - id 551300
+Store a Rustler in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Shamal (1 pts) - id 551301
+Store a Shamal in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Skimmer (3 pts) - id 551302
+Store a Skimmer in the hangar at the Abandoned AC Tower.
+2 comentario(s)
+
+- (2026-05-13) The 60 FPS patch can mess things up and make it impossible to take the plane off
+- (2026-09-13) I just parked this in front of the hangar and pushed it inside
+
+======================================================================
+Stuntplane (3 pts) - id 551303
+Store a Stuntplane in the hangar at the Abandoned AC Tower.
+1 comentario(s)
+
+- (2026-02-25) Start the air race Barnstorming in Las Venturas and fly the Stuntplane to your hanger at your airfield and park it in the hanger. Run out the hanger and let the doors close before the timer runs out from you being away from the plane. Then just go back to your hanger, open and close the doors and it will pop.
+
+======================================================================
+Admiral (1 pts) - id 551272
+Store an Admiral in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Elegant (1 pts) - id 551273
+Store an Elegant in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Emperor (3 pts) - id 551274
+Store an Emperor in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Glendale (1 pts) - id 551275
+Store a Glendale in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Glendale (Junk) (5 pts) - id 551276
+Store a Glendale (Junk) in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Greenwood (1 pts) - id 551277
+Store a Greenwood in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Intruder (1 pts) - id 551278
+Store an Intruder in the garage at the Paradiso Safe House.
+8 comentario(s)
+
+- (2025-11-16) There's a C-shaped motel on the southeast coast of Flint County, far east of Angel Pine. The Intruder spawns there, and is easy to distinguish since nearly all the other cars are two-door sedans. If you move to the building to the north of the motel, that's usually far enough to spawn fresh cars.
+- (2025-11-29) i'm still struggling with this one. the above method hasn't working for me, nor have any others so far. i have observed something interesting though.
+
+
+
+most players suggest driving a similar car to the one you're trying to find, but this usually results in the game spawning duplicates of your car and only a few other models, to save on memory.
+
+however, if you're driving a specific car in a place where it doesn't fit in (for example, a Walton in San Fierro), the game prefers to spawn a wide variety of cars from the area's pool, probably to avoid spawning Waltons where they don't belong. so perhaps that could yield results?
+- (2025-11-29) I don't recommend driving near there at all, actually. Load a save from the airport and grab the jetpack, then fly back and forth over the C-motel (from the building north along the road to the gas station south/west of there) and that will guarantee non-influenced car spawns (since the jetpack isn't a vehicle in the sense that it doesn't influence cars).
+- (2025-11-30) i finally found one riding a Freeway around Los Santos. i honestly don't think there's a method to this other than luck, since the wiki doesn't mention any programmed Intruder spawns (unlike for example, the Majestic, which always tries to spawn in the parking lot under the Mulholland Intersection.)
+- (2026-02-02) Took like an hour to find, got one in commerce, near the perishing square where the police department is.
+- (2026-04-28) I found one without even trying. Not sure if it’s related, but I took a Feltzer out of the Palomino Creek garage and saw like three Intruders lined up at the street. If you’re struggling, maybe try the same and see if you get lucky.
+- (2026-07-06) I was able to find one really fast with Trogdor's method
+- (2026-10-31) I found one on motorway next to gas station Trogdor mentioned.
+
+======================================================================
+Merit (1 pts) - id 551279
+Store a Merit in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Nebula (1 pts) - id 551280
+Store a Nebula in the garage at the Paradiso Safe House.
+1 comentario(s)
+
+- (2025-11-06) I had trouble finding one of these quickly, they can be found driving around near Jizzy's strip club
+
+======================================================================
+Oceanic (1 pts) - id 551281
+Store an Oceanic in the garage at the Paradiso Safe House.
+4 comentario(s)
+
+- (2025-10-28) Found one outside the Santa Maria beach safehouse on a 100% save file with all territories done
+- (2025-11-16) If the Vagos still have gang territories active, you can force this to spawn by driving in circles around the 8-track stadium in East Beach (just circle it inside the fence). The Tornado and Oceanic both have a chance to spawn parked inside the lot, as well as driving around the streets just outside the arena.
+- (2026-08-19) Some random woman was driving one in east beach, right of the stadium on the long road
+- (2026-10-06) can spawn on firefighter missions
+
+======================================================================
+Perennial (1 pts) - id 551282
+Store a Perennial in the garage at the Paradiso Safe House.
+1 comentario(s)
+
+- (2026-02-07) Spawned literally outside the garage after I dropped off the Vincent, LMAO. Just check the road outside your front door.
+
+======================================================================
+Premier (3 pts) - id 551283
+Store a Premier in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Primo (1 pts) - id 551284
+Store a Primo in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Regina (1 pts) - id 551285
+Store a Regina in the garage at the Paradiso Safe House.
+1 comentario(s)
+
+- (2025-11-06) You can find these driving around the town in Angel Pine
+
+======================================================================
+Romero (3 pts) - id 551286
+Store a Romero in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sentinel (1 pts) - id 551287
+Store a Sentinel in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Solair (1 pts) - id 551288
+Store a Solair in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Stafford (5 pts) - id 551289
+Store a Stafford in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sunrise (1 pts) - id 551290
+Store a Sunrise in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Vincent (1 pts) - id 551291
+Store a Vincent in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Washington (1 pts) - id 551292
+Store a Washington in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Willard (1 pts) - id 551293
+Store a Willard in the garage at the Paradiso Safe House.
+0 comentario(s)
+
+
+======================================================================
+Alpha (3 pts) - id 551663
+Store an Alpha in the garage at the Santa Maria Beach House.
+2 comentario(s)
+
+- (2026-08-11) Начинаете гонку San Fierro Fastlane, едете в гараж в Doherty и взрываете себя до состояния Wasted. Машина сохранится.
+- (2026-08-19) you don't have to blow yourself up. just put it in a garage, make sure the door closes and run out the timer. then go and get it
+
+======================================================================
+Banshee (3 pts) - id 551664
+Store a Banshee in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Buffalo (3 pts) - id 551665
+Store a Buffalo in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Bullet (3 pts) - id 551666
+Store a Bullet in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Cheetah (3 pts) - id 551667
+Store a Cheetah in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Comet (3 pts) - id 551668
+Store a Comet in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Euros (5 pts) - id 551669
+Store a Euros in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Infernus (3 pts) - id 551670
+Store an Infernus in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Phoenix (3 pts) - id 551671
+Store a Phoenix in the garage at the Santa Maria Beach House.
+1 comentario(s)
+
+- (2025-11-01) For those unaware of this (or have possibly forgotten from not playing the main set for so long), you can get one easily by doing the following:
+
+
+
+- Head to the San Fierro Race Tournament
+
+
+
+- Choose "San Fierro Hills"
+
+
+
+- Ignore the race route and drive the Phoenix back to any San Fierro garage that has room
+
+
+
+- Wait to get disqualified from the race
+
+
+
+- Save the game
+
+
+
+- Profit by driving it back to Santa Maria in Los Santos
+
+======================================================================
+Super GT (3 pts) - id 551672
+Store a Super GT in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Turismo (3 pts) - id 551673
+Store a Turismo in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Windsor (3 pts) - id 551674
+Store a Windsor in the garage at the Santa Maria Beach House.
+1 comentario(s)
+
+- (2026-06-01) Took the car from "A home in the hills" after completing the mission to the beach house. you should be close to it when blowing up the target.
+
+======================================================================
+ZR-350 (3 pts) - id 551675
+Store a ZR-350 in the garage at the Santa Maria Beach House.
+0 comentario(s)
+
+
+======================================================================
+Huntley (1 pts) - id 551676
+Store a Huntley in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Landstalker (1 pts) - id 551677
+Store a Landstalker in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Mesa (5 pts) - id 551678
+Store a Mesa in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Patriot (5 pts) - id 551679
+Store a Patriot in the garage at the El Corona Safe House.
+1 comentario(s)
+
+- (2026-04-06) If you have trouble finding one you can get one in the Easter Basin Naval Station (west of the NE tip of the airport landing strip) in San Fierro. The immediate left after the checkpoint will lead to the north dock where a Patriot will be parked on the right. A Barracks truck can also be found if you circle counter-clockwise around the back.
+
+BE WARNED: you will incur a 5-star wanted rating if you trespass. There is a Pay 'n' Spray nearby so you might get away with it.
+
+======================================================================
+Rancher (1 pts) - id 551680
+Store a Rancher in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sadler (1 pts) - id 551681
+Store a Sadler in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sadler (Junk) (5 pts) - id 551682
+Store a Sadler (Junk) in the garage at the El Corona Safe House.
+2 comentario(s)
+
+- (2026-08-11) Эта версия Sadler появляется позади АЗС в Montgomery.
+- (2026-10-09) I found it at Hampton Barns, near the trailer.
+
+======================================================================
+Sandking (3 pts) - id 551683
+Store a Sandking in the garage at the El Corona Safe House.
+0 comentario(s)
+
+
+======================================================================
+Elegy (3 pts) - id 551684
+Store an Elegy in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Flash (3 pts) - id 551685
+Store a Flash in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Jester (3 pts) - id 551686
+Store a Jester in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Stratum (3 pts) - id 551687
+Store a Stratum in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Sultan (3 pts) - id 551688
+Store a Sultan in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Uranus (3 pts) - id 551689
+Store a Uranus in the garage at the Dillimore Safe House.
+0 comentario(s)
+
+
+======================================================================
+Benson (1 pts) - id 551821
+Store a Benson in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Berkley's RC Van (5 pts) - id 551822
+Store a Berkley's RC Van in the garage at the Fort Carson Safe House.
+1 comentario(s)
+
+- (2025-11-03) https://www.youtube.com/watch?v=C5D4GxJ6A6E
+
+======================================================================
+Bobcat (1 pts) - id 551823
+Store a Bobcat in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Boxville (1 pts) - id 551824
+Store a Boxville in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Boxville (Burglary) (3 pts) - id 551825
+Store a Boxville (Burglary) in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Burrito (1 pts) - id 551826
+Store a Burrito in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Camper (1 pts) - id 551827
+Store a Camper in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Journey (3 pts) - id 551829
+Store a Journey in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Moonbeam (1 pts) - id 551830
+Store a Moonbeam in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Mr. Whoopee (3 pts) - id 551831
+Store a Mr. Whoopee in the garage at the Fort Carson Safe House.
+3 comentario(s)
+
+- (2025-11-19) You can get it from the resting stop at las payasadas, but for some reason you have to enter las payasadas from the west to make it spawn. If you try to enter from east then you will get the hotdog van to spawn
+- (2026-06-02) Really putting the "cream" in "ice cream".
+- (2026-06-28) Thanks CharlieBaltao2, got one there just like you said
+
+======================================================================
+Newsvan (3 pts) - id 551832
+Store a Newsvan in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Pony (1 pts) - id 551833
+Store a Pony in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Rumpo (1 pts) - id 551834
+Store a Rumpo in the garage at the Fort Carson Safe House.
+1 comentario(s)
+
+- (2025-11-07) You can find these parked outside of Hunter Quarry
+
+======================================================================
+Walton (1 pts) - id 551836
+Store a Walton in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Yosemite (1 pts) - id 551835
+Store a Yosemite in the garage at the Fort Carson Safe House.
+0 comentario(s)
+
+
+======================================================================
+Combine Harvester (5 pts) - id 551837
+Store a Combine Harvester in the hangar at the Abandoned AC Tower.
+4 comentario(s)
+
+- (2026-02-03) If it's locked with the driver inside, headshot them and they'll fall out, unlocking the door.
+- (2026-06-17) its incredible how easy this thing can land on its roof, i didnt expect that
+- (2026-09-16) does anybody have a video of this? For me it simply doesnt fit in the garage..
+- (2026-11-13) Not the garage. The hanger.
+
+======================================================================
+Dumper (5 pts) - id 551838
+Store a Dumper in the hangar at the Abandoned AC Tower.
+1 comentario(s)
+
+- (2025-10-31) Guaranteed spawns in the Las Venturas quarry after you've completed the Asset for it.
+
+
+
+But if you haven't completed the asset, you can just do one of the quarry missions that has a Dumper, beat or fail the mission without destroying the vehicle and then take it the Verdant Meadows Hangar.
+
+======================================================================
+Hotdog (3 pts) - id 551828
+Store a Hotdog in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Bloodring Banger (5 pts) - id 551839
+Store a Bloodring Banger in the garage at The Johnson House.
+0 comentario(s)
+
+
+======================================================================
+Hotknife (5 pts) - id 551840
+Store a Hotknife in the garage at The Johnson House.
+1 comentario(s)
+
+- (2025-11-04) Can be obtained in rare instances in Vigilante Missions 1 & 2.  Just keep trying if you're like me and can't get all golds in driving school.
+
+======================================================================
+Hotring Racer (5 pts) - id 551841
+Store a Hotring Racer in the garage at The Johnson House.
+0 comentario(s)
+
+
+======================================================================
+Kart (5 pts) - id 551842
+Store a Kart in the garage at The Johnson House.
+1 comentario(s)
+
+- (2026-06-17) Theres a spawn really close to Johnson House, its under the bridge between Johnson House and the 8-track Stadium, on the ramp on the side closer to the stadium. idk if that requires 100% file or any other condition to spawn there but it was there for me.
+
+======================================================================
+Vortex (5 pts) - id 551843
+Store a Vortex in the garage at The Johnson House.
+1 comentario(s)
+
+- (2025-10-26) Locations: https://en.wikigta.org/wiki/Vortex_location_(GTA_San_Andreas)
+
+======================================================================
+Articulated Trailer (5 pts) - id 553297
+Store an Articulated Trailer in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Articulated Trailer (Hopper) (5 pts) - id 553298
+Store an Articulated Trailer (Hopper) in the hangar at the Abandoned AC Tower.
+2 comentario(s)
+
+- (2026-01-06) Where do you find these?
+- (2026-05-10) One spawns just outside of SF docks at Eastern Basin (Near the Container Crane)
+
+======================================================================
+Articulated Trailer (Short) (5 pts) - id 553299
+Store an Articulated Trailer (Short) in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Baggage Box (5 pts) - id 553300
+Store a Baggage Box in the hangar at the Abandoned AC Tower.
+6 comentario(s)
+
+- (2025-10-24) Location: https://imgur.com/a/EOMCvLk
+- (2026-03-10) Just a tip, you can link both baggages and make a train, but it's quite hard to align, and is quite easily disrupted by any collision, not worth it.
+- (2026-05-06) No me aparece. Tiene algún horario especifico de Spawn?
+- (2026-05-06) Olvidando, ya apareció. Parece que al haber tantos aviones no spawnean donde deberían. La solución es llegar lo mas rápido al lugar antes que se carguen otros vehiculos.
+- (2026-10-10) im such a mad man, that i tried to attach both baggage boxes + the Tug Stairs for a Frankenstein-esque experiment of mental resilience. Alas, it can't be done without one of the boxes tumbling the little car around, and violently detaching both ends of the mini-train, usually flipping and blowing up.
+- (2026-11-24) seems like you can't do 2 at a time, only the one directly attached to the baggage registers as the 2nd attachment will just despawn
+
+======================================================================
+Baggage Box (Open) (5 pts) - id 553301
+Store a Baggage Box (Open) in the hangar at the Abandoned AC Tower.
+4 comentario(s)
+
+- (2025-10-24) Two locations: https://imgur.com/a/5zB63BN
+- (2026-03-10) Just a tip, you can link both baggages and make a train, but it's quite hard to align, and is quite easily disrupted by any collision, not worth it.
+- (2026-10-26) Gotta love it when you finally get there and neither garage door wants to open until after the baggage box has blown up and despawned
+- (2026-10-28) Guess between the bike, the flying school unlocks, 1 and 2 cars in each garage *and* the baggage + baggage box, they were too many vehicles loaded at once, so I emptied them and they started working again
+
+======================================================================
+Farm Plow (5 pts) - id 553302
+Store a Farm Plow in the hangar at the Abandoned AC Tower.
+4 comentario(s)
+
+- (2025-12-03) I thought this thing was just a prop until playing this set. If you bring a tractor from the countryside, you can get one of these at the farm northwest of the Cluckin' Bell in Tierra Robada.
+- (2025-12-30) Make sure your hangar is able of holding both the tractor and the plow otherwise it'll only save the tractor. Best of luck y'all.
+- (2026-02-03) In which world does it make sense for this stupid thing to explode when it flips over... very cool, rockstar
+- (2026-04-19) @ParasiticPenisWasp To prevent this from happening, I usually unhitch the trailer.
+
+======================================================================
+Petrol Tanker (5 pts) - id 551820
+Store a Petrol Tanker in the hangar at the Abandoned AC Tower.
+0 comentario(s)
+
+
+======================================================================
+Tug Stairs (5 pts) - id 553303
+Store a Tug Stairs in the hangar at the Abandoned AC Tower.
+23 comentario(s)
+
+- (2025-10-24) Fuck me... the hardest part of this isn't finding it, as it does spawn in LSIA and SFIA; but getting it to the hangar in Verdant Meadows. Due to the stairs short wheel base and top heaviness, you have to be careful how you drive with this...
+
+
+
+Take a turn too tight, a downhill crest too fast, get rear ended on the highway, flying off a cliff or even physics via taking the railroads will cause it to fall over...
+
+
+
+Oh, and don't get rid of this immediately, as it will be required for the AT-400 cheevo.
+- (2025-10-26) Hello Ethan Hunt, we have found you a task that only you can handle.
+
+
+
+Now I know the plot of the next Mission Impossible movie.
+- (2025-10-27) This fucker is a real bastard, let me tell you.
+- (2025-10-28) My respects to everyone who get the achievement and crossed the highway without being hit by traffic.
+- (2025-11-03) i used the train way the moment you leave SNIA just go straight to the train way drive it until you reach the Fort Carson Safe House 
+
+then drive it to the military area and to the hanger 
+
+it was my first try and it was pretty easy
+- (2025-11-10) Yesterday I went outside, to a park merely a few steps away from home. There I met an old, haggard man, begging for scraps of money. On a whim, I decided to talk to him. I offered him 5€ before asking him: "how are you?" To which he replied: "Store a Tug Stairs in the hangar at the Abandoned AC Tower"
+
+
+
+I wept like I never wept before, for I understood how miserable this man's life was.
+- (2025-11-14) Here's my route. Don't be afraid of hitting the gas; slow routes are way more patience draining
+
+https://x.com/jom_evil/status/1989455297547780194?s=20
+- (2025-12-03) i can't believe i got this on my first try.
+
+
+
+i recommend you avoid as much highway as possible, as lightning fast traffic is the apex predator here. i don't recommend the railroads though, as any little bump is also a major threat. the less turns in your route, the better, and turn very lightly (use that analog stick). be careful of hills; a climb too steep could very well send you rolling back down and at that point, the fate of the stairs is a dice roll. but also, going downhill too fast can make things unstable, so let go of the gas as needed.
+
+
+
+i used the stuntplane for the AT-400 so this was actually my final cheevo, and i think it's a good final challenge overall.
+
+i guess i'll have to play something else now...
+- (2026-01-21) It's an awesome detail that the stairs have health, that definitely makes complete sense. More proof Rockstar truly were ahead of the curve
+- (2026-01-22) 22 years of playing this game and I never knew you could tow the stairs.
+
+Pretty easy if you follow the route in the above URL.
+- (2026-02-03) Followed the route from @Gyakon and got it first try no trouble.
+- (2026-02-14) @supertype1: yeah, and when the stairs fell down. it EXPLODES like some 1940s cartoon! great logic by blockheadstar xD
+- (2026-03-12) Guys, you don't need to drive all the way from Los Santos to Las Venturas. You can tow the stairs from the San Fierro airport and take the parking lot exit (the one you go through during the Ran Fa Li mission). From there, you just need to survive crossing the main bridge and the main highway in Las Venturas.
+
+
+
+Super free, got it on my first try after crossing the big bridge! c:
+- (2026-03-15) Is there a trick you used to get it through the parking lot exit @Raeyene ? Cause I have tried to get it through but the little tunnel to get out is too short and the stairs freak out and end up blowing up ever single time once they hit the ceiling
+
+
+
+I have managed to get it out of the airport a couple times just by jumping off that bridge that spans over the entrance, but it's risky because it'll blow up 99% of the time, but if there's an easier way to get it out for sure I'd love to hear it XD
+- (2026-03-16) @Killerkitten753 here's a video of what I did, hopefully it makes it clearer:
+
+
+
+https://www.youtube.com/watch?v=kt6WggqI15w
+- (2026-04-21) WHY DOES A FUCKING PAIR OF STAIRS EXPLODE
+- (2026-07-14) wasent to hard. this was the route i took. ive marked where the asshole drivers are and where you should try to drive slow https://imgur.com/a/J7DAZGi
+- (2026-08-11) просто старайтесь ехать по обочине. в отличие от Baggage box - Stairs переворачивается и не взрывается, у него есть достаточно большое количество хп.
+- (2026-09-04) Ah! I almost forgot. I made a video back when I completed this achievement. I did this route in Los Santos, which took a bit longer, but you can try doing it in San Fierro too.
+
+If anyone is struggling to get this achievement and needs some help, you can check out my video here:
+
+www.youtube.com/watch?v=yEy8ip3SxC8
+- (2026-09-07) Reading the comments made me wary of this one but the whole drive from LS airport to the hangar was just a long slog, nothing difficult. Didn't follow any particular route, just exercised some caution crossing the highway junctions.
+- (2026-09-13) Get one w the Baggage in SF airport. Fall through the bridge to the streets, then follow the train tracks till u get to verdant meadows
+- (2026-10-05) Eu reboquei junto com as duas caixas e devo dizer que é difícil colocar os 3 de uma só vez mas fiquei com preguiça de levar um por vez e segui o caminho normal da rodovia
+- (2026-10-10) As the previous comments suggest, attaching a Baggage Box along with the Stairs seems to help with stabilizing the whole mini-train contraption and prevent an easy detachment. If you can do both baggage boxes and Stairs in one run, all my kudos to you.
+

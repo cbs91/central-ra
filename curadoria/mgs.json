@@ -1,0 +1,956 @@
+{
+  "id": "mgs",
+  "titulo": "Metal Gear Solid",
+  "console": "PlayStation",
+  "sets": [
+    11244
+  ],
+  "nomes_sets": {
+    "11244": "Jogo base"
+  },
+  "wiki": "https://metalgear.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Infiltração",
+    "História · Ocelot e o tanque",
+    "História · Ninja e Psycho Mantis",
+    "História · Sniper Wolf e tortura",
+    "História · Torre de comunicação",
+    "História · Disco 2 até o REX",
+    "Finais",
+    "Itens",
+    "Codec e segredos",
+    "Meryl",
+    "C4 e armadilhas",
+    "Dificuldade e ranking",
+    "VR Missions"
+  ],
+  "truques": "**Plano de jogadas:** 1ª jogada resistindo à tortura (final da Meryl, bandana). 2ª no mesmo save desistindo (final do Otacon, camuflagem). A 3ª no mesmo save solta o smoking. O Big Boss rank exige um arquivo novo, sem camuflagem nem bandana.\n**\"Sem bandana\"** aparece em muitas: a bandana dá munição infinita e desliga o desafio. Um ícone de desafio aparece no canto da tela enquanto ele está valendo.\n**Saves:** salve com a Mei Ling antes de cada chefe e guarde cópias no cartão. Vários desafios dependem de voltar a um ponto anterior.\n**Alertas contam:** até 10 alertas o rato come a PAL key; mais de 10, o cartão cai no esgoto.\n**Psycho Mantis:** deixe o controle 2 mapeado na porta 2.\n**Disco 2:** troque pelo menu Disk Options do RetroArch.",
+  "alertas": [
+    {
+      "t": "Antes de sair da prisão",
+      "fecha": 81342,
+      "c": [
+        81339,
+        81340,
+        81341,
+        81343
+      ]
+    },
+    {
+      "t": "Durante a batalha da prisão",
+      "fecha": 81345,
+      "c": [
+        81344
+      ]
+    },
+    {
+      "t": "Na luta com o Ocelot",
+      "fecha": 81345,
+      "c": [
+        81346,
+        81347
+      ]
+    },
+    {
+      "t": "Na luta com o tanque",
+      "fecha": 81348,
+      "c": [
+        81349
+      ]
+    },
+    {
+      "t": "Antes e durante o ninja",
+      "fecha": 81352,
+      "c": [
+        81350,
+        81353
+      ]
+    },
+    {
+      "t": "Antes e durante o Psycho Mantis",
+      "fecha": 81354,
+      "c": [
+        81355,
+        81356,
+        81357,
+        81422
+      ]
+    },
+    {
+      "t": "Primeira luta com a Sniper Wolf",
+      "fecha": 81358,
+      "c": [
+        81359
+      ]
+    },
+    {
+      "t": "Na tortura e na fuga da cela",
+      "fecha": 81363,
+      "c": [
+        81361,
+        81362,
+        81426,
+        81427
+      ]
+    },
+    {
+      "t": "Na torre e no Hind",
+      "fecha": 81369,
+      "c": [
+        81364,
+        81365,
+        81366,
+        81401,
+        81368,
+        81409
+      ]
+    },
+    {
+      "t": "Antes de sair do Snowfield",
+      "fecha": 81371,
+      "c": [
+        81429,
+        81372,
+        81374,
+        81373
+      ]
+    },
+    {
+      "t": "No elevador de carga e no Raven",
+      "fecha": 81376,
+      "c": [
+        81375,
+        81410,
+        81377,
+        81378
+      ]
+    },
+    {
+      "t": "PAL key (depende do número de alertas)",
+      "fecha": 81381,
+      "c": [
+        81379,
+        81380
+      ]
+    },
+    {
+      "t": "Na luta com o REX",
+      "fecha": 81385,
+      "c": [
+        81383,
+        81384
+      ]
+    },
+    {
+      "t": "Na luta e na fuga com o Liquid",
+      "fecha": 81386,
+      "c": [
+        81387,
+        81388
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "💾 Faça cópias do save antes de cada chefe",
+      "d": "Quase todos os desafios de chefe só valem naquela luta. Com uma cópia no cartão, dá pra voltar e tentar de novo sem refazer o jogo.",
+      "some_com": 81386
+    },
+    {
+      "t": "🎭 Final da Meryl x final do Otacon",
+      "d": "Resistir à tortura dá o final da Meryl; desistir dá o do Otacon. Pra conquista do smoking, zere duas vezes no mesmo save, uma com cada final.",
+      "some_com": 81391
+    }
+  ],
+  "checklists": {
+    "81395": [
+      {
+        "h": "Paredes falsas do arsenal (C4)"
+      },
+      {
+        "l": "Parede norte, à esquerda do elevador"
+      },
+      {
+        "l": "Parede norte, à direita do elevador"
+      },
+      {
+        "l": "Terceira da parede norte"
+      },
+      {
+        "l": "Canto sudoeste"
+      },
+      {
+        "l": "Corredor depois do canto sudoeste"
+      },
+      {
+        "l": "Entrada da sala do Ocelot (e a da direita dela)"
+      }
+    ]
+  },
+  "ligadas": [
+    [
+      81360,
+      81361,
+      81362
+    ],
+    [
+      81379,
+      81380
+    ],
+    [
+      81389,
+      81390,
+      81391
+    ],
+    [
+      81396,
+      81440,
+      81441,
+      81442
+    ],
+    [
+      81443,
+      81444
+    ],
+    [
+      81433,
+      81434
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 81339,
+      "t": "Dropping Some Eaves",
+      "g": 0,
+      "w": "Prisão",
+      "tip": "Precisa ter **causado um alerta** antes: sem alerta os guardas não falam do intruso.\nDeixe o SOCOM pra trás pra ter as cenas do duto do 1F. Na bifurcação do duto, vá pela esquerda (tem uma ração na frente da grade)."
+    },
+    {
+      "id": 81340,
+      "t": "I'm Not Being Stealthy At All!",
+      "g": 0,
+      "w": "Prisão",
+      "tip": "Mesma regra: só rola depois de ser visto ou de matar um guarda no caminho."
+    },
+    {
+      "id": 81341,
+      "t": "Missing Something",
+      "g": 0,
+      "w": "Prisão",
+      "tip": "Ao contrário das outras duas: chegue ao duto **sem ser visto nenhuma vez** (os 3 guardas das docas, os 2 do heliporto e o da passarela do duto do 2F).\nChaff no câmera do duto de baixo funciona, mas longe dos guardas: o barulho da chaff alerta.\nFaça em outra jogada ou num save separado das duas anteriores."
+    },
+    {
+      "id": 81342,
+      "t": "Rookie Eyes",
+      "g": 0,
+      "w": "Prisão"
+    },
+    {
+      "id": 81343,
+      "t": "Can You Shoot Me, Rookie?",
+      "g": 0,
+      "w": "Prisão",
+      "tip": "Não pegue o SOCOM da caçamba do caminhão no heliporto. Se pegar sem querer, carregue o save anterior."
+    },
+    {
+      "id": 81344,
+      "t": "Don't Think! Shoot!",
+      "g": 0,
+      "w": "Prisão",
+      "tip": "Use os guardas como escudo e deixe a Meryl matar o resto. Só pode matar um.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81345,
+      "t": "Shalashaska",
+      "g": 1,
+      "w": "Ocelot"
+    },
+    {
+      "id": 81346,
+      "t": "I Give Up. Why?",
+      "g": 1,
+      "w": "Ocelot",
+      "tip": "Segure Quadrado mirando: a mira automática segue o Ocelot pela sala. Atire quando ele recarrega. Só o SOCOM e no máximo 12 tiros.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81347,
+      "t": "You're Pretty Good!",
+      "g": 1,
+      "w": "Ocelot",
+      "tip": "Logo depois da cena, granada de luz, troque pra arma e corra pela esquerda atirando. Mire, segure Quadrado e ande junto (Quadrado + X) pra colar nele.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81348,
+      "t": "Tank You!",
+      "g": 1,
+      "w": "Tanque M1"
+    },
+    {
+      "id": 81349,
+      "t": "Down the Hatch!",
+      "g": 1,
+      "w": "Tanque M1",
+      "tip": "Chaff, corra reto até o tanque aguentando os tiros e jogue a granada perto da escotilha quando o atirador parar de atirar. Depois da cena, a segunda granada.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81350,
+      "t": "Remotely Possible",
+      "g": 1,
+      "w": "Prédio das ogivas",
+      "tip": "Um tiro do Nikita no painel elétrico do B2. Teve relato de não disparar ao carregar save de outro ponto: faça na jogada corrida.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81352,
+      "t": "I Remember That Punch...",
+      "g": 2,
+      "w": "Ninja"
+    },
+    {
+      "id": 81353,
+      "t": "Hurt Me More!",
+      "g": 2,
+      "w": "Ninja",
+      "tip": "Ele sempre vai para os mesmos três pontos. Encoste na cadeira azul do lado esquerdo da área central pra provocar o mortal dele e encaixar o combo de 3 socos.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81354,
+      "t": "I Make My Own Future",
+      "g": 2,
+      "w": "Psycho Mantis",
+      "tip": "**Segundo controle na porta 2.** No emulador, confira se a porta 2 está mapeada, ou ele lê sua mente o tempo todo."
+    },
+    {
+      "id": 81355,
+      "t": "It's Wireless!",
+      "g": 2,
+      "w": "Psycho Mantis",
+      "tip": "Perca a primeira luta de propósito, escolha Continue, e espere o Campbell ligar (esgote a conversa até ele repetir o primeiro método). Depois atire nas duas estátuas brancas com a FAMAS."
+    },
+    {
+      "id": 81356,
+      "t": "I Can't Read You!",
+      "g": 2,
+      "w": "Psycho Mantis",
+      "tip": "Óculos térmicos mostram onde ele está. A câmera dá zoom na direção onde ele vai reaparecer. Granada de atordoar derruba a Meryl e acaba com as bolas.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81357,
+      "t": "True Power",
+      "g": 2,
+      "w": "Psycho Mantis",
+      "tip": "Ele lê saves de outros jogos Konami no cartão de memória, **da mesma região** do seu MGS.\nCuidado ao mexer nas opções de memory card do RetroArch: faça backup da pasta de saves antes."
+    },
+    {
+      "id": 81358,
+      "t": "Kept You Waiting, Huh?",
+      "g": 3,
+      "w": "Sniper Wolf"
+    },
+    {
+      "id": 81359,
+      "t": "Just Say No",
+      "g": 3,
+      "w": "Sniper Wolf",
+      "tip": "Espere ela ir para trás do pilar e saia da cobertura já com o rifle: ela espia e não atira enquanto você se alinha. Sem Diazepam nem ração.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81360,
+      "t": "I've Been Through a Lot Worse",
+      "g": 3,
+      "w": "Tortura",
+      "tip": "Resistir até o fim leva ao final da Meryl."
+    },
+    {
+      "id": 81361,
+      "t": "On the Road Again",
+      "g": 3,
+      "w": "Tortura",
+      "tip": "**Nenhum save desde o começo do jogo até a fuga.** Existe um atalho de duto usado em speedrun que leva à tortura uns 5 minutos depois do começo."
+    },
+    {
+      "id": 81362,
+      "t": "Eat Nails and Ask For Seconds",
+      "g": 3,
+      "w": "Tortura",
+      "tip": "Cinco sessões no Extreme. Desistir falha a conquista. O Ocelot diz que sabe quando você usa turbo, mas na prática quase nunca percebe."
+    },
+    {
+      "id": 81426,
+      "t": "Chickenshit",
+      "g": 3,
+      "w": "Tortura",
+      "tip": "Saia devagar da cela, sem nocautear o Johnny. Se não disparar, tente de novo a partir de um save antes da Sniper Wolf."
+    },
+    {
+      "id": 81427,
+      "t": "Party Pooper",
+      "g": 3,
+      "w": "Tortura",
+      "tip": "Precisa ter resistido à tortura. Escape (ketchup do Otacon ou o Gray Fox) e aí acerte o Johnny. Outra jogada ou save diferente do Chickenshit."
+    },
+    {
+      "id": 81363,
+      "t": "Out of Shape",
+      "g": 4,
+      "w": "Torre"
+    },
+    {
+      "id": 81364,
+      "t": "I'm the Stair Master!",
+      "g": 4,
+      "w": "Torre",
+      "tip": "Umas 8 a 18 granadas de atordoar resolvem a escada. Cuidado com os arremessos: jogar um guarda pelo vão conta como morte.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81365,
+      "t": "Snake Rapellant",
+      "g": 4,
+      "w": "Rapel",
+      "tip": "No máximo dois danos durante a descida de rapel. Controle ruim mesmo: vá com calma."
+    },
+    {
+      "id": 81366,
+      "t": "It's a Long Shot, But...",
+      "g": 4,
+      "w": "Torre",
+      "tip": "Diazepam e dois tiros na cabeça em cada um. Eles só começam a revidar depois que o primeiro cai."
+    },
+    {
+      "id": 81367,
+      "t": "Creamation",
+      "g": 4,
+      "w": "Hind D"
+    },
+    {
+      "id": 81368,
+      "t": "Flyswatter",
+      "g": 4,
+      "w": "Hind D",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81369,
+      "t": "5-4=1",
+      "g": 4,
+      "w": "Elevador da torre"
+    },
+    {
+      "id": 81370,
+      "t": "Before We Get Started, Does Anybody Wanna Get Out?",
+      "g": 4,
+      "w": "Elevador da torre",
+      "tip": "Sem armas: granada de atordoar também conta como arma. Vá de quebra-pescoço.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81428,
+      "t": "Open Sez Me",
+      "g": 4,
+      "w": "Torre",
+      "tip": "Depois do rapel, C4 na porta da passarela de baixo pra descongelar."
+    },
+    {
+      "id": 81429,
+      "t": "There Are No Strings On Me",
+      "g": 4,
+      "w": "Snowfield",
+      "tip": "Canto inferior direito do Snowfield, encostado na parede. Só vale **depois do Hind e antes de reencontrar o Liquid**."
+    },
+    {
+      "id": 81371,
+      "t": "Born On a Battlefield",
+      "g": 5,
+      "w": "Snowfield",
+      "tip": "Troca de disco no RetroArch: menu Disk Options → Disc Eject, troque para o disco 2 e feche a bandeja."
+    },
+    {
+      "id": 81372,
+      "t": "Moving Target",
+      "g": 5,
+      "w": "Snowfield",
+      "tip": "Acerte com o PSG-1 enquanto ela corre.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81374,
+      "t": "I Missile You",
+      "g": 5,
+      "w": "Snowfield",
+      "tip": "Dois bons pontos: a árvore da esquerda e o canto da direita, conforme o lado em que ela começa. Exploda o míssil manual (R1) antes de passar da linha de 50% do combustível.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81373,
+      "t": "But I'm Better",
+      "g": 5,
+      "w": "Snowfield",
+      "tip": "Deitado no canto sudeste, perto da caixa de munição, com vista para as duas árvores do noroeste. R2 durante a mira reinicia o fôlego. Sem errar nenhum tiro.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81375,
+      "t": "Have a Nice Trip",
+      "g": 5,
+      "w": "Elevador de carga",
+      "tip": "É o elevador **antes da segunda luta com o Raven**, não o da torre. Golpes com Bola empurram os guardas para fora do elevador. Sem armas e sem quebrar pescoço.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81376,
+      "t": "My Spirit Will Be Watching You",
+      "g": 5,
+      "w": "Vulcan Raven"
+    },
+    {
+      "id": 81377,
+      "t": "Mind-Meld",
+      "g": 5,
+      "w": "Vulcan Raven",
+      "tip": "Ele anda numa rota fixa. Encha o caminho de claymores e não dispare o alerta.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81378,
+      "t": "Eating Crow",
+      "g": 5,
+      "w": "Vulcan Raven",
+      "tip": "Fique perto de um canto, espere ele chegar e mande Nikita em sequência: depois de levar um míssil ele demora pra conseguir derrubar o próximo.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81379,
+      "t": "This Job Stinks",
+      "g": 5,
+      "w": "PAL key",
+      "tip": "**Mais de 10 alertas** até aqui: o cartão cai no esgoto."
+    },
+    {
+      "id": 81380,
+      "t": "Covert Critter",
+      "g": 5,
+      "w": "PAL key",
+      "tip": "**Até 10 alertas** até aqui: o rato come o cartão e você recupera. Precisa de duas jogadas (ou de um save antigo) pra ter as duas."
+    },
+    {
+      "id": 81381,
+      "t": "What a Tangled Web We Weave",
+      "g": 5,
+      "w": "Naomi"
+    },
+    {
+      "id": 81382,
+      "t": "They Played Us Like a DAMN FIDDLE!!!",
+      "g": 5,
+      "w": "Liquid"
+    },
+    {
+      "id": 81385,
+      "t": "Third Time's the Charm",
+      "g": 5,
+      "w": "Metal Gear REX"
+    },
+    {
+      "id": 81383,
+      "t": "Take a Shot",
+      "g": 5,
+      "w": "Metal Gear REX",
+      "tip": "Só depois da primeira cena, quando o REX abre a cabine. Atordoe, passe por baixo das pernas, vá até a parede sul, Diazepam e tiro.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81384,
+      "t": "The Only Thing I Was Ever Good At",
+      "g": 5,
+      "w": "Metal Gear REX",
+      "tip": "Fase 1: chaff cega o REX. Míssil: corra na direção dele. Laser: corra para longe. Metralhadora: corra pro lado.",
+      "ms": "Sem bandana (a bandana de munição infinita desliga o desafio)"
+    },
+    {
+      "id": 81386,
+      "t": "Superior",
+      "g": 5,
+      "w": "Liquid"
+    },
+    {
+      "id": 81387,
+      "t": "Bleed the Lizard",
+      "g": 5,
+      "w": "Liquid",
+      "tip": "Combo completo e espere ele reaparecer. Sobra tempo se não ficar perseguindo."
+    },
+    {
+      "id": 81388,
+      "t": "Yeah, It's Over",
+      "g": 5,
+      "w": "Fuga de jipe",
+      "tip": "Mira em primeira pessoa é obrigatória. Deixe ele trocar de faixa duas vezes antes de mirar. Fica mais fácil no Extreme."
+    },
+    {
+      "id": 81389,
+      "t": "Hal and Dave",
+      "g": 6,
+      "tip": "Desistir da tortura leva a este final. Ele dá a camuflagem óptica, mais útil que a bandana na jogada seguinte."
+    },
+    {
+      "id": 81390,
+      "t": "Enjoy Life",
+      "g": 6,
+      "tip": "Resistir à tortura até o fim leva a este final (bandana)."
+    },
+    {
+      "id": 81391,
+      "t": "The Name's Snake. SOLID Snake",
+      "g": 6,
+      "tip": "Zere **duas vezes no mesmo save**, uma com cada final. Na terceira jogada a conquista sai na metade do elevador das docas (Snake de smoking)."
+    },
+    {
+      "id": 81392,
+      "t": "Piece Be With You",
+      "g": 7
+    },
+    {
+      "id": 81393,
+      "t": "Wasn't There Just Something There?",
+      "g": 7,
+      "w": "Heliporto",
+      "tip": "Venha pelo sul, vá pelo oeste, espere os holofotes e pegue rápido. Atravessar em volta dos holofotes vale."
+    },
+    {
+      "id": 81394,
+      "t": "You Look Stunning",
+      "g": 7,
+      "w": "Heliporto",
+      "tip": "Granadas de atordoar do heliporto sem chaff e sem a câmera te ver."
+    },
+    {
+      "id": 81395,
+      "t": "See? Four!",
+      "g": 7,
+      "w": "Arsenal",
+      "tip": "São 6 paredes falsas no arsenal com o C4 (checklist abaixo)."
+    },
+    {
+      "id": 81397,
+      "t": "Uno Mas",
+      "g": 7,
+      "w": "Arsenal",
+      "tip": "FAMAS e munição sem disparar os sensores de laser (use os óculos térmicos ou o cigarro)."
+    },
+    {
+      "id": 81398,
+      "t": "Clayless",
+      "g": 7,
+      "w": "Desfiladeiro",
+      "tip": "Todas as claymores do desfiladeiro antes do tanque, sem o detector de minas. Os óculos térmicos servem e vale a pena rastejar."
+    },
+    {
+      "id": 81399,
+      "t": "Maggie Q",
+      "g": 7,
+      "w": "Prédio das ogivas",
+      "tip": "A conquista conta só o Nikita pego no prédio das ogivas, não o do arsenal."
+    },
+    {
+      "id": 81400,
+      "t": "She's Dead By Now",
+      "g": 7,
+      "w": "Arsenal",
+      "tip": "Rifle e **as duas** caixas de munição (uma atrás dos barris da esquerda) sem disparar os sensores. Passa duas vezes por eles."
+    },
+    {
+      "id": 81401,
+      "t": "This May Sting a Little",
+      "g": 7,
+      "w": "Torre",
+      "tip": "Stinger e 20 mísseis antes do Hind. Tem mais caixas no topo da torre."
+    },
+    {
+      "id": 81402,
+      "t": "Suppressing My Feelings",
+      "g": 7
+    },
+    {
+      "id": 81403,
+      "t": "You Red My Mind",
+      "g": 7,
+      "w": "Hangar dos tanques",
+      "tip": "Pegue o SOCOM do caminhão no heliporto primeiro: assim o item do hangar vira os óculos térmicos. Antes de achar o chefe da DARPA."
+    },
+    {
+      "id": 81404,
+      "t": "Mine Forever",
+      "g": 7,
+      "w": "Hangar dos tanques",
+      "tip": "Precisa ser o do hangar dos tanques, não o do hangar do REX."
+    },
+    {
+      "id": 81405,
+      "t": "This Stinks",
+      "g": 7
+    },
+    {
+      "id": 81406,
+      "t": "\"Fisher Wuz Here\"...?",
+      "g": 7,
+      "w": "Prédio das ogivas",
+      "tip": "Sala do gás do prédio das ogivas, logo depois do ninja."
+    },
+    {
+      "id": 81407,
+      "t": "Poppin Pills",
+      "g": 7
+    },
+    {
+      "id": 81408,
+      "t": "Just Photographs, Do Not Engage the Enemy",
+      "g": 7,
+      "tip": "Só existe num arquivo de jogo do zero (sem dados de jogo zerado). Depois de zerar, a câmera já vem no inventário e some do mapa."
+    },
+    {
+      "id": 81003,
+      "t": "Not a Real Man",
+      "g": 7,
+      "tip": "Pegue os óculos térmicos no hangar dos tanques antes do cartão nível 6. Aí a armadura fica atrás de uma porta nível 6 na área do gás com piso eletrificado."
+    },
+    {
+      "id": 81004,
+      "t": "You Should Come Inside the Box. Then You'll Know",
+      "g": 8,
+      "tip": "Entre no caminhão com a caixa de um lugar e use a caixa de outro: você é levado pra lá. Faça com as caixas do heliporto, prédio das ogivas e Snowfield na mesma sessão."
+    },
+    {
+      "id": 81002,
+      "t": "Plop Plop Fizz Fizz, Oh What a Relief It Is",
+      "g": 8,
+      "tip": "Desista da tortura e espere: o Snake pega resfriado. Chegar na torre antes cura sozinho. Depois use o remédio."
+    },
+    {
+      "id": 81409,
+      "t": "Monologue",
+      "g": 8,
+      "w": "Hind D",
+      "tip": "Opções de som em Mono e ligue pro Campbell durante a luta do Hind."
+    },
+    {
+      "id": 81117,
+      "t": "Wise-Ass Say...",
+      "g": 8,
+      "tip": "Ligue várias vezes pra Mei Ling e responda NÃO SALVAR."
+    },
+    {
+      "id": 81410,
+      "t": "Nevermore",
+      "g": 8,
+      "w": "Elevador de carga",
+      "tip": "No segundo elevador de carga, espere os corvos, olhe pra eles em primeira pessoa e ligue pro Miller **antes** da segunda luta com o Raven. Cedo demais ele dá a resposta normal."
+    },
+    {
+      "id": 81411,
+      "t": "I'm Nuclear",
+      "g": 8,
+      "tip": "Ligue pra Nastasha várias vezes; relatos de ter saído logo depois do Hind."
+    },
+    {
+      "id": 81412,
+      "t": "Raison D'être",
+      "g": 8,
+      "tip": "Na tela de briefing: ouça o primeiro, saia (toca um vídeo), volte e ouça todos os outros. Ao sair aparecem os dois escondidos."
+    },
+    {
+      "id": 81413,
+      "t": "Rat Trap",
+      "g": 8,
+      "tip": "Os ratos ficam nas vigas da passagem subterrânea (onde foi a Sniper Wolf) e na borda estreita do alto-forno."
+    },
+    {
+      "id": 81414,
+      "t": "A Murder of Crows",
+      "g": 8,
+      "w": "Elevador de carga",
+      "tip": "No fundo do elevador de carga, granada de luz derruba os corvos. Termine com C4."
+    },
+    {
+      "id": 81415,
+      "t": "Your Biggest Fan",
+      "g": 8,
+      "tip": "É uma ligação específica sobre uma bomba no inventário, não a primeira ligação do Deepthroat. Dá pra não receber nunca."
+    },
+    {
+      "id": 81416,
+      "t": "I Can't Just Knock On the Door and Ask Them To Let Me In",
+      "g": 8,
+      "tip": "Preste atenção nas cenas: é a primeira porta grande que aparece."
+    },
+    {
+      "id": 81419,
+      "t": "Hey Dum-Dum. You Give Me Gum-Gum",
+      "g": 8
+    },
+    {
+      "id": 81432,
+      "t": "Wraith Stranding",
+      "g": 8,
+      "tip": "Com a câmera, fotografe o pôster de Policenauts no laboratório do Otacon."
+    },
+    {
+      "id": 81430,
+      "t": "I Know Now Why You Cry",
+      "g": 8,
+      "w": "Alto-forno"
+    },
+    {
+      "id": 81431,
+      "t": "Crane Kick",
+      "g": 8,
+      "w": "Alto-forno",
+      "tip": "Dois explosivos no guindaste do alto-forno. Cuidado: tem ratos ali."
+    },
+    {
+      "id": 81116,
+      "t": "I've Got Your Stealth Right Here!",
+      "g": 8,
+      "tip": "Depois que o Ocelot atira na PAL key, o alerta fica travado em 99.99 na base subterrânea: fique num canto com a FAMAS por 5 minutos."
+    },
+    {
+      "id": 81420,
+      "t": "Yeah, Work It, Baby... Huh? What Mission?",
+      "g": 9,
+      "w": "Cela da Meryl",
+      "tip": "Suba no duto, assista, desça a escada e repita 4 vezes seguidas."
+    },
+    {
+      "id": 81421,
+      "t": "So Feminine",
+      "g": 9,
+      "tip": "Siga a Meryl até o banheiro antes dela terminar."
+    },
+    {
+      "id": 81422,
+      "t": "Lady in Red",
+      "g": 9,
+      "tip": "Olhe pra ela em primeira pessoa até ela ficar vermelha (umas 14 falas). Antes do Psycho Mantis."
+    },
+    {
+      "id": 81423,
+      "t": "Puppy Love",
+      "g": 9,
+      "tip": "Bata na Meryl e equipe a caixa rápido: o filhote de lobo pega ela."
+    },
+    {
+      "id": 81424,
+      "t": "Yes, Only a Little",
+      "g": 9,
+      "w": "Campo minado",
+      "tip": "Atravesse o campo minado até a Meryl em até 2 segundos."
+    },
+    {
+      "id": 81425,
+      "t": "You Pissed Me Off",
+      "g": 10,
+      "tip": "C4 nas costas de um guarda enquanto ele urina, depois detone."
+    },
+    {
+      "id": 80362,
+      "t": "He's the Bomb!",
+      "g": 10,
+      "tip": "No banheiro: C4 em um guarda e alerte o outro pra ele chegar perto antes de detonar."
+    },
+    {
+      "id": 81417,
+      "t": "Knock Knock Knockin' On Heaven's Door",
+      "g": 10,
+      "tip": "Primeiro bata na parede e, quando o guarda ouvir, aí plante o C4."
+    },
+    {
+      "id": 81418,
+      "t": "Special Delivery",
+      "g": 10,
+      "tip": "Fique de caixa no caminho de patrulha. Funciona melhor em evasão, logo depois de um alerta."
+    },
+    {
+      "id": 80924,
+      "t": "Boom Box",
+      "g": 10,
+      "tip": "Só vale sem alerta nem evasão."
+    },
+    {
+      "id": 81396,
+      "t": "Rookie",
+      "g": 11
+    },
+    {
+      "id": 81440,
+      "t": "Soldier",
+      "g": 11
+    },
+    {
+      "id": 81441,
+      "t": "Green Beret",
+      "g": 11
+    },
+    {
+      "id": 81442,
+      "t": "Foxhound",
+      "g": 11
+    },
+    {
+      "id": 81435,
+      "t": "Age Hasn't Slowed You Down One Bit",
+      "g": 11
+    },
+    {
+      "id": 81436,
+      "t": "Never Be Game Over",
+      "g": 11
+    },
+    {
+      "id": 81437,
+      "t": "That Ninja",
+      "g": 11,
+      "tip": "Alguns alertas de roteiro contam no fim (a fuga conta). O Johnny Sasaki não é inevitável."
+    },
+    {
+      "id": 81438,
+      "t": "Peace Walker",
+      "g": 11,
+      "tip": "São 11 mortes obrigatórias (chefes). Na prisão, mate só os 3 primeiros e deixe a Meryl com o resto. Granada de atordoar na torre."
+    },
+    {
+      "id": 81439,
+      "t": "Not THAT Hungry",
+      "g": 11
+    },
+    {
+      "id": 81443,
+      "t": "Little Boss",
+      "g": 11
+    },
+    {
+      "id": 81444,
+      "t": "The Greatest Soldier of the 21st Century",
+      "g": 11,
+      "tip": "Extreme, menos de 3 horas, 0 continues, até 4 alertas, até 25 mortes, até 1 ração, até 80 saves, sem camuflagem nem bandana. Salvar com a Mei Ling ajuda a não perder a tentativa."
+    },
+    {
+      "id": 81433,
+      "t": "Video Game Player, Huh?",
+      "g": 12,
+      "tip": "Todas as missões, incluindo o modo sobrevivência. Ranking não importa aqui."
+    },
+    {
+      "id": 81434,
+      "t": "NANOMACHINES, SON!!",
+      "g": 12,
+      "tip": "1º lugar em todas, inclusive sobrevivência. A comunidade considera a pior do set."
+    }
+  ]
+}

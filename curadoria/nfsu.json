@@ -1,0 +1,665 @@
+{
+  "id": "nfsu",
+  "titulo": "Need for Speed: Underground",
+  "console": "PlayStation 2",
+  "sets": [
+    3114
+  ],
+  "nomes_sets": {
+    "3114": "Jogo base"
+  },
+  "wiki": "https://nfs.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Torneios do Underground",
+    "Torneios no difícil",
+    "Capas de revista",
+    "Recordes de volta (Quick Race)",
+    "Drift",
+    "Outras"
+  ],
+  "truques": "**Jogue o modo Underground no difícil** desde o começo: cada torneio no difícil é uma conquista à parte e não dá pra trocar a dificuldade no meio.\n**Capas de revista:** muitas dependem do carro montado na hora certa. As de visual pedem tudo do nível, inclusive decalques e pintura.\n**Velocidade em km/h:** os 200 MP/H equivalem a 321,9 km/h.\n**Drift:** desligue o controle de tração.",
+  "alertas": [],
+  "avisos": [
+    {
+      "t": "🏁 Comece o Underground já no difícil",
+      "d": "Os torneios no difícil são perdíveis: se você jogar no normal, não dá pra voltar e refazer.",
+      "some_com": 258338
+    }
+  ],
+  "checklists": {},
+  "ligadas": [
+    [
+      258407,
+      258408
+    ],
+    [
+      258421,
+      258422,
+      258423
+    ],
+    [
+      258417,
+      258418,
+      258419,
+      258420
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 258312,
+      "t": "3-6-9, Damn, You Fine",
+      "g": 0
+    },
+    {
+      "id": 258313,
+      "t": "Rookie Tournament",
+      "g": 0
+    },
+    {
+      "id": 258314,
+      "t": "All Go, No Show!",
+      "g": 0,
+      "w": "All Go, No Show!"
+    },
+    {
+      "id": 258315,
+      "t": "Downtown Series",
+      "g": 0,
+      "w": "Downtown Series"
+    },
+    {
+      "id": 258316,
+      "t": "Saturday Night Drive",
+      "g": 0,
+      "w": "Saturday Night Drive"
+    },
+    {
+      "id": 258317,
+      "t": "Dead Calm",
+      "g": 0,
+      "w": "Dead Calm"
+    },
+    {
+      "id": 258318,
+      "t": "Import Tuner Drift Event",
+      "g": 0,
+      "w": "Import Tuner Drift Event"
+    },
+    {
+      "id": 258319,
+      "t": "Get the Point!",
+      "g": 0,
+      "w": "Get the Point!"
+    },
+    {
+      "id": 258320,
+      "t": "Art Center Sprint Tourney",
+      "g": 0,
+      "w": "Art Center Sprint Tourney"
+    },
+    {
+      "id": 258321,
+      "t": "Rush Hour",
+      "g": 0,
+      "w": "Rush Hour"
+    },
+    {
+      "id": 258322,
+      "t": "First Dibs",
+      "g": 0,
+      "w": "First Dibs"
+    },
+    {
+      "id": 258323,
+      "t": "Eddie's Posse Part 1",
+      "g": 0,
+      "w": "Eddie's Posse Part 1"
+    },
+    {
+      "id": 258324,
+      "t": "Eddie's Posse Part 2",
+      "g": 0,
+      "w": "Eddie's Posse Part 2"
+    },
+    {
+      "id": 258325,
+      "t": "Legend of the Street",
+      "g": 0,
+      "w": "Legend of the Street"
+    },
+    {
+      "id": 258349,
+      "t": "Simply the Best",
+      "g": 0
+    },
+    {
+      "id": 258326,
+      "t": "You Know, This Ain't No 10-Second Race",
+      "g": 1
+    },
+    {
+      "id": 258327,
+      "t": "To the Window, to the Wall",
+      "g": 1,
+      "w": "All Go, No Show!"
+    },
+    {
+      "id": 258328,
+      "t": "I'm So Good, Man",
+      "g": 1,
+      "w": "Downtown Series"
+    },
+    {
+      "id": 258329,
+      "t": "On Green, I'm Going For It",
+      "g": 1,
+      "w": "Saturday Night Drive",
+      "tip": "Se o carro da direita sempre ganha, troque de carro: com o MX-5 fica bem mais fácil. Nitro na largada."
+    },
+    {
+      "id": 258330,
+      "t": "How Do Ya Like Them Apples?!",
+      "g": 1,
+      "w": "Dead Calm"
+    },
+    {
+      "id": 258331,
+      "t": "To Know That I Can Control Something That's Out of Control...",
+      "g": 1,
+      "w": "Import Tuner Drift Event"
+    },
+    {
+      "id": 258332,
+      "t": "It's a Beautiful, Beautiful Thing",
+      "g": 1,
+      "w": "Get the Point!"
+    },
+    {
+      "id": 258333,
+      "t": "Speed. I Am Speed",
+      "g": 1,
+      "w": "Art Center Sprint Tourney"
+    },
+    {
+      "id": 258334,
+      "t": "A Body Moving Through Space and Time",
+      "g": 1,
+      "w": "Rush Hour"
+    },
+    {
+      "id": 258335,
+      "t": "We're Lighter, We're Faster...",
+      "g": 1,
+      "w": "First Dibs"
+    },
+    {
+      "id": 258336,
+      "t": "I Think I Deserve a Little Appreciation!",
+      "g": 1,
+      "w": "Eddie's Posse Part 1"
+    },
+    {
+      "id": 258337,
+      "t": "The Only Thing That Matters Is Who Is Behind the Wheel",
+      "g": 1,
+      "w": "Eddie's Posse Part 2"
+    },
+    {
+      "id": 258338,
+      "t": "Remember: The Car Is You, You Are the Car",
+      "g": 1,
+      "w": "Legend of the Street",
+      "tip": "Skyline ou Integra Type-R com tudo no máximo e uma corrida perfeita. Bloqueie a ultrapassagem dele. Câmera em primeira pessoa ajuda."
+    },
+    {
+      "id": 258340,
+      "t": "Circuit Up and Comer",
+      "g": 2
+    },
+    {
+      "id": 258341,
+      "t": "Sprint Up and Comer",
+      "g": 2
+    },
+    {
+      "id": 258342,
+      "t": "Drift Up and Comer",
+      "g": 2
+    },
+    {
+      "id": 258343,
+      "t": "Drag Challenger",
+      "g": 2
+    },
+    {
+      "id": 258344,
+      "t": "Drift Challenger",
+      "g": 2
+    },
+    {
+      "id": 258345,
+      "t": "Circuit Challenger",
+      "g": 2
+    },
+    {
+      "id": 258346,
+      "t": "Circuit Professional",
+      "g": 2
+    },
+    {
+      "id": 258347,
+      "t": "Spirited Sprinter",
+      "g": 2
+    },
+    {
+      "id": 258348,
+      "t": "Drift Professional",
+      "g": 2
+    },
+    {
+      "id": 258350,
+      "t": "I'm Number One!",
+      "g": 2
+    },
+    {
+      "id": 258351,
+      "t": "Solid Performance",
+      "g": 2
+    },
+    {
+      "id": 258352,
+      "t": "Turbocharged",
+      "g": 2,
+      "ms": "Instale enquanto a peça estiver na loja"
+    },
+    {
+      "id": 258353,
+      "t": "Souped-Up",
+      "g": 2,
+      "tip": "Só peças de desempenho (não visual). As últimas 3 liberam em Eddie's Posse Part 1 (evento 91 de 111).",
+      "ms": "Instale enquanto a peça estiver na loja"
+    },
+    {
+      "id": 258354,
+      "t": "Totally Famous",
+      "g": 2
+    },
+    {
+      "id": 258355,
+      "t": "Looking Good!",
+      "g": 2,
+      "tip": "Todo visual nível 1, incluindo os decalques da frente e de trás.",
+      "ms": "Monte o carro antes de trocar de visual"
+    },
+    {
+      "id": 258356,
+      "t": "A Sight to Behold",
+      "g": 2,
+      "tip": "Tudo nível 2: para-choques, saias, aerofólio, capô, teto, rodas, neon, ponteira, insulfilm, pintura metálica nível 2, vinil e decalques nível 2. Depois vença uma corrida do Underground.",
+      "ms": "Monte o carro antes de trocar de visual"
+    },
+    {
+      "id": 258357,
+      "t": "The Talk of the Town",
+      "g": 2,
+      "tip": "Tudo nível 3, incluindo a pintura (perolizada) e o capô de fibra de carbono nível 3.",
+      "ms": "Monte o carro antes de trocar de visual"
+    },
+    {
+      "id": 258358,
+      "t": "Dream Car",
+      "g": 2,
+      "tip": "Os 4 únicos que você escolheu (capô no evento 15, rodas no 47, vinil Samantha no 68, aerofólio no 77) e mais 9 peças nível 3. **Preste atenção nos eventos que oferecem peça única.**",
+      "ms": "Escolha as peças únicas nos eventos 15, 47, 68 e 77"
+    },
+    {
+      "id": 258359,
+      "t": "Dominant Dragster",
+      "g": 2
+    },
+    {
+      "id": 258360,
+      "t": "Champion of the Circuit",
+      "g": 2
+    },
+    {
+      "id": 258361,
+      "t": "Devilish Drifter",
+      "g": 2,
+      "tip": "A fórmula do jogo tem um erro: os comentários explicam que o recorde precisa ser bem acima do valor da pista. Leia o tópico antes de tentar."
+    },
+    {
+      "id": 258362,
+      "t": "Supercharged Sprinter",
+      "g": 2,
+      "tip": "Saiu pra vários depois da corrida 54/55 (sprint) no difícil."
+    },
+    {
+      "id": 258363,
+      "t": "Olympic Square Master",
+      "g": 3
+    },
+    {
+      "id": 258364,
+      "t": "Atlantica Master",
+      "g": 3
+    },
+    {
+      "id": 258365,
+      "t": "Inner City Master",
+      "g": 3
+    },
+    {
+      "id": 258366,
+      "t": "Stadium Master",
+      "g": 3
+    },
+    {
+      "id": 258367,
+      "t": "National Rail Master",
+      "g": 3
+    },
+    {
+      "id": 258368,
+      "t": "Market Street Master",
+      "g": 3
+    },
+    {
+      "id": 258369,
+      "t": "Terminal Master",
+      "g": 3
+    },
+    {
+      "id": 258370,
+      "t": "Port Royal Master",
+      "g": 3
+    },
+    {
+      "id": 258371,
+      "t": "Olympic Square Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258372,
+      "t": "Atlantica Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258373,
+      "t": "Inner City Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258374,
+      "t": "Stadium Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258375,
+      "t": "National Rail Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258376,
+      "t": "Market Street Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258377,
+      "t": "Terminal Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258378,
+      "t": "Port Royal Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258379,
+      "t": "Liberty Gardens Master",
+      "g": 3
+    },
+    {
+      "id": 258380,
+      "t": "Broadway Master",
+      "g": 3
+    },
+    {
+      "id": 258381,
+      "t": "Lock Up Master",
+      "g": 3
+    },
+    {
+      "id": 258382,
+      "t": "Bedard Bridge Master",
+      "g": 3
+    },
+    {
+      "id": 258383,
+      "t": "1st Ave. Truck Stop Master",
+      "g": 3
+    },
+    {
+      "id": 258384,
+      "t": "7th & Sparling Master",
+      "g": 3
+    },
+    {
+      "id": 258385,
+      "t": "9th & Frey Master",
+      "g": 3
+    },
+    {
+      "id": 258386,
+      "t": "Spillway Master",
+      "g": 3
+    },
+    {
+      "id": 258387,
+      "t": "Liberty Gardens Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258388,
+      "t": "Broadway Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258389,
+      "t": "Lock Up Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258390,
+      "t": "Bedard Bridge Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258391,
+      "t": "1st Ave. Truck Stop Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258392,
+      "t": "7th & Sparling Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258393,
+      "t": "9th & Frey Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258394,
+      "t": "Spillway Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258395,
+      "t": "14th and Vine Construction Master",
+      "g": 3
+    },
+    {
+      "id": 258396,
+      "t": "14th and Vine Master",
+      "g": 3
+    },
+    {
+      "id": 258397,
+      "t": "Highway 1 Master",
+      "g": 3
+    },
+    {
+      "id": 258398,
+      "t": "Main Street Master",
+      "g": 3
+    },
+    {
+      "id": 258399,
+      "t": "Main Street Construction Master",
+      "g": 3
+    },
+    {
+      "id": 258400,
+      "t": "Commercial Master",
+      "g": 3
+    },
+    {
+      "id": 258401,
+      "t": "14th and Vine Construction Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258402,
+      "t": "14th and Vine Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258403,
+      "t": "Highway 1 Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258404,
+      "t": "Main Street Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258405,
+      "t": "Main Street Construction Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258406,
+      "t": "Commercial Reverse Master",
+      "g": 3
+    },
+    {
+      "id": 258407,
+      "t": "Drift King",
+      "g": 4,
+      "tip": "Miata ou S2000 com tudo nível 3 (menos peso, turbo e nitro), controle de tração desligado. Pista 2 tem a linha mais fácil. Sai junto com Drifting for Days."
+    },
+    {
+      "id": 258408,
+      "t": "Drifting for Days",
+      "g": 4,
+      "tip": "Pista 2 com 10 voltas, controle de tração desligado. Nas curvas grandes, entre por dentro ou prepare a derrapagem antes."
+    },
+    {
+      "id": 258409,
+      "t": "Do You Know What 'D.K.' Means?",
+      "g": 4,
+      "tip": "Desligue o controle de tração. Impreza ou S2000 com suspensão e redução de peso nível 3."
+    },
+    {
+      "id": 258410,
+      "t": "Learn by Doin' It",
+      "g": 4,
+      "tip": "Combo importa menos que passar rápido pelos círculos de bônus. Dá pra dar ré na largada e ganhar espaço pra primeira curva."
+    },
+    {
+      "id": 258411,
+      "t": "Rip the E-brake",
+      "g": 4
+    },
+    {
+      "id": 258412,
+      "t": "Power Over",
+      "g": 4
+    },
+    {
+      "id": 258413,
+      "t": "We Improvise, Alright?",
+      "g": 4,
+      "tip": "Considerada a pior das pistas de drift: 4 voltas perfeitas."
+    },
+    {
+      "id": 258414,
+      "t": "This Time It Ain't Just About Being Fast",
+      "g": 4
+    },
+    {
+      "id": 258415,
+      "t": "Man, I Can't Believe It",
+      "g": 4
+    },
+    {
+      "id": 258416,
+      "t": "Is That Your Fantasy?",
+      "g": 4
+    },
+    {
+      "id": 258417,
+      "t": "I Live My Life a Quarter Mile at a Time",
+      "g": 5,
+      "tip": "Em km/h, é preciso passar de 321,9 km/h."
+    },
+    {
+      "id": 258418,
+      "t": "It Don't Matter if You Win by an Inch or a Mile",
+      "g": 5,
+      "tip": "To Lock Up ou To Broadway Reverse (nitro no fim, depois da rampa). Em km/h: 321,9."
+    },
+    {
+      "id": 258419,
+      "t": "Let's Go for a Little Ride",
+      "g": 5,
+      "tip": "Atlantica Reverse ou Atlantica, com nitro no fim da reta da rodovia."
+    },
+    {
+      "id": 258420,
+      "t": "You Drive Like You've Done This Before",
+      "g": 5,
+      "tip": "Atlantica quase não tem trânsito. Stadium também serve."
+    },
+    {
+      "id": 258424,
+      "t": "I Feel the Need...",
+      "g": 5,
+      "tip": "Stadium, 2 voltas, sem trânsito, IA fácil e um carro de muita aceleração."
+    },
+    {
+      "id": 258339,
+      "t": "Still a Buster",
+      "g": 5,
+      "tip": "S2000 com tudo nível 3 em Commercial Reverse, largada no ponto perfeito com o analógico direito. N para 1 também conta como troca."
+    },
+    {
+      "id": 258421,
+      "t": "Getting Noticed",
+      "g": 5
+    },
+    {
+      "id": 258422,
+      "t": "Hotshot",
+      "g": 5
+    },
+    {
+      "id": 258423,
+      "t": "King of the Underground",
+      "g": 5,
+      "tip": "Os eventos de drift são o melhor lugar pra juntar pontos de estilo."
+    }
+  ]
+}

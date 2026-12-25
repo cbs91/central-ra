@@ -1,0 +1,605 @@
+{
+  "id": "thps1",
+  "titulo": "Tony Hawk's Pro Skater",
+  "console": "PlayStation",
+  "sets": [
+    11331
+  ],
+  "nomes_sets": {
+    "11331": "Jogo base"
+  },
+  "wiki": "https://tonyhawkgames.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "Pontuação numa run",
+    "Flawless Run · sem cair",
+    "Fitas numa run só",
+    "Extras",
+    "Carreira · Tony Hawk",
+    "Carreira · Bob Burnquist",
+    "Carreira · Geoff Rowley",
+    "Carreira · Bucky Lasek",
+    "Carreira · Chad Muska",
+    "Carreira · Kareem Campbell",
+    "Carreira · Andrew Reynolds",
+    "Carreira · Rune Glifberg",
+    "Carreira · Jamie Thomas",
+    "Carreira · Elissa Steamer"
+  ],
+  "truques": "**Single Session, não carreira.** Toda conquista de pontuação e de Flawless aceita Single Session, que dá 2 minutos de run. Na carreira é 1 minuto só.\n**Especial é o que faz ponto.** Encha a barra com coisa fácil e gaste em especial. Gaps e fichas prateadas aumentam o valor do especial seguinte.\n**Varie as manobras.** Repetir a mesma manobra na run faz ela valer cada vez menos. Combine grab com flip e gire bastante.\n**Toque Cima antes de pular:** o pulo sobe mais e conta +1 no multiplicador.\n**Quem usar:** Rune Glifberg (Christ Air rende muito), Bob Burnquist (grind especial) e Geoff Rowley (backflip especial) são os mais citados.\n**Sem códigos de cheat:** a regra do set é run limpa. Siga as rotas.\nAjuda dar um botão fácil pro grind no controle, pra pular e grindar com dedos diferentes.",
+  "alertas": [],
+  "avisos": [
+    {
+      "t": "🏁 Pontuação e Flawless: use Single Session",
+      "d": "São 2 minutos de run em vez de 1. Na carreira você está jogando com metade do tempo.",
+      "some_com": 155223
+    },
+    {
+      "t": "😵 Fitas de Streets numa run: deixe pro fim",
+      "d": "É a mais difícil do set (50 pontos, horas de tentativa). Vale treinar o pulo do pagode no free skate antes de tentar valendo.",
+      "some_com": 99748
+    }
+  ],
+  "checklists": {
+    "99748": [
+      {
+        "h": "Rota (marque o que já sai no automático)"
+      },
+      {
+        "l": "Desça pela lateral do morro no começo e pegue a primeira letra"
+      },
+      {
+        "l": "Primeiro carro de polícia"
+      },
+      {
+        "l": "Os dois carros de polícia perto de Chinatown"
+      },
+      {
+        "l": "Letra no beco sem saída do bondinho"
+      },
+      {
+        "l": "Floreira até o caminho dos telhados e pulo do pagode com especial (fita secreta)"
+      },
+      {
+        "l": "As duas letras nos prédios do fundo"
+      },
+      {
+        "l": "Último carro de polícia"
+      },
+      {
+        "l": "Última letra no half-pipe à esquerda do morro inicial"
+      },
+      {
+        "h": "Pontos"
+      },
+      {
+        "l": "Fita de pontuação (High Score)",
+        "a": [
+          155213
+        ]
+      },
+      {
+        "l": "Fechar os 50 mil (Pro Score) com o tempo que sobrar"
+      }
+    ]
+  },
+  "ligadas": [
+    [
+      155214,
+      155223
+    ],
+    [
+      155211,
+      155217
+    ],
+    [
+      155213,
+      155222
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 155206,
+      "t": "Warehouse 20k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Warehouse"
+    },
+    {
+      "id": 155207,
+      "t": "School 30k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "School"
+    },
+    {
+      "id": 155208,
+      "t": "Mall 40k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Mall"
+    },
+    {
+      "id": 155209,
+      "t": "Skate Park 50k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Skate Park"
+    },
+    {
+      "id": 155210,
+      "t": "Downtown 60k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Downtown"
+    },
+    {
+      "id": 155211,
+      "t": "Downhill Jam 70k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Downhill Jam",
+      "tip": "Dá pra aproveitar a run do Flawless da Downhill (rota nas dicas dela): se fechar os 100k sem cair, esta vem junto."
+    },
+    {
+      "id": 155212,
+      "t": "Burnside 80k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Burnside",
+      "tip": "Bowls e quarter-pipes: vert com grab + flip + giro no mesmo pulo, alternando manobras pra não perder valor.\nGuarde a barra de especial cheia e gaste em especial de vert, que é onde menos se cai."
+    },
+    {
+      "id": 155213,
+      "t": "Streets 90k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Streets"
+    },
+    {
+      "id": 155214,
+      "t": "Roswell 100k [Career Mode or Single Session]",
+      "g": 0,
+      "w": "Roswell",
+      "tip": "Faz junto com o Flawless de Roswell: a estratégia dos grinds especiais no ET Gap passa dos 100k (detalhes lá)."
+    },
+    {
+      "id": 155215,
+      "t": "Warehouse Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Warehouse",
+      "tip": "**Rota dos comentários:** com especial cheio, backflip especial passando pelo gap da sala secreta e caindo direto num grind, com mais uns flips na sequência.\nO Bob (backflip: Cima, Baixo, Bola; grind especial: Direita, Direita, Triângulo) e o Geoff funcionam bem."
+    },
+    {
+      "id": 155216,
+      "t": "Downtown Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Downtown",
+      "tip": "Tem run completa em vídeo: [Downtown sem cair (domretro)](https://www.youtube.com/watch?v=ZfovJ6-vNF0)"
+    },
+    {
+      "id": 155217,
+      "t": "Downhill Jam Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Downhill Jam",
+      "tip": "**Rota do Geoff (mustaaaaard):** Rocket Air no primeiro corrimão da válvula entrando em grind, Rocket Air até o corrimão do chão, depois fastplant + backflip do lado da primeira rampa até o Water Hazard gap.\nBackflips e Double Hardflips girando no half-pipe, grinds com Darkslide no caminho, e salte do túnel pegando os bônus de distância.\nAntes da linha de chegada dá pra voltar e repetir o último corrimão se faltar ponto.\nVídeos: [domretro](https://www.youtube.com/watch?v=lDo9oTl6ij0) · [com grind especial (MauricioReis)](https://youtu.be/ebdm5chh9NY)"
+    },
+    {
+      "id": 155218,
+      "t": "School Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "School"
+    },
+    {
+      "id": 155219,
+      "t": "Mall Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Mall"
+    },
+    {
+      "id": 155220,
+      "t": "Skate Park Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Skate Park"
+    },
+    {
+      "id": 155221,
+      "t": "Burnside Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Burnside",
+      "tip": "Ninguém deixou rota, só reclamação. Use o mesmo princípio de Roswell: grind especial nos corrimões e especiais de vert depois de pegar os gaps (o bônus do gap aumenta o especial seguinte)."
+    },
+    {
+      "id": 155222,
+      "t": "Streets Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Streets"
+    },
+    {
+      "id": 155223,
+      "t": "Roswell Flawless Run [Career Mode or Single Session]",
+      "g": 1,
+      "w": "Roswell",
+      "tip": "**Jeito mais fácil (Keiju):** com o Bob, encha o especial logo no começo e faça o grind especial nos dois corrimões da direita. O último tem o ET Gap, que dá um bônus grande e conta nos dois sentidos.\nQuatro passadas disso mais uns backflips passaram de 111k. Funciona até na competição.\nGaps e as fichas prateadas aumentam o valor do especial que vem depois."
+    },
+    {
+      "id": 99743,
+      "t": "Collect All Warehouse Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "Warehouse"
+    },
+    {
+      "id": 99744,
+      "t": "Collect All School Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "School",
+      "tip": "Rota em vídeo: [School todas as fitas (thorben)](https://youtu.be/pxAClTHM2Zc)"
+    },
+    {
+      "id": 99745,
+      "t": "Collect All Mall Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "Mall"
+    },
+    {
+      "id": 99746,
+      "t": "Collect All Downtown Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "Downtown",
+      "tip": "Rota em vídeo: [Downtown todas as fitas (thorben)](https://youtu.be/kpWlzvl5Fi8)"
+    },
+    {
+      "id": 99747,
+      "t": "Collect All Downhill Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "Downhill Jam",
+      "tip": "Muita gente acha esta a mais chata: o tempo é muito apertado. Decore a rota antes de tentar valendo.\nVídeo: [Downhill todas as fitas (MauricioReis)](https://youtu.be/uGLaDL6I5lI)"
+    },
+    {
+      "id": 99748,
+      "t": "Collect All Streets Tapes Single Run (Any Character)",
+      "g": 2,
+      "w": "Streets",
+      "tip": "**A pior do set** (o mantenedor subiu pra 50 pontos). Tem relato de 4 a 6 horas e centenas de tentativas, várias fechando no 0:00.\n**Skater:** Rune Glifberg. Nollie + Christ Air girando ao pegar a fita secreta dá 30 a 40 mil de uma vez, e as duas fitas de pontuação vêm quase de graça. Bob também funciona; teve gente que não pegou com o Kareem.\n**Pulo do pagode (fita secreta):** precisa chegar com especial. Uma dica que deu 80 a 90% de acerto: suba a rampa comprida e caia na rampa de descida antes do pulo de verdade, pra ganhar velocidade.\n**Pontos:** pular tocando Cima antes do ollie deixa o pulo mais alto e soma +1 no multiplicador. Grind especial ajuda a fazer pontos cedo.\nRotas em vídeo: [Gamergeo (Christ Air no Fountain Gap)](https://www.youtube.com/watch?v=BF7wWKdU3Fc) · [JamieWright](https://youtu.be/Ptq6isoSS0g) · [MauricioReis](https://youtu.be/Bl57_tS9SBc)"
+    },
+    {
+      "id": 98616,
+      "t": "Unlock Officer Dick",
+      "g": 3,
+      "tip": "Libera ao pegar todas as fitas com um skater."
+    },
+    {
+      "id": 98267,
+      "t": "Collect 10 Tapes (Tony Hawk)",
+      "g": 4
+    },
+    {
+      "id": 98268,
+      "t": "Collect 20 Tapes (Tony Hawk)",
+      "g": 4
+    },
+    {
+      "id": 98269,
+      "t": "Collect All Tapes (Tony Hawk)",
+      "g": 4,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98272,
+      "t": "Gold Medal Chicago Skate Park (Tony Hawk)",
+      "g": 4,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98275,
+      "t": "Gold Medal Burnside Skate Park (Tony Hawk)",
+      "g": 4,
+      "w": "Burnside"
+    },
+    {
+      "id": 98277,
+      "t": "Gold Medal Roswell Skate Park (Tony Hawk)",
+      "g": 4,
+      "w": "Roswell",
+      "tip": "Zera o jogo com esse skater. A dica do grind especial no ET Gap (Flawless de Roswell) também ajuda na competição."
+    },
+    {
+      "id": 98796,
+      "t": "Collect 10 Tapes (Bob Burnquist)",
+      "g": 5
+    },
+    {
+      "id": 98797,
+      "t": "Collect 20 Tapes (Bob Burnquist)",
+      "g": 5
+    },
+    {
+      "id": 98798,
+      "t": "Collect All Tapes (Bob Burnquist)",
+      "g": 5,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98807,
+      "t": "Gold Medal Chicago Skate Park (Bob Burnquist)",
+      "g": 5,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98816,
+      "t": "Gold Medal Burnside Skate Park (Bob Burnquist)",
+      "g": 5,
+      "w": "Burnside"
+    },
+    {
+      "id": 98881,
+      "t": "Gold Medal Roswell Skate Park (Bob Burnquist)",
+      "g": 5,
+      "w": "Roswell"
+    },
+    {
+      "id": 98883,
+      "t": "Collect 10 Tapes (Geoff Rowley)",
+      "g": 6
+    },
+    {
+      "id": 98884,
+      "t": "Collect 20 Tapes (Geoff Rowley)",
+      "g": 6
+    },
+    {
+      "id": 98885,
+      "t": "Collect All Tapes (Geoff Rowley)",
+      "g": 6,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98898,
+      "t": "Gold Medal Chicago Skate Park (Geoff Rowley)",
+      "g": 6,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98908,
+      "t": "Gold Medal Burnside Skate Park (Geoff Rowley)",
+      "g": 6,
+      "w": "Burnside"
+    },
+    {
+      "id": 98913,
+      "t": "Gold Medal Roswell Skate Park (Geoff Rowley)",
+      "g": 6,
+      "w": "Roswell"
+    },
+    {
+      "id": 98915,
+      "t": "Collect 10 Tapes (Bucky Lasek)",
+      "g": 7
+    },
+    {
+      "id": 98916,
+      "t": "Collect 20 Tapes (Bucky Lasek)",
+      "g": 7
+    },
+    {
+      "id": 98917,
+      "t": "Collect All Tapes (Bucky Lasek)",
+      "g": 7,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98930,
+      "t": "Gold Medal Chicago Skate Park (Bucky Lasek)",
+      "g": 7,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98939,
+      "t": "Gold Medal Burnside Skate Park (Bucky Lasek)",
+      "g": 7,
+      "w": "Burnside"
+    },
+    {
+      "id": 98944,
+      "t": "Gold Medal Roswell Skate Park (Bucky Lasek)",
+      "g": 7,
+      "w": "Roswell"
+    },
+    {
+      "id": 98945,
+      "t": "Collect 10 Tapes (Chad Muska)",
+      "g": 8
+    },
+    {
+      "id": 98946,
+      "t": "Collect 20 Tapes (Chad Muska)",
+      "g": 8
+    },
+    {
+      "id": 98947,
+      "t": "Collect All Tapes (Chad Muska)",
+      "g": 8,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98958,
+      "t": "Gold Medal Chicago Skate Park (Chad Muska)",
+      "g": 8,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98967,
+      "t": "Gold Medal Burnside Skate Park (Chad Muska)",
+      "g": 8,
+      "w": "Burnside"
+    },
+    {
+      "id": 98972,
+      "t": "Gold Medal Roswell Skate Park (Chad Muska)",
+      "g": 8,
+      "w": "Roswell"
+    },
+    {
+      "id": 98973,
+      "t": "Collect 10 Tapes (Kareem Campbell)",
+      "g": 9
+    },
+    {
+      "id": 98974,
+      "t": "Collect 20 Tapes (Kareem Campbell)",
+      "g": 9
+    },
+    {
+      "id": 98975,
+      "t": "Collect All Tapes (Kareem Campbell)",
+      "g": 9,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 98988,
+      "t": "Gold Medal Chicago Skate Park (Kareem Campbell)",
+      "g": 9,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 98997,
+      "t": "Gold Medal Burnside Skate Park (Kareem Campbell)",
+      "g": 9,
+      "w": "Burnside"
+    },
+    {
+      "id": 99002,
+      "t": "Gold Medal Roswell Skate Park (Kareem Campbell)",
+      "g": 9,
+      "w": "Roswell"
+    },
+    {
+      "id": 99003,
+      "t": "Collect 10 Tapes (Andrew Reynolds)",
+      "g": 10
+    },
+    {
+      "id": 99004,
+      "t": "Collect 20 Tapes (Andrew Reynolds)",
+      "g": 10
+    },
+    {
+      "id": 99005,
+      "t": "Collect All Tapes (Andrew Reynolds)",
+      "g": 10,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 99018,
+      "t": "Gold Medal Chicago Skate Park (Andrew Reynolds)",
+      "g": 10,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 99027,
+      "t": "Gold Medal Burnside Skate Park (Andrew Reynolds)",
+      "g": 10,
+      "w": "Burnside"
+    },
+    {
+      "id": 99032,
+      "t": "Gold Medal Roswell Skate Park (Andrew Reynolds)",
+      "g": 10,
+      "w": "Roswell"
+    },
+    {
+      "id": 99034,
+      "t": "Collect 10 Tapes (Rune Glifberg)",
+      "g": 11
+    },
+    {
+      "id": 99035,
+      "t": "Collect 20 Tapes (Rune Glifberg)",
+      "g": 11
+    },
+    {
+      "id": 99036,
+      "t": "Collect All Tapes (Rune Glifberg)",
+      "g": 11,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 99049,
+      "t": "Gold Medal Chicago Skate Park (Rune Glifberg)",
+      "g": 11,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 99058,
+      "t": "Gold Medal Burnside Skate Park (Rune Glifberg)",
+      "g": 11,
+      "w": "Burnside"
+    },
+    {
+      "id": 99063,
+      "t": "Gold Medal Roswell Skate Park (Rune Glifberg)",
+      "g": 11,
+      "w": "Roswell"
+    },
+    {
+      "id": 99064,
+      "t": "Collect 10 Tapes (Jamie Thomas)",
+      "g": 12
+    },
+    {
+      "id": 99065,
+      "t": "Collect 20 Tapes (Jamie Thomas)",
+      "g": 12
+    },
+    {
+      "id": 99066,
+      "t": "Collect All Tapes (Jamie Thomas)",
+      "g": 12,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 99079,
+      "t": "Gold Medal Chicago Skate Park (Jamie Thomas)",
+      "g": 12,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 99088,
+      "t": "Gold Medal Burnside Skate Park (Jamie Thomas)",
+      "g": 12,
+      "w": "Burnside"
+    },
+    {
+      "id": 99093,
+      "t": "Gold Medal Roswell Skate Park (Jamie Thomas)",
+      "g": 12,
+      "w": "Roswell"
+    },
+    {
+      "id": 99095,
+      "t": "Collect 10 Tapes (Elissa Steamer)",
+      "g": 13
+    },
+    {
+      "id": 99096,
+      "t": "Collect 20 Tapes (Elissa Steamer)",
+      "g": 13
+    },
+    {
+      "id": 99097,
+      "t": "Collect All Tapes (Elissa Steamer)",
+      "g": 13,
+      "tip": "São 30 fitas: 5 em cada uma das 6 pistas normais (pontuação, pro score, S-K-A-T-E, fita secreta e o objetivo da pista)."
+    },
+    {
+      "id": 99110,
+      "t": "Gold Medal Chicago Skate Park (Elissa Steamer)",
+      "g": 13,
+      "w": "Chicago Skate Park"
+    },
+    {
+      "id": 99119,
+      "t": "Gold Medal Burnside Skate Park (Elissa Steamer)",
+      "g": 13,
+      "w": "Burnside",
+      "tip": "Tem relato de que esta não disparou mesmo com o ouro em Burnside. Se acontecer, refaça a competição antes de ir pra Roswell."
+    },
+    {
+      "id": 99124,
+      "t": "Gold Medal Roswell Skate Park (Elissa Steamer)",
+      "g": 13,
+      "w": "Roswell"
+    }
+  ]
+}

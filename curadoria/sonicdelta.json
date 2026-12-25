@@ -1,0 +1,1250 @@
+{
+  "id": "sonicdelta",
+  "titulo": "Sonic Delta 40Mb",
+  "console": "Mega Drive",
+  "sets": [
+    14772,
+    11168
+  ],
+  "nomes_sets": {
+    "14772": "Jogo base",
+    "11168": "No Hit"
+  },
+  "grupos": [
+    "Antes de tudo",
+    "História · Campanha 40Mb",
+    "Flawless e chefes · Sonic 1",
+    "Flawless e chefes · Sonic 2",
+    "Flawless e chefes · Sonic 3",
+    "Flawless e chefes · Sonic & Knuckles",
+    "Desafios de fase · Sonic 1",
+    "Desafios de fase · Sonic 2",
+    "Desafios de fase · Sonic 3",
+    "Desafios de fase · Sonic & Knuckles",
+    "Desafios 40Mb (sem save)",
+    "Competition · Time Attack e Grand Prix",
+    "Blue Sphere, Bonus e Special Stages",
+    "Esmeraldas e corridas de esmeraldas",
+    "Extras, combate e pontuação",
+    "No Hit · Regras e jogos inteiros",
+    "No Hit · Brilliant · Sonic 1",
+    "No Hit · Brilliant · Sonic 2",
+    "No Hit · Brilliant · Sonic 3",
+    "No Hit · Brilliant · Sonic & Knuckles",
+    "No Hit · 40Mb sem morrer"
+  ],
+  "truques": "**Regras globais:** transformações (Super/Hyper), cheats, Debug Mode e controles de 2P **desativam todas as conquistas** até você resetar o jogo (exceto onde a descrição libera expressamente).\n**Cuidado com o escudo do Sonic 1:** ele **não** impede a transformação acidental em Super Sonic quando você tem 7 esmeraldas e 50+ anéis.\n**Escudo comum e projéteis:** em Sonic Delta, o escudo normal de S1/S2 também rebate projéteis (ótimo contra Asterons em Metropolis e Cluckers em Wing Fortress).\n**Reset após Level Select:** depois de pegar conquistas que permitem Level Select (como Knuckles em Death Egg ou 8ª Super Esmeralda), dê um reset completo no emulador antes de continuar, senão conquistas normais ficam bloqueadas.\n**The Doomsday sem virar Super:** a fase final só exige as 7 Chaos Emeralds do Sonic 3 — pegue a última em Launch Base 2 e evite as Super Emeralds para reduzir o risco de transformar sem querer.\n**Manipulação de Bonus Stage:** o tipo de Bonus Stage ao passar no Star Post depende do resto da sua contagem de anéis; use isso pra puxar **Thunder Barrier** ou **Aqua Barrier** antes de chefes difíceis (Winter Hill, Hidden Palace, Metropolis, Launch Base, Wing Fortress).\n**Pausar em speedruns:** evite pausar durante desafios de tempo (há relatos de pausa invalidar conquistas como Marble 2 e Star Light 2).\n**Minigame Blue Sphere:** na tela título, destaque **1 PLAYER**, segure **A+B+C** e aperte **START**.",
+  "alertas": [
+    {
+      "t": "Antes de entrar em Labyrinth 2: pegue as 7 Chaos Emeralds em sessão única",
+      "fecha": 154937,
+      "c": [
+        155093
+      ]
+    },
+    {
+      "t": "Antes de entrar em Angel Island 1 (Seaside Denied) e antes de Marble Garden 1 (2ª corrida de esmeraldas)",
+      "fecha": 154939,
+      "c": [
+        155028,
+        155094
+      ]
+    },
+    {
+      "t": "Antes de entrar em Flying Battery 1: pegue as 7 Super Emeralds em sessão única",
+      "fecha": 154940,
+      "c": [
+        155095
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "⚠ Transformações, Cheats e 2P bloqueiam o set",
+      "d": "Usar Super/Hyper, Debug Mode, cheats ou controle 2P trava as conquistas até resetar o emulador. Atenção: o escudo do Sonic 1 não bloqueia a transformação acidental.",
+      "some_com": 154940
+    },
+    {
+      "t": "🔄 Resete depois de usar Level Select",
+      "d": "Após fazer as conquistas que permitem Level Select (Death Egg com Knuckles & Tails ou 8ª Super Esmeralda), resete o emulador antes de seguir pra outras conquistas.",
+      "some_com": 155097
+    }
+  ],
+  "ligadas": [
+    [
+      154937,
+      154938,
+      154939,
+      154940
+    ],
+    [
+      154940,
+      154979,
+      155056
+    ],
+    [
+      154940,
+      155057
+    ],
+    [
+      155058,
+      155059
+    ],
+    [
+      155060,
+      155061
+    ],
+    [
+      155062,
+      155063
+    ],
+    [
+      155064,
+      155065
+    ],
+    [
+      155066,
+      155067
+    ],
+    [
+      155091,
+      155093,
+      155094
+    ],
+    [
+      155092,
+      155095
+    ],
+    [
+      155099,
+      155103,
+      155104,
+      155105,
+      155106,
+      155107,
+      155108
+    ],
+    [
+      155100,
+      155109,
+      155110,
+      155111,
+      155112,
+      155113,
+      155114,
+      155115,
+      155116,
+      155117,
+      155118,
+      155119,
+      155120
+    ],
+    [
+      155101,
+      155121,
+      155122,
+      155123,
+      155124,
+      155125,
+      155126
+    ],
+    [
+      155102,
+      155127,
+      155128,
+      155129,
+      155130,
+      155131
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 154936,
+      "t": "Wait, That's Illegal",
+      "g": 0,
+      "tip": "Aviso do set: transformações, cheats e controles 2P travam conquistas até resetar o jogo (salvo exceções na descrição). O escudo do Sonic 1 **não** impede você de virar Super sem querer."
+    },
+    {
+      "id": 154937,
+      "t": "South Island Refined",
+      "g": 1
+    },
+    {
+      "id": 154938,
+      "t": "West Side Island Revived",
+      "g": 1
+    },
+    {
+      "id": 154939,
+      "t": "Angel Island Revised",
+      "g": 1
+    },
+    {
+      "id": 154940,
+      "t": "SEGA Saga Survived",
+      "g": 1,
+      "tip": "Funciona também jogando com **Knuckles**. Precisa ser concluída em **uma única sessão** sem fechar/recarregar no meio — vale juntar com uma das runs sem save."
+    },
+    {
+      "id": 154941,
+      "t": "Flawless Green Hill",
+      "g": 2,
+      "tip": "[▶ Vídeo](https://www.youtube.com/watch?v=ucadWcjV3R8)"
+    },
+    {
+      "id": 154942,
+      "t": "Flawless Marble",
+      "g": 2
+    },
+    {
+      "id": 154943,
+      "t": "Flawless Spring Yard",
+      "g": 2
+    },
+    {
+      "id": 154944,
+      "t": "Flawless Labyrinth",
+      "g": 2
+    },
+    {
+      "id": 154945,
+      "t": "Flawless Star Light",
+      "g": 2
+    },
+    {
+      "id": 154946,
+      "t": "Flawless Scrap Brain",
+      "g": 2
+    },
+    {
+      "id": 154947,
+      "t": "Skinner Boxed In",
+      "g": 2
+    },
+    {
+      "id": 154948,
+      "t": "Flawless Emerald Hill",
+      "g": 3
+    },
+    {
+      "id": 154949,
+      "t": "Flawless Winter Hill",
+      "g": 3
+    },
+    {
+      "id": 154950,
+      "t": "Flawless Wood",
+      "g": 3
+    },
+    {
+      "id": 154951,
+      "t": "Flawless Sand Shower",
+      "g": 3
+    },
+    {
+      "id": 154952,
+      "t": "Flawless Chemical Plant",
+      "g": 3
+    },
+    {
+      "id": 154953,
+      "t": "Flawless Neo Green Hill",
+      "g": 3
+    },
+    {
+      "id": 154954,
+      "t": "Flawless Casino Night",
+      "g": 3
+    },
+    {
+      "id": 154955,
+      "t": "Flawless Hill Top",
+      "g": 3
+    },
+    {
+      "id": 154956,
+      "t": "Flawless Dust Hill",
+      "g": 3
+    },
+    {
+      "id": 154957,
+      "t": "Flawless Hidden Palace",
+      "g": 3
+    },
+    {
+      "id": 154958,
+      "t": "Flawless Oil Ocean",
+      "g": 3
+    },
+    {
+      "id": 154959,
+      "t": "Flawless Metropolis",
+      "g": 3
+    },
+    {
+      "id": 154960,
+      "t": "The Sound Of Silence",
+      "g": 3
+    },
+    {
+      "id": 154961,
+      "t": "Miles In The Sky With Diamonds",
+      "g": 3,
+      "tip": "Você não precisa só desviar: dá pra **rolar (baixo)** contra os inimigos sem pular nem usar Spin Dash."
+    },
+    {
+      "id": 154962,
+      "t": "Blue Skies And Tailwinds",
+      "g": 3
+    },
+    {
+      "id": 154963,
+      "t": "Ground Control To Major Prower",
+      "g": 3,
+      "tip": "Sem habilidades de pulo nem Spin Dash (não use voo ou insta-shield)."
+    },
+    {
+      "id": 154964,
+      "t": "Flawless Angel Island",
+      "g": 4
+    },
+    {
+      "id": 154965,
+      "t": "Flawless Hydrocity",
+      "g": 4
+    },
+    {
+      "id": 154966,
+      "t": "Flawless Marble Garden",
+      "g": 4
+    },
+    {
+      "id": 154967,
+      "t": "Flawless Carnival Night",
+      "g": 4
+    },
+    {
+      "id": 154968,
+      "t": "Flawless IceCap",
+      "g": 4
+    },
+    {
+      "id": 154969,
+      "t": "Flawless Launch Base",
+      "g": 4
+    },
+    {
+      "id": 154970,
+      "t": "Flawless Mushroom Valley",
+      "g": 5
+    },
+    {
+      "id": 154971,
+      "t": "Flawless Flying Battery",
+      "g": 5
+    },
+    {
+      "id": 154972,
+      "t": "Flawless Sandopolis",
+      "g": 5
+    },
+    {
+      "id": 154973,
+      "t": "Flawless Lava Reef",
+      "g": 5
+    },
+    {
+      "id": 154974,
+      "t": "Zantetsuken",
+      "g": 5
+    },
+    {
+      "id": 154975,
+      "t": "You're Not Even Good Enough To Be My Fake!",
+      "g": 5
+    },
+    {
+      "id": 154976,
+      "t": "Chuckleduster",
+      "g": 5
+    },
+    {
+      "id": 154977,
+      "t": "Flawless Death Egg",
+      "g": 5
+    },
+    {
+      "id": 154978,
+      "t": "Ultimate Life Form",
+      "g": 5,
+      "tip": "Não encoste em tiros nem mísseis (asteroides podem ser acertados). **Atenção ao ícone:** ele conta até 8 hits no total (os 8 necessários da fase final), então se você tomar dano antes, o ícone continua na tela até estourar o limite, mas a conquista falha."
+    },
+    {
+      "id": 154980,
+      "t": "C'mon! Step It Up!",
+      "g": 6,
+      "tip": "Você pode pegar o **segundo monitor de Invincibility** no caminho para emendar e estender o tempo até a placa. [▶ Vídeo](https://www.youtube.com/watch?v=ucadWcjV3R8)"
+    },
+    {
+      "id": 154981,
+      "t": "Hold Right To Win",
+      "g": 6,
+      "tip": "[▶ Vídeo](https://www.youtube.com/watch?v=ucadWcjV3R8)"
+    },
+    {
+      "id": 154982,
+      "t": "The New Porcupine On The Block",
+      "g": 6,
+      "tip": "Use os monitores de Speed Shoes / Invincibility no caminho para chegar rápido ao chefe (sobram ~10s pro Hammerball Mobile). [Mapa do Ato 3](http://www.soniczone0.com/games/sonic1/downloads/s1-ghz-act3map.png) · [▶ Vídeo](https://www.youtube.com/watch?v=ucadWcjV3R8)"
+    },
+    {
+      "id": 154983,
+      "t": "Was It Worth It?",
+      "g": 6,
+      "tip": "Com **Knuckles**, escale a primeira parede logo no começo. [▶ Vídeo](https://youtu.be/yp6QkElDjsE)"
+    },
+    {
+      "id": 154984,
+      "t": "Every Second Feels Like An Hour",
+      "g": 6,
+      "tip": "**Não pause** durante a tentativa (pausar pode invalidar). [▶ Vídeo](https://youtu.be/oxQdeTsjYTw)"
+    },
+    {
+      "id": 154985,
+      "t": "Short Cuts Make Long Delays",
+      "g": 6,
+      "tip": "[▶ Vídeo](https://www.youtube.com/watch?v=XkKBRrws1tI)"
+    },
+    {
+      "id": 154986,
+      "t": "Every Little Thing I Do",
+      "g": 6,
+      "tip": "No botão cinza, dê Spin Dash e pule o elevador, calculando o glide para escalar direto sem usar as escadas. [▶ Vídeo](https://youtu.be/CxKWlGpwdjM)"
+    },
+    {
+      "id": 154987,
+      "t": "Never Seems Enough For You",
+      "g": 6,
+      "tip": "[▶ Vídeo](https://youtu.be/NIbsOuvH6RI)"
+    },
+    {
+      "id": 154988,
+      "t": "You Don't Want To Lose It Again",
+      "g": 6,
+      "tip": "A conquista só dispara ao **entrar em Labyrinth Zone** depois de fechar os 3 atos."
+    },
+    {
+      "id": 154989,
+      "t": "Hydrophobia",
+      "g": 6,
+      "tip": "[▶ Vídeo](https://www.youtube.com/watch?v=gmUBzq-s_Nc)"
+    },
+    {
+      "id": 154990,
+      "t": "Waste Of Breath",
+      "g": 6
+    },
+    {
+      "id": 154991,
+      "t": "Cruel And Unusual Punishment",
+      "g": 6,
+      "tip": "Use **Knuckles & Tails** para manipular o Tails a dar um 2º acerto com pulo angulado; depois suba rápido para acertar o Eggman antes de ele atravessar os blocos do meio. Precisa de 8 hits na subida (ou 7 na subida + 1 assim que sair da água, antes de ele virar pra fugir). [▶ Vídeo](https://youtu.be/aww8xKClK_0)"
+    },
+    {
+      "id": 154992,
+      "t": "Make Way For DLC!",
+      "g": 6
+    },
+    {
+      "id": 154993,
+      "t": "Faster Than The Speed Of Night",
+      "g": 6,
+      "tip": "**Não pause** o jogo durante a run: pausar desativa a conquista."
+    },
+    {
+      "id": 154994,
+      "t": "Return To Sender",
+      "g": 6,
+      "tip": "A lógica exige um **parceiro presente** (jogue com **Sonic & Tails** ou **Knuckles & Tails**) para disparar ao derrotar o chefe usando as minas."
+    },
+    {
+      "id": 154995,
+      "t": "42: The Answer To Life, The Universe And Emeralds",
+      "g": 6,
+      "tip": "[▶ Vídeo com atalho](https://youtu.be/ee-jXfcGvuc)"
+    },
+    {
+      "id": 154996,
+      "t": "Let Me In! LET ME IIINNN!!!",
+      "g": 6,
+      "tip": "Escale a parede protetora com o Knuckles antes de cair para Scrap Brain 3."
+    },
+    {
+      "id": 154997,
+      "t": "Every Breath You Take, Every Move You Make",
+      "g": 6,
+      "tip": "Não precisa terminar o ato: a conquista já desbloqueia assim que você ativa os **dois Star Posts** sem tocar a música de afogamento."
+    },
+    {
+      "id": 154998,
+      "t": "Groundhog Day",
+      "g": 6
+    },
+    {
+      "id": 154999,
+      "t": "You Only Get One Shot",
+      "g": 7,
+      "tip": "No início, pegue a rota de baixo com as 2 molas vermelhas (deixe o caracol vivo pra quicar nele). Na mola amarela da curva, dê Spin Dash com velocidade máxima e deixe a **vespa (Buzzer)** atirar em você enquanto se move à direita milissegundos antes do hit para ser jogado pra cima — dá até pra passar sem nenhum pulo."
+    },
+    {
+      "id": 155000,
+      "t": "You'll Never See Me Run",
+      "g": 7
+    },
+    {
+      "id": 155001,
+      "t": "Chills And Thrills",
+      "g": 7,
+      "tip": "Por volta de 15–16s, pare no ar uns 2s para embalar correndo, atropele o pinguim e pule os espinhos bloqueadores."
+    },
+    {
+      "id": 155002,
+      "t": "Perfectly Preserved",
+      "g": 7
+    },
+    {
+      "id": 155003,
+      "t": "Hunter-Gatherer",
+      "g": 7
+    },
+    {
+      "id": 155004,
+      "t": "Deforestation",
+      "g": 7
+    },
+    {
+      "id": 155005,
+      "t": "Cave Of Wonders",
+      "g": 7
+    },
+    {
+      "id": 155006,
+      "t": "Will Tailgate For Chili Dogs",
+      "g": 7
+    },
+    {
+      "id": 155007,
+      "t": "Upping And Downing",
+      "g": 7
+    },
+    {
+      "id": 155008,
+      "t": "Not That Kinda Speed",
+      "g": 7
+    },
+    {
+      "id": 155009,
+      "t": "Sightseeing Flight",
+      "g": 7
+    },
+    {
+      "id": 155010,
+      "t": "It's Over, Eggrobo. I Have The High Ground!",
+      "g": 7
+    },
+    {
+      "id": 155011,
+      "t": "Casino Calamity",
+      "g": 7,
+      "tip": "Cuidado extremo com os flippers/bumpers para não ganhar nenhum ponto."
+    },
+    {
+      "id": 155012,
+      "t": "Geriatric Gambler",
+      "g": 7
+    },
+    {
+      "id": 155013,
+      "t": "Peak Condition",
+      "g": 7,
+      "tip": "Usar **Knuckles** na caverna facilita pegar a Invincibility e terminar."
+    },
+    {
+      "id": 155014,
+      "t": "BASE Jumper",
+      "g": 7
+    },
+    {
+      "id": 155015,
+      "t": "Cave Conservation",
+      "g": 7
+    },
+    {
+      "id": 155016,
+      "t": "Adaptation",
+      "g": 7
+    },
+    {
+      "id": 155017,
+      "t": "Look, Ma! I'm On TV!",
+      "g": 7
+    },
+    {
+      "id": 155018,
+      "t": "The Hunter Becomes The Hunted",
+      "g": 7
+    },
+    {
+      "id": 155019,
+      "t": "Industrial Espionage",
+      "g": 7
+    },
+    {
+      "id": 155020,
+      "t": "Slick Manoeuvre",
+      "g": 7
+    },
+    {
+      "id": 155021,
+      "t": "Fresh Off The Factory Floor",
+      "g": 7
+    },
+    {
+      "id": 155022,
+      "t": "Metropolis Mayhem",
+      "g": 7
+    },
+    {
+      "id": 155023,
+      "t": "Scrapheap Challenge",
+      "g": 7,
+      "tip": "Com **Knuckles**, vá pela rota de cima; perto do objeto em forma de diamante, pule no teto invisível e escale para achar a sala escondida com os 6 monitores."
+    },
+    {
+      "id": 155024,
+      "t": "Take Me Down To The Genocide City",
+      "g": 7
+    },
+    {
+      "id": 155025,
+      "t": "They're Not Badniks, They're Just Built That Way",
+      "g": 7
+    },
+    {
+      "id": 155026,
+      "t": "Red Arrow",
+      "g": 7
+    },
+    {
+      "id": 155027,
+      "t": "Someone Set This Thing To Evil",
+      "g": 7
+    },
+    {
+      "id": 155028,
+      "t": "Seaside Denied",
+      "g": 8,
+      "ms": "Precisa chegar em Angel Island 1 sem nenhuma Esmeralda (só com save anterior ou recomeçando a campanha)"
+    },
+    {
+      "id": 155029,
+      "t": "You Don't Understand, I'm Not Supposed To Be Here!",
+      "g": 8
+    },
+    {
+      "id": 155030,
+      "t": "I Wanna Fly High",
+      "g": 8
+    },
+    {
+      "id": 155410,
+      "t": "I Really Hope Somebody Got Fired For That Blunder",
+      "g": 8,
+      "tip": "Com **Knuckles**, chegue ao 2º checkpoint com 29–30+ anéis, entre no Bonus Stage e pegue **Flame** ou **Thunder Barrier**. Ao sair, siga sem tomar dano, plane sobre o tobogã azul para o outro lado e caminhe na correnteza de água."
+    },
+    {
+      "id": 155032,
+      "t": "Oh No! OH YEAH!",
+      "g": 8
+    },
+    {
+      "id": 155033,
+      "t": "Teamwork Makes The Dream Work",
+      "g": 8,
+      "tip": "Leve o **Tails** como parceiro (sem usar controle 2P) para aproveitar o impulso dele nos trechos altos."
+    },
+    {
+      "id": 155034,
+      "t": "TRAMAPOLINE! TRABOPALINE!",
+      "g": 8,
+      "tip": "É no **chefe** Bowling Spin (não no cilindro giratório da fase)."
+    },
+    {
+      "id": 155035,
+      "t": "What A Thrill, With Darkness And Silence Through The Night",
+      "g": 8,
+      "tip": "Escale a parede com o Knuckles pra chegar à rota do chefe; cuidado pra não cair de volta."
+    },
+    {
+      "id": 155036,
+      "t": "Maybe The Real Treasure Was The Friends We Made Along The Way",
+      "g": 8,
+      "tip": "Escale até a área inicial do Sonic para pegar os últimos 10 anéis da descida de esqui."
+    },
+    {
+      "id": 155037,
+      "t": "I Searched And I Searched As I Climbed Up The Wall",
+      "g": 8,
+      "tip": "Escale bem alto nas paredes da caverna escondida para não deixar anéis pra trás."
+    },
+    {
+      "id": 155038,
+      "t": "Huge Hog",
+      "g": 8
+    },
+    {
+      "id": 155039,
+      "t": "FISSION MAILED",
+      "g": 8,
+      "tip": "Use o 2P (Tails) para mover a peça inferior junto à parede, escale a parede com Knuckles e faça **zip** se espremendo no objeto para ser empurrado para a rota do Sonic até o Death Egg."
+    },
+    {
+      "id": 155040,
+      "t": "Congratulations, You Played Yourself",
+      "g": 9
+    },
+    {
+      "id": 155041,
+      "t": "Stardew Valley",
+      "g": 9
+    },
+    {
+      "id": 155042,
+      "t": "If You're Strong, You Can Fly",
+      "g": 9,
+      "tip": "Use o **Thunder Barrier** (pulo duplo) para derrotar o Gapsule sem tocar o chão."
+    },
+    {
+      "id": 155043,
+      "t": "No One Stops Knuckles' Feet",
+      "g": 9,
+      "tip": "O **Upper Deck** é a plataforma mais alta antes de ser levado ao chefe do Ato 2 (escale para subir mais rápido). Evite morrer, pois há relato de mortes atrapalharem o limite de tempo."
+    },
+    {
+      "id": 155044,
+      "t": "Passive Fist",
+      "g": 9
+    },
+    {
+      "id": 155045,
+      "t": "Revelry In The Dark",
+      "g": 9,
+      "tip": "Sem puxar alavancas de luz, sem Super, sem glitch de câmera-Y, sem morrer e sem entrar em Special/Bonus Stage."
+    },
+    {
+      "id": 155046,
+      "t": "My Emerald, My Destiny",
+      "g": 9
+    },
+    {
+      "id": 155047,
+      "t": "Super Fun Happy Slide",
+      "g": 9
+    },
+    {
+      "id": 155048,
+      "t": "Got No Other Options, Only One Thing To Do!",
+      "g": 9,
+      "tip": "**Pule por cima do primeiro checkpoint** antes da cachoeira de lava: se ativá-lo e morrer/tomar dano, a conquista não reativa e você terá que refazer Lava Reef 1 e 2 inteiros."
+    },
+    {
+      "id": 155049,
+      "t": "I Am Four Parallel Universes Ahead Of You",
+      "g": 9
+    },
+    {
+      "id": 155050,
+      "t": "The Sky's The Limit",
+      "g": 9
+    },
+    {
+      "id": 155051,
+      "t": "Deja Vu",
+      "g": 9
+    },
+    {
+      "id": 155052,
+      "t": "I'm Learnding",
+      "g": 9
+    },
+    {
+      "id": 155053,
+      "t": "What Goes Up Must Come Down, Yet My Feet Don't Touch The Ground",
+      "g": 9,
+      "tip": "Inverta a gravidade uma vez, permaneça de cabeça para baixo e espere os projéteis/minions para devolvê-los ao chefe."
+    },
+    {
+      "id": 155054,
+      "t": "You've Created A Time Paradox!",
+      "g": 9,
+      "tip": "Só acessível via **Level Select** (permitido aqui, mas **não pause**). No miniboss **Red Eye** (Ato 1), conduza o **Tails** com seus pulos para que ele acerte o chefe (controle 2P não é permitido). Lembre de resetar o emulador após concluir."
+    },
+    {
+      "id": 155055,
+      "t": "2 Minutes To Midnight",
+      "g": 9,
+      "tip": "**Fase 1 (terminar em ~0:30–0:40):** junte 50–70 anéis spammando A/B/C (ou turbo) para dar dash; desça para a parte inferior pra evitar os foguetes.\n**Fase 2 (terminar em ~1:00–1:10):** fique perto da cabeça do chefe.\n**Fase 3:** spamme dash cuidando dos mísseis vermelhos e dos anéis. A cutscene final precisa começar antes de 2:00 no relógio (inclui a explosão após o 8º hit)."
+    },
+    {
+      "id": 154979,
+      "t": "Always Remember Your Roots",
+      "g": 10,
+      "tip": "Super Sonic **não** é permitido mesmo exigindo The Doomsday. Para evitar transformar por acidente, pegue a 7ª Chaos Emerald só em **Launch Base 2** e ignore as Super Emeralds (Doomsday só checa as 7 Chaos Emeralds do Sonic 3)."
+    },
+    {
+      "id": 155056,
+      "t": "I Will Burn Like The Brightest Star",
+      "g": 10,
+      "tip": "Atenção redobrada em **Genocide City** (tubos), **Winter Hill 2** (blocos do chefe não reaparecem), **Oil Ocean 1**, **Casino Night 2** e **Hidden Palace 1**. Pegue as 7 Chaos Emeralds durante o Sonic 3 (basta elas pra liberar Doomsday).\nEm **Death Egg 2**, o relógio continua rodando entre o Death Ball e o chefe final — morrer intencionalmente no chefe final reseta o relógio se estiver perto dos 6 min."
+    },
+    {
+      "id": 155057,
+      "t": "Foxes Eat Echidnas FYI",
+      "g": 10,
+      "tip": "Nunca use save state durante a run."
+    },
+    {
+      "id": 155058,
+      "t": "Agile Azure",
+      "g": 11,
+      "tip": "Use o primeiro loop e pule para ganhar velocidade, evitando o pulo ruim perto do botão."
+    },
+    {
+      "id": 155059,
+      "t": "Flawless Azure Lake",
+      "g": 11
+    },
+    {
+      "id": 155060,
+      "t": "Breakneck Balloon",
+      "g": 11,
+      "tip": "Controle o freio e calcule bem os bumpers para não ser jogado pra trás."
+    },
+    {
+      "id": 155061,
+      "t": "Flawless Balloon Park",
+      "g": 11
+    },
+    {
+      "id": 155062,
+      "t": "Coursing Chrome",
+      "g": 11,
+      "tip": "Faça zigue-zague e pule antes da corrente de ar te puxar, passando sem usar a mola vermelha."
+    },
+    {
+      "id": 155063,
+      "t": "Flawless Chrome Gadget",
+      "g": 11
+    },
+    {
+      "id": 155064,
+      "t": "Double-Time Desert",
+      "g": 11,
+      "tip": "Capriche no ângulo de entrada do loop e do salto logo após."
+    },
+    {
+      "id": 155065,
+      "t": "Flawless Desert Palace",
+      "g": 11
+    },
+    {
+      "id": 155066,
+      "t": "Energetic Endless",
+      "g": 11,
+      "tip": "Controle a velocidade usando Spin Dash nos pontos-chave."
+    },
+    {
+      "id": 155067,
+      "t": "Flawless Endless Mine",
+      "g": 11
+    },
+    {
+      "id": 155766,
+      "t": "Running Wild, Living Fast, And Free",
+      "g": 11,
+      "tip": "Antes de iniciar o Grand Prix, desative os monitores (marque **X** em Monitors) para não invalidar por acidente."
+    },
+    {
+      "id": 155068,
+      "t": "Bumper? I Hardly Knew 'Er",
+      "g": 12,
+      "tip": "Para abrir o minigame **Get Blue Spheres**: na tela título, destaque **1 PLAYER**, segure **A+B+C** e aperte **START**. Evite dar Perfect se quiser avançar de 1 em 1 fase (Perfect pula 10 fases para níveis mais difíceis)."
+    },
+    {
+      "id": 155069,
+      "t": "NO WAY! NO WAY! NO WAY! NO WAY?",
+      "g": 12,
+      "tip": "Cada Perfect pula 10 fases (fases 1 a 61 ficam tranquilas decorando o padrão). Se falhar um Perfect ou perder, dê **reset no emulador** em vez de continuar, senão as fases ficam cada vez mais complicadas."
+    },
+    {
+      "id": 155070,
+      "t": "Perfectly Balanced, As All Things Should Be",
+      "g": 12
+    },
+    {
+      "id": 155071,
+      "t": "Smooth Criminal",
+      "g": 12
+    },
+    {
+      "id": 155072,
+      "t": "Remember What We Used To Say?",
+      "g": 12
+    },
+    {
+      "id": 155073,
+      "t": "Demoted!",
+      "g": 12,
+      "tip": "Quantidades de anéis que levam ao Special Stage do Sonic 1 (até 200): **23, 27, 31, 35, 39, 43, 47, 51, 55, 59, 63, 67, 71, 75, 79, 83, 87, 91, 95, 99, 103, 107, 111, 115, 119, 123, 127, 131, 135, 139, 143, 147, 151, 155, 159, 163, 167, 171, 175, 179, 183, 187, 191, 195, 199, 203** (padrão 4n + 3 a partir de 23)."
+    },
+    {
+      "id": 155074,
+      "t": "Plug Your Controller Into Controller Port 2",
+      "g": 12,
+      "tip": "Use o botão de pulo do controle 2P para controlar o Tails (permitido nesta conquista) e fazê-lo juntar mais anéis."
+    },
+    {
+      "id": 155075,
+      "t": "Anything I Can Do, You Can Do Better",
+      "g": 12,
+      "tip": "Faça na **primeira esmeralda** do Sonic 2 (mais simples)."
+    },
+    {
+      "id": 155076,
+      "t": "I Also Like To Live Dangerously",
+      "g": 12,
+      "tip": "Você precisa atingir a **velocidade máxima ANTES** de pegar qualquer Blue Sphere. Na 1ª fase especial, vire à esquerda, fique quicando entre os bumpers até a velocidade máxima ativar (ícone) e então complete a fase normalmente sem pausar."
+    },
+    {
+      "id": 155077,
+      "t": "A Fine Addition To My Collection",
+      "g": 12,
+      "tip": "**Como acessar:** ative o código de Level Select em Angel Island, abra o menu Level Select, selecione **Special Stage** no menu de **Sonic and Knuckles** (pode precisar colocar Sound Test em **07** e segurar **A+Start** ao entrar). Jogue com Knuckles & Tails e **não pause**. Resete o emulador depois."
+    },
+    {
+      "id": 155091,
+      "t": "Echidonia, That's What I'm Representing",
+      "g": 13
+    },
+    {
+      "id": 155092,
+      "t": "The Great Emerald's Power Allows Me To Feel",
+      "g": 13
+    },
+    {
+      "id": 155093,
+      "t": "This Ain't My 1st Time At The Rodeo!",
+      "g": 13,
+      "ms": "Antes de entrar em Labyrinth 2, em sessão única (só com save anterior ou recomeçando o jogo)"
+    },
+    {
+      "id": 155094,
+      "t": "This Ain't My 2nd Time At The Rodeo!",
+      "g": 13,
+      "ms": "Antes de entrar em Marble Garden 1, em sessão única (só com save anterior ou recomeçando o jogo)"
+    },
+    {
+      "id": 155095,
+      "t": "This Ain't My 3rd Time At The Rodeo!",
+      "g": 13,
+      "ms": "Antes de entrar em Flying Battery 1, em sessão única (só com save anterior ou recomeçando o jogo)"
+    },
+    {
+      "id": 155078,
+      "t": "Rolling Around At The Speed Of Sound",
+      "g": 14,
+      "tip": "Configure o **botão Turbo** do RetroArch para **2 frames** para carregar o Spin Dash em menos de 0,25s sem sofrer."
+    },
+    {
+      "id": 155079,
+      "t": "It Is Never Not Time To Fast",
+      "g": 14,
+      "tip": "Fácil de fazer em **Casino Night Act 2**."
+    },
+    {
+      "id": 155080,
+      "t": "Da Ba Dee Da Ba Daa",
+      "g": 14,
+      "tip": "Chefe de **Chemical Plant Act 2**: acerte o Eggman exatamente no momento em que ele está enchendo o tanque de líquido."
+    },
+    {
+      "id": 155081,
+      "t": "Plumber Emulation",
+      "g": 14
+    },
+    {
+      "id": 155727,
+      "t": "Bright Lights, Colours All Around",
+      "g": 14
+    },
+    {
+      "id": 155083,
+      "t": "Danger, Water Rising",
+      "g": 14
+    },
+    {
+      "id": 155082,
+      "t": "Hot Stuff Coming Through",
+      "g": 14
+    },
+    {
+      "id": 155084,
+      "t": "Is It Lightning? Is It Thunder?",
+      "g": 14,
+      "tip": "**Marble Garden** é um ótimo lugar para juntar 200 anéis soltos com Thunder Barrier."
+    },
+    {
+      "id": 155085,
+      "t": "Anniversary Rehearsal",
+      "g": 14
+    },
+    {
+      "id": 155086,
+      "t": "Large Pots Of Treasure",
+      "g": 14,
+      "tip": "Em **Carnival Night**, revele e quebre os 3 monitores escondidos antes de a placa parar de girar."
+    },
+    {
+      "id": 155087,
+      "t": "Overcome All The Odds",
+      "g": 14,
+      "tip": "**Green Hill Zone** tem bastante inimigo fácil para completar sem anéis."
+    },
+    {
+      "id": 155411,
+      "t": "Daylight Robbery",
+      "g": 14,
+      "tip": "**Sand Shower 2** é o caminho mais tranquilo: pegue a caixa de anéis à direita antes dos dois túneis iniciais e desça pelo túnel da esquerda — até o 3º loop você fecha os 100 anéis. Alternativa: jackpot no início de Casino Night 1."
+    },
+    {
+      "id": 155089,
+      "t": "Rings Of Power",
+      "g": 14
+    },
+    {
+      "id": 155090,
+      "t": "Kickin' Ass Fast, Puttin' On A Show",
+      "g": 14,
+      "tip": "O contador de combo de pontos só reseta quando você **pula e aterrissa no chão**. Portanto, sair **rolando** pelos inimigos sem pular nem cair de degraus mantém o combo subindo até bater 10.000 pontos."
+    },
+    {
+      "id": 155096,
+      "t": "Chillin' Out, Maxin', Relaxin' All Cool",
+      "g": 14,
+      "tip": "Melhor fase: **Marble Garden Act 1** com Sonic & Tails (já com todas as esmeraldas, sem usar Super). Colete todos os Giant Rings ([Mapa MG1](https://info.sonicretro.org/images/2/2d/Sonic3_MD_Map_Mg1.png)) e entre em 3 Bonus Stages pelos checkpoints (deixe os dois últimos dígitos da contagem em 21, 25, 29, 33, 37, 41, 45...). [▶ Vídeo de rota](https://youtu.be/XqrpuwNJ_V4) (pode pular o trecho 3:49–5:17 e compensar no Bonus Stage antes do chefe)."
+    },
+    {
+      "id": 155097,
+      "t": "A Cool Million, Inflation-Adjusted",
+      "g": 14,
+      "tip": "**Farm rápido em Sky Chase:** sem pular, role/dê Spin Dash nos inimigos para estourar combos e morra perto do fim para reiniciar a fase (não faça na mesma run de *Always Remember Your Roots*). Outra opção é o loop de blocos + 1-UP em Marble 2. Lembre de ter resetado o jogo se usou Level Select antes."
+    },
+    {
+      "id": 155098,
+      "t": "Wait, That's Still Illegal",
+      "g": 15,
+      "tip": "Regras do subset No Hit: sem transformações, cheats ou controle 2P. Reset obrigatório para reativar."
+    },
+    {
+      "id": 155099,
+      "t": "South Island Destroyed",
+      "g": 15,
+      "tip": "**Green Hill 3:** rota de baixo nos troncos com espinhos; pegue a Invincibility na árvore antes do chefe.\n**Marble:** atalho no Ato 3; use insta-shield no chefe (cuidado com bolas de fogo após derrotá-lo).\n**Spring Yard:** Power Sneakers no céu do Ato 1 → role na mola vermelha segurando direita para pular a parede e evitar os Rollers; use atalho de baixo no início e rota de cima no fim do Ato 2.\n**Labyrinth:** atalhos nos Atos 1 e 3; no Ato 2, recue um degrau ao ativar o Orbinaut final. No chefe, cuidado na transição de pulo dentro/fora d'água.\n**Star Light:** Ato 1 rota do meio até a Invincibility acima do Orbinaut; Ato 2 rota médio-alta (despawn das bombas no começo e plataformas flutuantes no fim); Ato 3 rota de cima com desvio após o pêndulo pra pegar Invincibility.\n**Scrap Brain:** Ato 1 rota de cima; Ato 2 tubo de 50 anéis; Ato 3 dê Spin Dash de 1 toque nas bolas de espinho do atalho e segure esquerda logo após; no trecho final, decore os 3 pontos seguros entre as duas correntes de espinhos.\n**Final Zone:** fique na direita com Spin Dash; nos raios elétricos, vá ao meio e dê Spin Dash à direita quando mirarem. Desbloqueia ao carregar Emerald Hill."
+    },
+    {
+      "id": 155100,
+      "t": "West Side Island Demolished",
+      "g": 15,
+      "tip": "**Winter Hill:** pegue **Thunder** ou **Aqua Barrier** no Star Post antes do chefe (adicione +3 anéis ao cálculo do resto). No chefe, não dá pra matar antes de ele explodir o chão; use Thunder Barrier pra segurar até as plataformas descerem.\n**Wood:** Ato 1 segure direita em bola após o primeiro buraco; Ato 2 pule no pilar direito do chefe e spamme Spin Dash (pule o martelo).\n**Sand Shower:** Ato 1 rota de cima com Power Sneakers + Invincibility; Ato 2 rota de cima.\n**Chemical Plant / Neo Green Hill:** atalho no CPZ 2; rota de cima em NGHZ 1 e Invincibility de cima em NGHZ 2.\n**Casino Night:** no chefe, fique entre os flippers 1-2 ou 3-4 e dê Spin Dash de 4 toques quando Eggman parar pra jogar a bomba.\n**Hill Top 2:** rota de cima; no último teleférico de cipó (costuma bugar), dê Spin Dash da plataforma firme até o chefe.\n**Dust Hill 2:** pegue escudo à direita da entrada do chefe; posicione-se a 5 postes laranjas da direita, vire à esquerda e dê Spin Dash pra 5 hits.\n**Hidden Palace:** pegue Thunder ou Aqua Barrier nos 2 Star Posts antes do chefe.\n**Oil Ocean:** Ato 1 dá pra pular paredes com Spin Dash + pulo no óleo; Ato 2 pegue Invincibility atrás do cano antes do chefe e se esconda sob as plataformas quando ele mergulhar.\n**Metropolis:** escudo comum rebate projéteis dos Asterons; Ato 1 desça em vez da porca pra pegar Invincibility; Ato 2 vá pela esquerda e agache na ponta esquerda da plataforma móvel; Ato 3 chefe fácil com Thunder Barrier.\n**Genocide:** rota de cima no início, depois rota de baixo para o primeiro tubo.\n**Wing Fortress:** pegue escudo no 1º Clucker, atravesse o ventilador pulando à esquerda dele; no chefe com Thunder/Aqua Barrier, 4 hits na parede direita e 4 na esquerda.\n**Death Egg:** 4 hits de Spin Dash no Silver Sonic; no Death Egg Robot, use **insta-shield** quando as mãos estiverem alinhadas ao corpo."
+    },
+    {
+      "id": 155101,
+      "t": "Angel Island Devastated",
+      "g": 15,
+      "tip": "**Angel Island:** use Flame Barrier nos dois chefes.\n**Hydrocity:** no Ato 1 segure esquerda após o túnel de hélice pra pegar Invincibility e depois pegue Thunder Barrier no topo do loop; no Ato 2 use Aqua Barrier pra derreter o chefe.\n**Marble Garden:** há 2 **screen wraps** no Ato 1 (agachando pra baixar a câmera e pulando nas setas e depois no pilar) que pulam quase tudo; no Ato 2 pegue Thunder Barrier antes do chefe e não seja ganancioso antes do Tails te carregar.\n**Carnival Night:** pegue Thunder Barrier pro chefe do Ato 2 (pulo duplo segurando pulo quando ele for pegar a esfera verde).\n**IceCap:** rota de cima no Ato 2; Thunder Barrier nos dois chefes.\n**Launch Base:** pegue Flame Barrier no Ato 1 (cuidado com a taça amarela giratória batendo na parede: dá dano!). No Ato 2, manipule o Star Post (+1 anel) para pegar **Thunder Barrier** e pule por cima do tubo curvo (corta grande parte da fase); depois pegue a Invincibility debaixo d'água (perder o Thunder libera o **insta-shield**). Use insta-shield nos 3 chefes finais (no Big Arm dá pra dar 4 hits na 1ª fase; cuidado quando ele pausa após varrer o teto/chão na 2ª fase)."
+    },
+    {
+      "id": 155102,
+      "t": "SEGA Saga Shattered",
+      "g": 15,
+      "tip": "[▶ Vídeo de referência](https://www.youtube.com/watch?v=XYV2PZW6plY)\n**Mushroom Valley:** Flame Barrier nos dois chefes.\n**Flying Battery:** dá pra pular o Ato 1 inteiro com glitch ([▶ Vídeo](https://youtu.be/jAvFn7WEwNA) 0:00–3:57); no Ato 2 leve Flame Barrier pro chefe (cuidado com a hitbox dos braços após derrotá-lo).\n**Sandopolis:** vá devagar na rota de cima; no chefe do Ato 1 fique pulando na areia à esquerda; no Ato 2 pegue Thunder Barrier no início pro chefe.\n**Lava Reef:** pegue o **Flame Barrier** no 1º Star Post (te protege de quase tudo). No Ato 2, pegue a rota da direita no começo e abra a porta perto do último Giant Ring pra pular os 3 pêndulos de espinho. No chefe, cuidado com plataformas cancelando pulo na lava.\n**Hidden Palace:** espere o Knuckles terminar cada movimento após bater.\n**Sky Sanctuary:** pegue o Thunder Barrier no início.\n**Death Egg 1 (Red Eye):** pegue Thunder Barrier e vá pela rota de cima. Fase 1: pulo duplo sem ganância; Fase 2: bata pela esquerda e **agache no canto esquerdo** (no canto direito você toma hit agachado).\n**Death Egg 2:** vá pela rota da esquerda nos túneis brancos (os espinhos à direita no elevador descendo são inofensivos). No **Death Ball**, use o tubo de gravidade da direita e dê Spin Dash à esquerda nos projéteis pulando logo em seguida. No **Kyodai Eggman Robo** (12 hits na câmara aqui), Thunder Barrier facilita tudo; na fase 3 não bata na parede direita."
+    },
+    {
+      "id": 155103,
+      "t": "Brilliant Green Hill",
+      "g": 16
+    },
+    {
+      "id": 155104,
+      "t": "Brilliant Marble",
+      "g": 16
+    },
+    {
+      "id": 155105,
+      "t": "Brilliant Spring Yard",
+      "g": 16
+    },
+    {
+      "id": 155106,
+      "t": "Brilliant Labyrinth",
+      "g": 16
+    },
+    {
+      "id": 155107,
+      "t": "Brilliant Star Light",
+      "g": 16
+    },
+    {
+      "id": 155108,
+      "t": "Brilliant Scrap Brain",
+      "g": 16
+    },
+    {
+      "id": 155109,
+      "t": "Brilliant Emerald Hill",
+      "g": 17
+    },
+    {
+      "id": 155110,
+      "t": "Brilliant Winter Hill",
+      "g": 17
+    },
+    {
+      "id": 155111,
+      "t": "Brilliant Wood",
+      "g": 17
+    },
+    {
+      "id": 155112,
+      "t": "Brilliant Sand Shower",
+      "g": 17
+    },
+    {
+      "id": 155113,
+      "t": "Brilliant Chemical Plant",
+      "g": 17
+    },
+    {
+      "id": 155114,
+      "t": "Brilliant Neo Green Hill",
+      "g": 17
+    },
+    {
+      "id": 155115,
+      "t": "Brilliant Casino Night",
+      "g": 17
+    },
+    {
+      "id": 155116,
+      "t": "Brilliant Hill Top",
+      "g": 17,
+      "tip": "Cuidado para não cair na lava depois de derrotar o chefe."
+    },
+    {
+      "id": 155117,
+      "t": "Brilliant Dust Hill",
+      "g": 17
+    },
+    {
+      "id": 155118,
+      "t": "Brilliant Hidden Palace",
+      "g": 17,
+      "tip": "Atenção aos morcegos (BBats) e minas caindo."
+    },
+    {
+      "id": 155119,
+      "t": "Brilliant Oil Ocean",
+      "g": 17
+    },
+    {
+      "id": 155120,
+      "t": "Brilliant Metropolis",
+      "g": 17
+    },
+    {
+      "id": 155121,
+      "t": "Brilliant Angel Island",
+      "g": 18
+    },
+    {
+      "id": 155122,
+      "t": "Brilliant Hydrocity",
+      "g": 18
+    },
+    {
+      "id": 155123,
+      "t": "Brilliant Marble Garden",
+      "g": 18
+    },
+    {
+      "id": 155124,
+      "t": "Brilliant Carnival Night",
+      "g": 18
+    },
+    {
+      "id": 155125,
+      "t": "Brilliant IceCap",
+      "g": 18
+    },
+    {
+      "id": 155126,
+      "t": "Brilliant Launch Base",
+      "g": 18,
+      "tip": "Pule o disco giratório para não bater na parede e perder a conquista."
+    },
+    {
+      "id": 155127,
+      "t": "Brilliant Mushroom Valley",
+      "g": 19
+    },
+    {
+      "id": 155128,
+      "t": "Brilliant Flying Battery",
+      "g": 19
+    },
+    {
+      "id": 155129,
+      "t": "Brilliant Sandopolis",
+      "g": 19
+    },
+    {
+      "id": 155130,
+      "t": "Brilliant Lava Reef",
+      "g": 19
+    },
+    {
+      "id": 155131,
+      "t": "Brilliant Death Egg",
+      "g": 19,
+      "tip": "Atenção redobrada com o bug da porta em Death Egg."
+    },
+    {
+      "id": 155132,
+      "t": "Live And Learn",
+      "g": 20,
+      "tip": "Pontos mais perigosos pra perder vida: **Scrap Brain**, **Sand Shower**, **Winter Hill**, **Oil Ocean**, **Metropolis**, **Genocide City**, **Marble Garden** (bug na prensa de espinhos), **IceCap**, **Flying Battery** e **Death Egg** (bug da porta)."
+    },
+    {
+      "id": 155133,
+      "t": "Believe In Myself",
+      "g": 20,
+      "tip": "[▶ Vídeo de run completa](https://www.youtube.com/watch?v=8EoX45_8DVQ)"
+    },
+    {
+      "id": 155134,
+      "t": "Unknown from M.E.",
+      "g": 20,
+      "tip": "Pontos mais perigosos com Knuckles: **Sand Shower**, **Genocide City**, **Wing Fortress**, **Marble Garden**, **IceCap** e **Flying Battery**."
+    }
+  ]
+}

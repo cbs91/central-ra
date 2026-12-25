@@ -1,0 +1,750 @@
+{
+  "id": "nfsmw",
+  "titulo": "Need for Speed: Most Wanted · Black Edition",
+  "console": "PlayStation 2",
+  "sets": [
+    7788
+  ],
+  "nomes_sets": {
+    "7788": "Jogo base"
+  },
+  "wiki": "https://nfs.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Blacklist #15 a #11",
+    "História · Blacklist #10 a #6",
+    "História · Blacklist #5 a #1",
+    "História · Final",
+    "Rap Sheet (ficha policial)",
+    "Challenge Series",
+    "Blaze's Times",
+    "Segredos e códigos",
+    "Outras"
+  ],
+  "truques": "**Antes de cada chefe da Blacklist:** desligue o salvamento automático e salve manualmente. Depois de vencer você escolhe 2 de 6 marcadores: se o pink slip não vier, carregue o save.\n**\"Carro de série\":** depois de uma atualização do set só valem Lexus IS 300, VW Golf GTI, Chevrolet Cobalt SS e Fiat Punto. Nada de peça Junkman nem carro de chefe.\n**Rodoviária proibida:** várias conquistas falham só de você passar perto da rodoviária. Use o truque só pra Waiting for the Bus.\n**Junkman e Impound:** planeje os marcadores dos chefes pra fechar I Am the Junkman e Untouchable na mesma jogada.\n**Blaze's Times:** quase todos saem com o Carrera GT ou o Lotus Elise cheios de peça Junkman e +5 de aerodinâmica.",
+  "alertas": [],
+  "avisos": [
+    {
+      "t": "💾 Desligue o salvamento automático",
+      "d": "Salve manualmente antes de cada chefe: pink slip e marcadores dependem da sorte na escolha, e um save antes permite tentar de novo.",
+      "some_com": 316147
+    },
+    {
+      "t": "🚌 Longe da rodoviária",
+      "d": "As conquistas de perseguição, a perseguição final e vários desafios falham só de passar perto da rodoviária.",
+      "some_com": 316148
+    }
+  ],
+  "checklists": {},
+  "ligadas": [],
+  "conquistas": [
+    {
+      "id": 219875,
+      "t": "Didn't Need Daddy's Money",
+      "g": 0
+    },
+    {
+      "id": 219876,
+      "t": "Golf Is Best",
+      "g": 0,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 219877,
+      "t": "Produced Some Good Results",
+      "g": 0
+    },
+    {
+      "id": 333098,
+      "t": "Taz: Wanted",
+      "g": 0,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 219878,
+      "t": "Luxury in Speed",
+      "g": 0,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 224015,
+      "t": "VVV for Victory",
+      "g": 0
+    },
+    {
+      "id": 333099,
+      "t": "What a Beach",
+      "g": 0,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 224016,
+      "t": "Is That A Supra?!",
+      "g": 0,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 227965,
+      "t": "Queen of the Road",
+      "g": 0
+    },
+    {
+      "id": 333100,
+      "t": "FENG: Default String Error",
+      "g": 0,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 227966,
+      "t": "Rotary Craftsmanship",
+      "g": 0,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314353,
+      "t": "Now Who Do the Ladies Love?",
+      "g": 0
+    },
+    {
+      "id": 333101,
+      "t": "Big L",
+      "g": 0,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314354,
+      "t": "Eclipsing the Race",
+      "g": 0,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314448,
+      "t": "Rich in Wins, Not in Money",
+      "g": 1
+    },
+    {
+      "id": 333102,
+      "t": "Besting the Baron",
+      "g": 1,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314449,
+      "t": "This Ride's Hot, Hot, Hot!",
+      "g": 1,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314462,
+      "t": "Scandinavian Win",
+      "g": 1
+    },
+    {
+      "id": 333103,
+      "t": "In Da Hood",
+      "g": 1,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314463,
+      "t": "Time to Take This Rallying",
+      "g": 1,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314669,
+      "t": "Flexing That Winning Muscle",
+      "g": 1
+    },
+    {
+      "id": 333104,
+      "t": "Richer than You",
+      "g": 1,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314670,
+      "t": "Taming the Wild Mustang",
+      "g": 1,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314723,
+      "t": "A Whole Lot of Wins and Damage",
+      "g": 1
+    },
+    {
+      "id": 333105,
+      "t": "The Nut Job",
+      "g": 1,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314724,
+      "t": "Careful with the Paint",
+      "g": 1,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 314912,
+      "t": "Winning and Minging",
+      "g": 1
+    },
+    {
+      "id": 333106,
+      "t": "The Italian Job",
+      "g": 1,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 314913,
+      "t": "Consider This A Repossession",
+      "g": 1,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 315005,
+      "t": "The Art of Winning",
+      "g": 2
+    },
+    {
+      "id": 333107,
+      "t": "This Man Made A Dictionary",
+      "g": 2,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 315006,
+      "t": "Which Seat Did It Come With?",
+      "g": 2,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 315356,
+      "t": "Junior Varsity Wins Over",
+      "g": 2
+    },
+    {
+      "id": 333108,
+      "t": "JV3",
+      "g": 2,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 315357,
+      "t": "The Viper Strikes in the Sunset",
+      "g": 2,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 315679,
+      "t": "Consider It Irish Luck",
+      "g": 2
+    },
+    {
+      "id": 333109,
+      "t": "You, Me, Race.",
+      "g": 2,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 315680,
+      "t": "From One Graduate to Another",
+      "g": 2,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 315725,
+      "t": "Like A Bull in A Rodeo",
+      "g": 2
+    },
+    {
+      "id": 333110,
+      "t": "In a China Shop",
+      "g": 2,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 315726,
+      "t": "The Sleeper Hit",
+      "g": 2,
+      "tip": "O pink slip é sorte na escolha dos marcadores depois de vencer o chefe. Salve antes da corrida e, se não vier, carregue."
+    },
+    {
+      "id": 316146,
+      "t": "Always Shifting First",
+      "g": 2
+    },
+    {
+      "id": 333111,
+      "t": "The Golf Is Better",
+      "g": 2,
+      "tip": "Carro de série (Lexus IS 300, Golf GTI, Cobalt SS ou Punto) com o limite de peças. Reinicie até a IA errar. Salve antes, com o salvamento automático desligado."
+    },
+    {
+      "id": 312384,
+      "t": "Welcome to Rockport",
+      "g": 3
+    },
+    {
+      "id": 224952,
+      "t": "You Wanna See the Ocean?",
+      "g": 3
+    },
+    {
+      "id": 314464,
+      "t": "Whole Lot of Green",
+      "g": 3
+    },
+    {
+      "id": 315068,
+      "t": "No Special Treatment",
+      "g": 3
+    },
+    {
+      "id": 316147,
+      "t": "Most Wanted",
+      "g": 3
+    },
+    {
+      "id": 316148,
+      "t": "No Cheese",
+      "g": 3,
+      "tip": "**Fique longe da rodoviária desde o começo da perseguição final.** Reiniciar a perseguição não zera a regra: se encostou nela, já era.",
+      "ms": "Passar perto da rodoviária na perseguição final invalida"
+    },
+    {
+      "id": 332521,
+      "t": "Rap Sheet: Pursuit Length (Single)",
+      "g": 4,
+      "tip": "Recompensa › delegacia de Rosewood › pela rodovia até 30 minutos. Speedbreaker nos bloqueios. Dá pra fazer antes do nível 5."
+    },
+    {
+      "id": 332523,
+      "t": "Rap Sheet: Police Vehicles Involved (Single)",
+      "g": 4,
+      "tip": "Faça um pouco além de 150: o contador da perseguição às vezes dá mais que o da ficha (rap sheet)."
+    },
+    {
+      "id": 332525,
+      "t": "Rap Sheet: Police Vehicles Damaged (Single)",
+      "g": 4
+    },
+    {
+      "id": 332527,
+      "t": "Rap Sheet: Police Vehicles Immobilized (Single)",
+      "g": 4
+    },
+    {
+      "id": 332529,
+      "t": "Rap Sheet: Roadblocks Dodged (Single)",
+      "g": 4
+    },
+    {
+      "id": 332531,
+      "t": "Rap Sheet: Spike Strips Dodged (Single)",
+      "g": 4
+    },
+    {
+      "id": 332533,
+      "t": "Rap Sheet: Cost to State (Single)",
+      "g": 4
+    },
+    {
+      "id": 332535,
+      "t": "Rap Sheet: Infractions Recorded (Single)",
+      "g": 4,
+      "tip": "Pegue o atropelamento (Hit and Run) logo no começo: no nível alto o trânsito some. Direção perigosa pede uns 322 km/h com a polícia atrás."
+    },
+    {
+      "id": 332537,
+      "t": "Rap Sheet: Helicopters Deployed (Single)",
+      "g": 4
+    },
+    {
+      "id": 332539,
+      "t": "Rap Sheet: Bounty Accumulated (Single)",
+      "g": 4
+    },
+    {
+      "id": 332522,
+      "t": "Rap Sheet: Pursuit Length (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332524,
+      "t": "Rap Sheet: Police Vehicles Involved (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332526,
+      "t": "Rap Sheet: Police Vehicles Damaged (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332528,
+      "t": "Rap Sheet: Police Vehicles Immobilized (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332530,
+      "t": "Rap Sheet: Roadblocks Dodged (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332532,
+      "t": "Rap Sheet: Spike Strips Dodged (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332534,
+      "t": "Rap Sheet: Cost to State (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332536,
+      "t": "Rap Sheet: Infractions Recorded (Lifetime)",
+      "g": 4,
+      "tip": "Farm: perseguição em Rosewood, bata na polícia, derrube um quebra-perseguição na frente dela e vá pra garagem de Rosewood. Dá 2 a 4 infrações a cada 13 segundos."
+    },
+    {
+      "id": 332538,
+      "t": "Rap Sheet: Helicopters Deployed (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 332540,
+      "t": "Rap Sheet: Bounty Accumulated (Lifetime)",
+      "g": 4
+    },
+    {
+      "id": 314460,
+      "t": "Lay Low 'Till the Heat's Off",
+      "g": 5,
+      "tip": "No desafio #5 da Challenge Series: deixe a polícia te seguir e despiste no meio do pedágio."
+    },
+    {
+      "id": 339107,
+      "t": "The First Roadblock",
+      "g": 5
+    },
+    {
+      "id": 339108,
+      "t": "Ten Minutes, in and Out, Easy",
+      "g": 5
+    },
+    {
+      "id": 339109,
+      "t": "Well You Didn't Need to Evade That Fast",
+      "g": 5
+    },
+    {
+      "id": 339110,
+      "t": "Hey Now, Let's Just Keep It Clean",
+      "g": 5,
+      "tip": "Vá pro campus da universidade (ou o estaleiro) sem destruir nenhuma viatura e dê voltas até sobrar só uma atrás de você."
+    },
+    {
+      "id": 339111,
+      "t": "Here's Your 15 Minutes of Fame",
+      "g": 5
+    },
+    {
+      "id": 339112,
+      "t": "It's an Endurance, Man",
+      "g": 5,
+      "tip": "Campus da universidade dando voltas no círculo aguenta até o nível 6. Faça pausas a cada 10 minutos."
+    },
+    {
+      "id": 339113,
+      "t": "Blacked Edition",
+      "g": 5,
+      "tip": "Junte a recompensa com quebra-perseguições, vá pro estádio, destrua as viaturas e se esconda no ponto ao lado."
+    },
+    {
+      "id": 339114,
+      "t": "Challenge League",
+      "g": 5,
+      "tip": "Faça o desafio 1 por último pra fechar sem susto. Os pedágios finais são os mais pesados."
+    },
+    {
+      "id": 337911,
+      "t": "Blaze's Times: Skyview & Campus",
+      "g": 6
+    },
+    {
+      "id": 337912,
+      "t": "Blaze's Times: Hwy 99 & Highlands",
+      "g": 6
+    },
+    {
+      "id": 337913,
+      "t": "Blaze's Times: Hwy 4 & Forest Green",
+      "g": 6
+    },
+    {
+      "id": 337914,
+      "t": "Blaze's Times: Hwy 99 & Route 55",
+      "g": 6
+    },
+    {
+      "id": 337915,
+      "t": "Blaze's Times: North Bay & Chase",
+      "g": 6
+    },
+    {
+      "id": 337916,
+      "t": "Blaze's Times: Chase & Waterfront",
+      "g": 6
+    },
+    {
+      "id": 337917,
+      "t": "Blaze's Times: Route 55 & North Bay",
+      "g": 6
+    },
+    {
+      "id": 337918,
+      "t": "Blaze's Times: Hwy 99 & Union",
+      "g": 6
+    },
+    {
+      "id": 337919,
+      "t": "Blaze's Times: Waterfront & Bristol",
+      "g": 6
+    },
+    {
+      "id": 337920,
+      "t": "Blaze's Times: Skyview & Waterfront",
+      "g": 6
+    },
+    {
+      "id": 337921,
+      "t": "Blaze's Times: Bristol & Route 55",
+      "g": 6
+    },
+    {
+      "id": 337922,
+      "t": "Blaze's Times: Union & Hwy 99",
+      "g": 6
+    },
+    {
+      "id": 337923,
+      "t": "Blaze's Times: Waterfront & Hwy 99",
+      "g": 6
+    },
+    {
+      "id": 337924,
+      "t": "Blaze's Times: Route 55 & Projects",
+      "g": 6
+    },
+    {
+      "id": 337925,
+      "t": "Blaze's Times: Hwy 201 & Hwy 99",
+      "g": 6
+    },
+    {
+      "id": 337926,
+      "t": "Blaze's Times: Beach & Skyview",
+      "g": 6
+    },
+    {
+      "id": 337927,
+      "t": "Blaze's Times: Interchange & Tunnel",
+      "g": 6
+    },
+    {
+      "id": 337928,
+      "t": "Blaze's Times: Penitentiary",
+      "g": 6
+    },
+    {
+      "id": 337929,
+      "t": "Blaze's Times: Hwy 201 & Forest",
+      "g": 6
+    },
+    {
+      "id": 337930,
+      "t": "Blaze's Times: Stadium & Beacon",
+      "g": 6
+    },
+    {
+      "id": 337931,
+      "t": "Blaze's Times: Bay Bridge & Forest",
+      "g": 6
+    },
+    {
+      "id": 337932,
+      "t": "Blaze's Times: Skyview & Coast",
+      "g": 6
+    },
+    {
+      "id": 337933,
+      "t": "Blaze's Times: North Bay & Beacon",
+      "g": 6
+    },
+    {
+      "id": 337934,
+      "t": "Blaze's Times: Beacon & Riverfront",
+      "g": 6
+    },
+    {
+      "id": 337935,
+      "t": "Blaze's Times: Industrial & Omega",
+      "g": 6
+    },
+    {
+      "id": 337936,
+      "t": "Blaze's Times: Petersburg Projects",
+      "g": 6
+    },
+    {
+      "id": 337937,
+      "t": "Blaze's Times: Petersburg & Project",
+      "g": 6
+    },
+    {
+      "id": 337938,
+      "t": "Blaze's Times: Wharf & North Bay",
+      "g": 6
+    },
+    {
+      "id": 337939,
+      "t": "Blaze's Times: Beacon & Petersburg",
+      "g": 6
+    },
+    {
+      "id": 337940,
+      "t": "Blaze's Times: Petersburg & Bond",
+      "g": 6
+    },
+    {
+      "id": 337941,
+      "t": "Blaze's Times: Bond & Beacon Bridge",
+      "g": 6
+    },
+    {
+      "id": 337942,
+      "t": "Blaze's Times: Route 55 & Chase",
+      "g": 6
+    },
+    {
+      "id": 337943,
+      "t": "Blaze's Times: Petersburg & Camdem",
+      "g": 6
+    },
+    {
+      "id": 337944,
+      "t": "Blaze's Times: Marina & Lennox",
+      "g": 6
+    },
+    {
+      "id": 337945,
+      "t": "Make It Quick",
+      "g": 7
+    },
+    {
+      "id": 333244,
+      "t": "Rockport Run",
+      "g": 7,
+      "tip": "Custom Race › Sprint › pista NFS World Loop, trânsito máximo, 3 oponentes, difícil e sem catch up."
+    },
+    {
+      "id": 333278,
+      "t": "Official Music Video",
+      "g": 7
+    },
+    {
+      "id": 333277,
+      "t": "Suggested Boundaries",
+      "g": 7,
+      "tip": "Custom Race › Sprint › NFS World Loop: saia da pista por uma barreira fraca e dirija até o estaleiro."
+    },
+    {
+      "id": 333276,
+      "t": "Screw This, I'm Going Golfing",
+      "g": 7
+    },
+    {
+      "id": 333279,
+      "t": "Razor Never Saw It Coming",
+      "g": 7,
+      "tip": "É um atalho de speedrun em Forest Green. Se sair do caminho, o ícone do desafio some e não volta."
+    },
+    {
+      "id": 339029,
+      "t": "Free Points",
+      "g": 7,
+      "tip": "Na tela de \"Press Start\": Cima, Cima, Baixo, Baixo, Esquerda, Direita, Cima, Baixo."
+    },
+    {
+      "id": 339028,
+      "t": "#Sponsored",
+      "g": 7,
+      "tip": "Na tela de \"Press Start\": Esquerda, Direita, Esquerda, Direita, Cima, Baixo, Cima, Baixo."
+    },
+    {
+      "id": 339030,
+      "t": "Home of the Whopper",
+      "g": 7,
+      "tip": "Também é um código na tela de \"Press Start\"; aparece um aviso quando o desafio do Burger King é adicionado."
+    },
+    {
+      "id": 315065,
+      "t": "Slingshot Technique",
+      "g": 8,
+      "tip": "Destrave o Lotus Elise (vença a Jewels, #8), compre todas as peças e um aerofólio pra liberar a aerodinâmica no tuning. Aí é o truque do estilingue: queimar pneu, ré e soltar no radar."
+    },
+    {
+      "id": 338014,
+      "t": "Juvenile Delinquency",
+      "g": 8,
+      "tip": "O tempo continua contando no esfriamento. Chegue no nível 5 de procurado (fique no #6 da Blacklist pra ter Rockport liberada) e dê voltas em torno do estádio Riverfront com um carro de série. Nada de rodoviária."
+    },
+    {
+      "id": 338015,
+      "t": "One Last Ride",
+      "g": 8,
+      "tip": "Pedágio de um dos 4 últimos da Blacklist com carro de série. Pegue o lado de dentro das curvas e evite o atalho de cascalho, que mata a velocidade."
+    },
+    {
+      "id": 316150,
+      "t": "Waiting for the Bus",
+      "g": 8,
+      "tip": "Suba em cima dos ônibus da rodoviária e espere 2 minutos sem tocar no controle. **Não use isso nas conquistas que proíbem a rodoviária.**"
+    },
+    {
+      "id": 312385,
+      "t": "Mmm, Donuts...",
+      "g": 8,
+      "tip": "Os quebra-perseguição grandes derrubam o helicóptero. O pneu gigante da loja de Rosewood é perfeito: freie pra ele descer e passe por baixo."
+    },
+    {
+      "id": 332551,
+      "t": "Hunter Becomes the Hunted",
+      "g": 8,
+      "tip": "O Cross aparece aleatório no nível máximo de procurado, rodando com a polícia ou parado num bloqueio. Escute o rádio da polícia."
+    },
+    {
+      "id": 338013,
+      "t": "Cops-Be-Gone",
+      "g": 8,
+      "tip": "Ligue o salvamento automático, vença uma corrida com a polícia atrás e, no menu do fim, escolha reiniciar a corrida."
+    },
+    {
+      "id": 314352,
+      "t": "Perfect Start",
+      "g": 8
+    },
+    {
+      "id": 314687,
+      "t": "I Am the Junkman",
+      "g": 8,
+      "tip": "Precisa das 6 peças Junkman (sem contar nitro) num mesmo carro. Sonny (#15) é o único que dá freio Junkman. Lista por chefe: #15 freio, #14 suspensão, #13 câmbio, #12 turbo, #11 pneus..."
+    },
+    {
+      "id": 314431,
+      "t": "Untouchable",
+      "g": 8,
+      "tip": "Use 2 marcadores de Impound Strike extra no mesmo carro (eles aparecem nos chefes #14, #12, #10, #9, #8, #5 e #3)."
+    }
+  ]
+}

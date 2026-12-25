@@ -1,0 +1,867 @@
+{
+  "id": "thug",
+  "titulo": "Tony Hawk's Underground",
+  "console": "PlayStation 2",
+  "sets": [
+    2993
+  ],
+  "nomes_sets": {
+    "2993": "Jogo base"
+  },
+  "wiki": "https://tonyhawkgames.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Capítulos 1 a 9",
+    "História · Capítulos 10 a 18",
+    "História · Capítulos 19 a 26",
+    "Todas as metas no Sick",
+    "Final e 100%",
+    "Metas dos pros",
+    "Atributos no máximo",
+    "Fitas secretas e Old Skool",
+    "Gaps das fases",
+    "Parques prontos",
+    "Desafios"
+  ],
+  "truques": "**Jogue no Sick de cara:** quase metade do set pede metas no Sick, e dá pra fazer história + metas numa jogada só.\n**Patrocinador:** cada patrocinador do capítulo 10 é uma conquista. Se um já saiu num save antigo, ele não sai de novo no mesmo cartão: use um cartão novo pra cada um.\n**Hotter Than Hell:** salve antes das letras KISS. O gap Kiss Concert só dispara uma vez.\n**Buttslap e boneless** resolvem os gaps mais chatos (Venice, School II, Hangar).",
+  "alertas": [
+    {
+      "t": "Escolha de patrocinador (um por jogada)",
+      "fecha": 250284,
+      "c": [
+        250278,
+        250279,
+        250280,
+        250281,
+        250282
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "💾 Salve antes do KISS no Hotter Than Hell",
+      "d": "O gap Kiss Concert só dispara uma vez. Se você cair depois dele e salvar, o save nunca mais fecha 100% dos gaps.",
+      "some_com": 250377
+    }
+  ],
+  "checklists": {},
+  "ligadas": [
+    [
+      250357,
+      250358,
+      250359
+    ],
+    [
+      250363,
+      250364
+    ],
+    [
+      250373,
+      250377
+    ],
+    [
+      250334,
+      250335
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 250260,
+      "t": "Hometown Hijinks",
+      "g": 0,
+      "w": "Capítulo 1"
+    },
+    {
+      "id": 250262,
+      "t": "Impressing the Locals",
+      "g": 0,
+      "w": "Capítulo 2"
+    },
+    {
+      "id": 250264,
+      "t": "Getting Outta Dodge",
+      "g": 0,
+      "w": "Capítulo 3"
+    },
+    {
+      "id": 250266,
+      "t": "Skate the Big Apple",
+      "g": 0,
+      "w": "Capítulo 4"
+    },
+    {
+      "id": 250268,
+      "t": "Skating With the Locals",
+      "g": 0,
+      "w": "Capítulo 5"
+    },
+    {
+      "id": 250270,
+      "t": "Favors for a Ride",
+      "g": 0,
+      "w": "Capítulo 6"
+    },
+    {
+      "id": 250272,
+      "t": "With Syrup or Jelly",
+      "g": 0,
+      "w": "Capítulo 7"
+    },
+    {
+      "id": 250274,
+      "t": "Grease the Pros",
+      "g": 0,
+      "w": "Capítulo 8"
+    },
+    {
+      "id": 250276,
+      "t": "Kill the Comp",
+      "g": 0,
+      "w": "Capítulo 9"
+    },
+    {
+      "id": 250278,
+      "t": "Birdhouse Am",
+      "g": 1
+    },
+    {
+      "id": 250279,
+      "t": "Element Am",
+      "g": 1,
+      "tip": "Se você já ganhou a conquista de um patrocinador num save antigo, a do mesmo patrocinador não sai de novo no mesmo cartão. Use um cartão novo pra cada patrocinador."
+    },
+    {
+      "id": 250280,
+      "t": "Flip Am",
+      "g": 1
+    },
+    {
+      "id": 250281,
+      "t": "Girl Am",
+      "g": 1
+    },
+    {
+      "id": 250282,
+      "t": "Zero Am",
+      "g": 1
+    },
+    {
+      "id": 250284,
+      "t": "Prove Yourself Worthy",
+      "g": 1,
+      "w": "Capítulo 11"
+    },
+    {
+      "id": 250286,
+      "t": "Party! Party! Party!",
+      "g": 1,
+      "w": "Capítulo 12"
+    },
+    {
+      "id": 250288,
+      "t": "Demo Time",
+      "g": 1,
+      "w": "Capítulo 13"
+    },
+    {
+      "id": 250290,
+      "t": "Get Lei'd",
+      "g": 1,
+      "w": "Capítulo 14"
+    },
+    {
+      "id": 250292,
+      "t": "Find the Ultimate Spot",
+      "g": 1,
+      "w": "Capítulo 15"
+    },
+    {
+      "id": 250294,
+      "t": "Get the Shot",
+      "g": 1,
+      "w": "Capítulo 16"
+    },
+    {
+      "id": 250296,
+      "t": "Last Minute Tasks",
+      "g": 1,
+      "w": "Capítulo 17"
+    },
+    {
+      "id": 250298,
+      "t": "Destroy the Slam City Jam",
+      "g": 1,
+      "w": "Capítulo 18"
+    },
+    {
+      "id": 250300,
+      "t": "It's Gotta Be the Shoes",
+      "g": 2,
+      "w": "Capítulo 19"
+    },
+    {
+      "id": 250302,
+      "t": "Welcome to Russia",
+      "g": 2,
+      "w": "Capítulo 20"
+    },
+    {
+      "id": 250304,
+      "t": "Time to Skate Comrade",
+      "g": 2,
+      "w": "Capítulo 21"
+    },
+    {
+      "id": 250306,
+      "t": "Goodbye Sweet Moscow",
+      "g": 2,
+      "w": "Capítulo 22"
+    },
+    {
+      "id": 250308,
+      "t": "Keepin It Real",
+      "g": 2,
+      "w": "Capítulo 23"
+    },
+    {
+      "id": 250310,
+      "t": "Spreadin' the News",
+      "g": 2,
+      "w": "Capítulo 24"
+    },
+    {
+      "id": 250312,
+      "t": "The Video to End All",
+      "g": 2,
+      "w": "Capítulo 26"
+    },
+    {
+      "id": 250261,
+      "t": "Dominate the Dump",
+      "g": 3,
+      "tip": "No normal não precisa fazer todas as metas pra avançar. No Sick também sobra uma por fase: confira a lista de metas e volte pras que ficaram sem risco."
+    },
+    {
+      "id": 250263,
+      "t": "Better Than Bobby V.",
+      "g": 3
+    },
+    {
+      "id": 250265,
+      "t": "The Dealers Fear Me",
+      "g": 3
+    },
+    {
+      "id": 250267,
+      "t": "Big Bad Apple",
+      "g": 3
+    },
+    {
+      "id": 250269,
+      "t": "Dwarf Discrimination",
+      "g": 3
+    },
+    {
+      "id": 250271,
+      "t": "Jersey Tweaker",
+      "g": 3
+    },
+    {
+      "id": 250273,
+      "t": "Cops Push Mongo",
+      "g": 3
+    },
+    {
+      "id": 250275,
+      "t": "Cocky Knuckle Head",
+      "g": 3,
+      "tip": "Wallplant Combo é a pior: faça wallride na parede da direita antes da curva pra ganhar velocidade e segure Ollie durante o manual."
+    },
+    {
+      "id": 250277,
+      "t": "That Run Was Bullllshit",
+      "g": 3
+    },
+    {
+      "id": 250285,
+      "t": "Skittles Showcase",
+      "g": 3
+    },
+    {
+      "id": 250287,
+      "t": "Fresh Heat",
+      "g": 3
+    },
+    {
+      "id": 250289,
+      "t": "Hangover Cure",
+      "g": 3
+    },
+    {
+      "id": 250291,
+      "t": "Full-Ass It",
+      "g": 3
+    },
+    {
+      "id": 250293,
+      "t": "Rooftop Rager",
+      "g": 3,
+      "tip": "Dá pra passar pelas tábuas grindando, desde que mantenha o combo e faça a parada de mão ao passar sob o viaduto."
+    },
+    {
+      "id": 250295,
+      "t": "Death-Defying McTwist",
+      "g": 3
+    },
+    {
+      "id": 250297,
+      "t": "Viral Footage",
+      "g": 3,
+      "tip": "O 6º monte de folhas fica dentro do saguão do hotel."
+    },
+    {
+      "id": 250299,
+      "t": "Balls as Big as Boulders",
+      "g": 3
+    },
+    {
+      "id": 250301,
+      "t": "Sneakerhead",
+      "g": 3
+    },
+    {
+      "id": 250303,
+      "t": "Borscht, Potatoes, and the World's Biggest Skate Demo",
+      "g": 3
+    },
+    {
+      "id": 250305,
+      "t": "License to Crash a Tank",
+      "g": 3
+    },
+    {
+      "id": 250307,
+      "t": "Operation Deez Nuts!",
+      "g": 3
+    },
+    {
+      "id": 250309,
+      "t": "5 G's? Please.",
+      "g": 3,
+      "tip": "Combo pela cidade toda: pegue os dois primeiros ícones e comece o combo no pulo pros fios. Darkslide reseta o equilíbrio."
+    },
+    {
+      "id": 250311,
+      "t": "The Way of the Yoga Master",
+      "g": 3
+    },
+    {
+      "id": 250313,
+      "t": "Soul-Skating in New Jersey",
+      "g": 3,
+      "tip": "Os truques só precisam estar no mesmo combo do gap: um spine transfer com 2 grabs resolve."
+    },
+    {
+      "id": 250314,
+      "t": "Soul-Skating in Manhattan",
+      "g": 3
+    },
+    {
+      "id": 250315,
+      "t": "Soul-Skating in Tampa",
+      "g": 3
+    },
+    {
+      "id": 250316,
+      "t": "Soul-Skating in San Diego",
+      "g": 3
+    },
+    {
+      "id": 250317,
+      "t": "Soul-Skating in Hawaii",
+      "g": 3
+    },
+    {
+      "id": 250318,
+      "t": "Soul-Skating in Vancouver",
+      "g": 3
+    },
+    {
+      "id": 250319,
+      "t": "Soul-Skating in Slam City Jam",
+      "g": 3
+    },
+    {
+      "id": 250320,
+      "t": "Soul-Skating in Moscow",
+      "g": 3
+    },
+    {
+      "id": 250321,
+      "t": "You Ain't Nothin'!",
+      "g": 3
+    },
+    {
+      "id": 250322,
+      "t": "Tony Stawk",
+      "g": 4
+    },
+    {
+      "id": 250323,
+      "t": "The Demon",
+      "g": 4
+    },
+    {
+      "id": 250324,
+      "t": "It Came From the...Underground",
+      "g": 4,
+      "tip": "Suba os atributos antes de encarar o Sick."
+    },
+    {
+      "id": 250325,
+      "t": "Intrusive Thoughts Won",
+      "g": 4,
+      "tip": "Rejogue no normal sem salvar: sai assim que o capítulo 27 começa."
+    },
+    {
+      "id": 250334,
+      "t": "License to Cheat",
+      "g": 4,
+      "tip": "Refaça as metas pela lista (as que não têm a faixa riscada). Em algumas configurações de emulador a faixa não aparece."
+    },
+    {
+      "id": 250335,
+      "t": "Cheats Only Slow Me Down",
+      "g": 4,
+      "tip": "Inclui as metas dos pros (as que liberam espaço de especial), que não aparecem em View Goals."
+    },
+    {
+      "id": 250326,
+      "t": "Learn the Flamingo",
+      "g": 5
+    },
+    {
+      "id": 250327,
+      "t": "Learn the Moonwalk Five-O",
+      "g": 5
+    },
+    {
+      "id": 250328,
+      "t": "Learn the Yeah Right",
+      "g": 5,
+      "tip": "Não precisa rebocar o carro na volta inteira: comece o reboque, solte e corra pros cones pro manual."
+    },
+    {
+      "id": 250329,
+      "t": "Learn the 540 Flip",
+      "g": 5
+    },
+    {
+      "id": 250330,
+      "t": "Learn the Crooks Darkslide",
+      "g": 5
+    },
+    {
+      "id": 250331,
+      "t": "Learn the Casper Handstand",
+      "g": 5
+    },
+    {
+      "id": 250332,
+      "t": "Learn the 1990 Invert",
+      "g": 5
+    },
+    {
+      "id": 250333,
+      "t": "Learn the 360 Varial Heelflip Lien",
+      "g": 5
+    },
+    {
+      "id": 250336,
+      "t": "Training Wheels",
+      "g": 6
+    },
+    {
+      "id": 250337,
+      "t": "Master of Air",
+      "g": 6,
+      "tip": "No Havaí: suba no topo, encha o especial, spine transfer pras piscinas e faça um Switch Indy 900. Pros 70 pés: do topo do hotel, spine transfer nas rampas rosas e estique o pulo com R2."
+    },
+    {
+      "id": 250341,
+      "t": "Master of Spin",
+      "g": 6,
+      "tip": "1080 sai fácil nos telhados de Tampa: spine transfer e pule do segundo half-pipe."
+    },
+    {
+      "id": 250345,
+      "t": "Master of Lip",
+      "g": 6
+    },
+    {
+      "id": 250339,
+      "t": "Master of Ollie",
+      "g": 6,
+      "tip": "Os 25 pés saem fácil no Havaí, dando ollie pra dentro do elevador."
+    },
+    {
+      "id": 250338,
+      "t": "Master of Run",
+      "g": 6,
+      "tip": "Pro Caveman várias vezes num combo: crie um truque de 0,4 s chamado Caveman e repita."
+    },
+    {
+      "id": 250340,
+      "t": "Master of Speed",
+      "g": 6,
+      "tip": "Tem um glitch em Moscou que maxa velocidade e switch em segundos (vídeo nos comentários do RA)."
+    },
+    {
+      "id": 250342,
+      "t": "Master of Flip",
+      "g": 6,
+      "tip": "Corrimão do trem infinito em New Jersey com o glitch do darkslide pra resetar o equilíbrio, intercalando flips."
+    },
+    {
+      "id": 250343,
+      "t": "Master of Switch",
+      "g": 6
+    },
+    {
+      "id": 250344,
+      "t": "Master of Rail",
+      "g": 6,
+      "tip": "Use a meta \"Demo the new playground setup\" (NJ, capítulo 2) como cronômetro: é perto da borda da piscina. Especial cheio e grind mais devagar."
+    },
+    {
+      "id": 250346,
+      "t": "Master of Manual",
+      "g": 6,
+      "tip": "Pro manual de 17 s: comece a meta do playground, encha o especial e faça manual parado."
+    },
+    {
+      "id": 250347,
+      "t": "Underground Pro",
+      "g": 6
+    },
+    {
+      "id": 250348,
+      "t": "New Jersey Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250349,
+      "t": "Manhattan Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250350,
+      "t": "Tampa Treasure Hunt",
+      "g": 7,
+      "tip": "Suba no prédio com o fio que leva à fita, segure no fio e vá trocando a pegada em vez de grindar."
+    },
+    {
+      "id": 250351,
+      "t": "San Diego Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250352,
+      "t": "Hawaii Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250353,
+      "t": "Vancouver Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250354,
+      "t": "Slam City Jam Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250355,
+      "t": "Moscow Treasure Hunt",
+      "g": 7
+    },
+    {
+      "id": 250356,
+      "t": "Hotter Than Hell Treasure Hunt",
+      "g": 7,
+      "tip": "Grind gap no fio de bandeirinhas entre a passarela de fora e a torre de caixas de som, depois grind na aleta de cima."
+    },
+    {
+      "id": 250357,
+      "t": "Bails 1",
+      "g": 7
+    },
+    {
+      "id": 250358,
+      "t": "Bails 2",
+      "g": 7
+    },
+    {
+      "id": 250359,
+      "t": "Always Hard",
+      "g": 7
+    },
+    {
+      "id": 250360,
+      "t": "Old Skool School II",
+      "g": 7
+    },
+    {
+      "id": 250362,
+      "t": "Old Skool Venice",
+      "g": 7
+    },
+    {
+      "id": 250361,
+      "t": "Old Skool Hangar",
+      "g": 7
+    },
+    {
+      "id": 250363,
+      "t": "God of Thunder",
+      "g": 7
+    },
+    {
+      "id": 250364,
+      "t": "Lick It Up",
+      "g": 7
+    },
+    {
+      "id": 250365,
+      "t": "New Jersey Tour",
+      "g": 8,
+      "tip": "Arson Investigation: lip na casa queimada e pule pro fio ainda fazendo lip. Lip no 6 e especial cheio ajudam."
+    },
+    {
+      "id": 250366,
+      "t": "Manhattan Tour",
+      "g": 8
+    },
+    {
+      "id": 250367,
+      "t": "Tampa Tour",
+      "g": 8
+    },
+    {
+      "id": 250368,
+      "t": "San Diego Tour",
+      "g": 8,
+      "tip": "Boneless cedo ajuda a pegar velocidade. Big Organ Side Stage é o mais chato."
+    },
+    {
+      "id": 250369,
+      "t": "Hawaii Tour",
+      "g": 8
+    },
+    {
+      "id": 250370,
+      "t": "Vancouver Tour",
+      "g": 8
+    },
+    {
+      "id": 250371,
+      "t": "Slam City Jam Tour",
+      "g": 8
+    },
+    {
+      "id": 250372,
+      "t": "Moscow Tour",
+      "g": 8
+    },
+    {
+      "id": 250373,
+      "t": "Hotter Than Hell Tour",
+      "g": 8,
+      "tip": "**Salve antes de pegar as letras KISS.** O gap Kiss Concert só dispara uma vez: se cair depois dele e salvar, o save perde 100% dos gaps.",
+      "ms": "O gap Kiss Concert só dispara uma vez"
+    },
+    {
+      "id": 250374,
+      "t": "School II Tour",
+      "g": 8,
+      "tip": "Are You Serious é o pior gap do jogo: aprenda o buttslap."
+    },
+    {
+      "id": 250375,
+      "t": "Venice Beach Tour",
+      "g": 8,
+      "tip": "Huge Ramp 2 Roof: quase todo mundo só conseguiu com buttslap."
+    },
+    {
+      "id": 250376,
+      "t": "Hangar Tour",
+      "g": 8
+    },
+    {
+      "id": 250377,
+      "t": "Underground Birdman",
+      "g": 8,
+      "tip": "Mesmo cuidado do Hotter Than Hell: salve antes das letras KISS e confira na lista de gaps se o Kiss Concert entrou.",
+      "ms": "O gap Kiss Concert só dispara uma vez"
+    },
+    {
+      "id": 250434,
+      "t": "Owned Skatechupitchu",
+      "g": 9,
+      "tip": "Os parques prontos: Create-A-Park › carregue o parque › salve como seu › aí jogue em Create-A-Goals."
+    },
+    {
+      "id": 250435,
+      "t": "Skatechupitchu Tour",
+      "g": 9
+    },
+    {
+      "id": 250436,
+      "t": "Owned Slacka-Land",
+      "g": 9
+    },
+    {
+      "id": 250437,
+      "t": "Slacka-Land Tour",
+      "g": 9
+    },
+    {
+      "id": 250438,
+      "t": "Owned SP's Ville",
+      "g": 9
+    },
+    {
+      "id": 250439,
+      "t": "SP's Ville Tour",
+      "g": 9
+    },
+    {
+      "id": 250440,
+      "t": "Owned AndyTHPS Park",
+      "g": 9
+    },
+    {
+      "id": 250441,
+      "t": "AndyTHPS Park Tour",
+      "g": 9
+    },
+    {
+      "id": 250442,
+      "t": "Owned Fontucky Speedway",
+      "g": 9
+    },
+    {
+      "id": 250443,
+      "t": "Fontucky Speedway Tour",
+      "g": 9
+    },
+    {
+      "id": 250444,
+      "t": "Owned Montana Undrgrnd",
+      "g": 9
+    },
+    {
+      "id": 250445,
+      "t": "Owned DDT Underground",
+      "g": 9
+    },
+    {
+      "id": 250446,
+      "t": "DDT Underground Tour",
+      "g": 9
+    },
+    {
+      "id": 250447,
+      "t": "Owned Ji Land3",
+      "g": 9
+    },
+    {
+      "id": 250448,
+      "t": "Ji Land3 Tour",
+      "g": 9
+    },
+    {
+      "id": 250449,
+      "t": "Owned Skate Mountain",
+      "g": 9
+    },
+    {
+      "id": 250450,
+      "t": "Skate Mountain Tour",
+      "g": 9
+    },
+    {
+      "id": 250378,
+      "t": "Car Hop",
+      "g": 10
+    },
+    {
+      "id": 250379,
+      "t": "Fatality!",
+      "g": 10,
+      "tip": "Depois de liberar a segunda parte de Moscou (missão em que o Bam diz que ama tanques), acerte só a cabeça do boneco de neve."
+    },
+    {
+      "id": 250380,
+      "t": "4 Hours and 400 Dollars Later...",
+      "g": 10,
+      "tip": "Saia do clube pela porta de dentro pra ativar."
+    },
+    {
+      "id": 250384,
+      "t": "Hey Look Ma, I Made It!",
+      "g": 10,
+      "tip": "Crie um skater novo com o nome Zig."
+    },
+    {
+      "id": 251396,
+      "t": "Wreckless Skating",
+      "g": 10,
+      "tip": "Ignore o texto da meta: só No Comply, gire 900 e aterrisse. Qualquer outro truque invalida."
+    },
+    {
+      "id": 251397,
+      "t": "Underground Underdog",
+      "g": 10,
+      "tip": "Reboque um carro (uns 20 mil), desça perto da cerca, corra até os grinds quadrados e emende manuais e grinds."
+    },
+    {
+      "id": 251398,
+      "t": "The Indomitable Skater Spirit",
+      "g": 10,
+      "tip": "Controle a 70% de sensibilidade e equilibre com o analógico. Decore o trajeto e comece pelo lado esquerdo do carro."
+    },
+    {
+      "id": 251399,
+      "t": "Testicular Tendencies",
+      "g": 10,
+      "tip": "Nut Buster é um truque criado: Create A Trick › Pre-Made › salve o Nut Buster (ou crie um com esse nome)."
+    },
+    {
+      "id": 251405,
+      "t": "Ho Brah! Dass DJ Qbert!!",
+      "g": 10,
+      "tip": "Precisa de pelo menos 2 músicas na playlist e volume da música acima de zero."
+    },
+    {
+      "id": 251400,
+      "t": "Gnarly Trinity",
+      "g": 10,
+      "tip": "Faça em Free Skate no Muito Fácil. O bowl do Memorial em Nova York funciona."
+    },
+    {
+      "id": 251401,
+      "t": "Out With the Old...",
+      "g": 10
+    },
+    {
+      "id": 251402,
+      "t": "...In With the New",
+      "g": 10
+    },
+    {
+      "id": 251403,
+      "t": "Juice Factory",
+      "g": 10
+    }
+  ]
+}

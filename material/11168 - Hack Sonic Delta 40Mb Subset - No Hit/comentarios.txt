@@ -1,0 +1,472 @@
+~Hack~ Sonic Delta 40Mb [Subset - No Hit] - comentarios do RetroAchievements - jogo 11168
+
+======================================================================
+Wait, That's Still Illegal (0 pts) - id 155098
+This set disallows Transformations, Cheats and 2P Controls. You must reset your game to re-activate achievements
+0 comentario(s)
+
+
+======================================================================
+South Island Destroyed (100 pts) - id 155099
+Sonic 1: As Sonic, complete every Act without taking any hits
+6 comentario(s)
+
+- (2023-10-21) ITS TRY Number 13
+- (2023-12-02) Here you just need to REMEMBER all the Routes for this game and avoid the last obstacle at the end of Act 3 of Scrap Brain
+- (2025-12-14) Green Hill Zone:
+If you've played (or mastered) the main Sonic Delta 40Mb set (which is highly recommended before starting this subset in the first place) or just Sonic 1 in general, you'll have little to no trouble here. Just be careful of the long rotating logs with spikes in Act 3 (go through the bottom route so you'll only have to encounter one with an invincibility monitor). For the last spike pit in Act 3, you can either spin dash over it or use the Power Sneakers at the first star post to get over it quicker. Be sure to break the invincibility monitor in the tree before the boss to take out the boss easily.
+
+Marble Zone:
+This is where the damageless run starts to get difficult. Act 1 is easy enough but Act 2 & 3 can be draining to go through if you experience fatigue after many attempts in a session. Take the shortcut in Act 3 and be extra careful of the fireballs from the lava and you'll be fine. The boss can be easily taken out with Sonic's insta-shield, just be cautious as Eggman can still spawn fireballs even after he is defeated.
+
+Spring Yard Zone:
+Welcome to the 1st break of the damageless run, mostly everything here can be avoided easily. If you're having trouble with the dumb and stupid Rollers (robotic Sonic Badnik) near the start of Act 1, break the Power Sneakers monitor on the platform in the sky near the start and then rush to the 2 springs after you go through the internal corridor. Roll into the red spring and hold right. If done correctly, you'll be sent over the wall and you'll avoid the Rollers near the bottom of the level if you stay on the top path (and if you study the level maps you can also avoid every other Roller in the zone by using the bottom shortcut near the beginning of Act 2 & using the top path near the end of Act 2).
+- (2025-12-14) Labyrinth Zone:
+Hope you enjoyed your break cause the run is back to being difficult. Act 1 is easy enough, just take the shortcut. Act 2 is a tiny bit harder, just use the invincibility monitors throughout the level. Be careful of the Orbinaut near the end of Act 2 after the chained spike balls (once you make it angry, walk back and fall down a step to avoid the spiked balls; wait a second before jumping back up as the Orbinaut could still be shooting spiked balls).
+
+Act 3 is a little easier (just take the shortcut near the start) but the real challenge comes when you get to the boss. Be SUPER careful when maneuvering in the vertical passageway and don't worry if the water overtakes you, you'll most likely start the drowning timer near the top of the passageway anyways (just be careful when jumping in the transition of water & no water).
+
+Star Light Zone:
+This can be considered the 2nd and final break of the damageless run. For Act 1, take the middle path. After going down the fireball-littered bridges, jump up into the bridge a little bit after and climb up it (past the Orbinaut) to find a invincibility monitor at the end of that path (where you can then just rush to the goal). 
+
+Act 2 is also about the same, just take the upper-middle path (be sure to despawn the Bombs near the beginning to avoid them) and you'll end up at the goal pretty quickly (you don't have to use the see-saws near the end, drop down and use the floating platforms to rise up to the end).
+- (2025-12-14) Act 3 is also a bit easy but I would recommend taking the top path and taking a bit of a detour near the middle in order to make the last part a bit easier (after passing the giant swinging pendulum spike ball and encountering another see-saw, drop down and spin dash into the wall to find a invincibility monitor that you can use to get to the boss easily. For the boss itself, just keep bouncing the bombs back at him once they land on the see-saws (and you'll damage Eggman with the bombs that land on the 1st & 3rd see-saw).
+
+Scrap Brain Zone:
+For the final zone in Sonic 1, it's not that bad. As a general rule for this zone, be EXTRA cautious of flames as they could be anywhere (and you may even run into one that you've forgotten about; be sure to study the level maps). For Act 1, try to take the top route to avoid encountering the bottomless pit near the end. Act 2 is also about the same difficulty as Act 1. Try to take the 50 ring transporter tube shortcut in order to skip most Bombs & circular saws in the level.
+
+You're almost there when you get to Act 3. The only hard part in this zone is the chained spike balls near the start of the short route and the chained spike balls at the end of the level.
+- (2025-12-14) For the chained spike balls near the start of the short route, spin dash (1-tap recommended) past them when the coast is clear and when you get to the other side, immediately hold left to not fall down to the long route (if you do fall down though [like what happened to me], I wish you good luck maneuvering your way through the long path).
+For the chained spike balls at the end of the level, study them immensely as there's 3 safe spots before the top (the first safe spot is the step that holds the center of the first chained spike ball, the 2nd safe spot is the step that is after the 1st chained spike ball but before the 2nd chained spike ball, the 3rd safe spot is the step before the step that holds the center of the 2nd chained spike ball). When you're at the 3rd safe spot and when the coast is clear, quickly climb up. Be careful of the Burrobot at the top and spring your way up to the final boss.
+
+Final Zone:
+If you made it here, just keep calm and you'll be fine. The boss is easy with the use of the spin dash. It's best to camp near the right side, where you can just wait until he pops in the 3rd or 4th crusher. When the electric beams appear, go in the middle and then spin dash to the right when they start homing in on you. Repeat until the boss is defeated.
+
+When you load into Emerald Hill Zone after finishing Final Zone (and if the achievement is still activated), the achievement will unlock.
+
+======================================================================
+West Side Island Demolished (100 pts) - id 155100
+Sonic 2: As Sonic, complete every Act without taking any hits
+10 comentario(s)
+
+- (2023-12-02) THERE ARE LOTS OF ATTEMPTS! 100+ Attempts! It turned out to be the most difficult of all
+- (2023-12-02) Tips for those who want to test themselves. Play slower and more accurately. Notice every moment. Because random can play on your side
+- (2023-12-02) Zone 1 - no advice
+Zone 2 - use an Electric Shield
+Zone 3 - use arc roads correctly. Otherwise, the damage from the bot!
+Zone 4 - the best way is up
+Zone 5 - no advice
+Zone 6 - no advice
+Zone 7 - carefully manipulate the machine
+Zone 8 - on act 2 it is better to go on top
+Zone 9 - go carefully in act 1, in 2 - first through the bottom, and after - in a straight line
+Zone 10 - go slowly and carefully through all these acts. It's better to hit the machine from the back
+Zone 11 is extremely SLOW, because enemies are inconveniently hidden, or the reaction will fail. Hope that the boss shoots up often. The middle and the bottom are your enemies
+Zone 12 - EVEN MORE CAREFUL AND SLOWER! One step wrong - we lost. I recommend beating the boss with an Ability from Sonic 3, but not with shields. Why not with shields? Or it may happen that by jumping, you will get to the Damage Hitbox
+Zone 13 - Pipe manipulation and caution
+Zone 14 - Just fly carefully and shoot down enemies on the way
+Zone 15 - Here it is better not to go along a Long Route, but to take a short cut. If you cut it correctly, you will avoid damage. With the boss, hit only if the platform with spikes does not prevent you from hitting
+Zone 16 - 1 boss is a simple one. But with the second one, you need to be slower and more careful
+- (2025-12-14) Emerald Hill Zone:
+At least there's no Coconuts (monkey-like Badnik)... The layout of EHZ is based on the Nick Arcade prototype and both acts can be done pretty easily, just like Green Hill Zone.
+
+Winter Hill Zone:
+Welcome to the fan-made prototype zones! Winter Hill Zone is definitely a tricky one but is pretty easy once you find the optimal path to get through each level. In Act 1, take the top route until you use a moving platform to break through some blocks (where you can then roll down the steep hill and get to the end quickly). Act 2 is also pretty easy (but a little harder); be careful of the Orbinaut and the Penguin Bomber at the start and then stay on the top path for the rest of the level (until you are forced to drop in a ring & spring pit). 
+
+For the boss (which is arguably the worst one in the entire game), try to get a Thunder Barrier (recommended) or a Aqua Barrier at the star post before the boss (use a remainder calculator to manipulate the bonus stage calculation [more information in the main set's forum topic], be sure to add 3 rings to your total since there's 3 rings before the star post) as it will make the boss really easy (you can just jump/bounce into Eggman before you fall down into the snow with the Penguin Bombers). It's not possible to kill Eggman before he uses the bomb to blow up the floor so it's recommended to have a Thunder Barrier here so you can use your Turbo button and just fast-forward until the platforms come down.
+- (2025-12-14) Wood Zone:
+This is probably the easiest (and shortest) zone in the entire game. For Act 1, just jump over the gap after you fall down from the first tree. It's pretty much hold right to win at that point (only obstacles after this is a few spikes and two springs), just be sure to be in a ball to avoid enemies. 
+
+For Act 2, go right after the first Snail (Moto Bug-like Badnik) and then jump onto the first spring you see. After jumping up, run across the bridge and you'll find yourself at the boss pretty quickly. The strategy here is simple. Jump onto the right pillar when it spawns and spam spin-dashes to defeat Eggman quickly. Be sure to jump when he lowers his giant hammer (as he does that quite late after he gets to the pillar).
+
+Sand Shower Zone:
+This is probably the hardest fan-made prototype zone due to how many spikes there are (and with the introduction of the Eggman Trap monitor). For Act 1, go right for a bit until you run into a ring monitor. After the ring monitor, there's platforms that you can jump on. Jump on them and then go through the small corridor. After that, stay on the top path and break the Power Sneakers monitor alongside the invincibility monitor that's right after the dip in the level. Act 2 is much simpler, just stay on the top path and you'll be fine (just be careful of Snails). The boss is the same as Emerald Hill Zone.
+
+Chemical Plant Zone:
+Good job! You've made it through the starting fan-made prototype zones! The level layout for Chemical Plant Zone is practically the same as in the original, it's just based on the Simon Wai prototype. Act 1 is easy and take the easy shortcut in Act 2. Be sure to be careful on the boss (try to practice the timing so you can bounce on him in one go).
+- (2025-12-14) Neo Green Hill Zone/Aquatic Ruin Zone:
+This zone is a bit tricky, especially with all the arrows that you will need to avoid. For Act 1, try to stay on the top path (while also doing the path switch when you're hidden behind the wall shortly after hitting a star post), and for Act 2, try to break the invincibility monitor on the top path as you can then use that to get to the boss without much trouble. The boss is the same from Wood Zone, just spam spin dashes on top of the pillar and you'll be fine.
+
+Casino Night Zone:
+Well, this colour palette certainly looks different... Welcome to the 1st break of the damageless run! As you can see, the colour palette is from the Simon Wai prototype but the level layout is the same as in the original. There's nothing really anything noteworthy here as the whole zone is basically harmless, but the boss of this zone, though, is the end of your break as it can be really annoying sometimes. 
+
+My best strategy was to either stand between either the 1st & 2nd flippers or the 3rd & 4th flippers and 4-tap spin-dash to the left or right when Eggman stops to drop a bomb on you. You'll then be able to move yourself off the wall and bounce on him once or twice (you can land on the flipper in order to lose your momentum from being in the air). Be sure to charge your spin-dash when Eggman stops or else you won't go as high (due to the spin-dash charge slowing down) and you will probably take damage to Eggman himself or his bombs when you come back down.
+- (2025-12-14) Hill Top Zone:
+The level layout in this zone is a bit different from the original as it follows the Nick Arcade prototype. Act 1 is pretty simple while Act 2 is a little tricky if you don't know where to go (try to go through the top path [as it lets you skip a RNG section that involves knowing where a Spiker is off-screen], just be careful of the last vine chairlift you see as it tends to glitch and move from its intended spot even before jumping on it [spin-dash to the right from the last stable platform to reach the boss]) The boss is pretty simple. When Eggman comes out for the first time, hold jump and bounce on him 3 times. Head to the other side in order to avoid the fireballs and do the same thing. Repeat until the boss is defeated.
+
+Dust Hill Zone/Mystic Cave Zone:
+There are also some level layout changes here but they are pretty minor. For Act 1, in the middle of the act, there's a invincibility monitor that you can grab and you can use until the end of the act. In Act 2, be sure to grab the shield monitor that's to the right of the boss entrance (you might have to go to the right half of the level in order to break it which is arguably more safer due to the lesser amount of Flashers (firefly-like Badnik). When you enter into the boss arena, position yourself on the floor so you're 5 orange poles away from the right. Face left and spin dash to get 5 hits in. When he moves out of your range, release the spin dash and then hit Eggman 2 more times when he's on the right.
+
+Hidden Palace Zone:
+We're not done with the fan-made prototype zones yet! Be EXTRA careful of BBats and you should be fine until you reach a lift that is way too slow (which will inevitably lift you up to the end). For the boss, get a Thunder Barrier (be careful of the water before the boss) or a Aqua Barrier from the two star posts before the boss and you'll be able to defeat it pretty quickly (just be careful of the bombs after hitting him 4-5 times at the start).
+- (2025-12-14) Oil Ocean:
+This one is actually pretty easy if you know what you're doing. For Act 1, you can practically skip the entire level by spin dashing and jumping immediately after (turbo button is recommended) in the oil to skip walls. For Act 2, follow the main route (be careful of the Badniks at the start) until you reach a fork in the path. Go right and use the 4th green furnace lid to head into a checkered transformation sphere. Afterwards, just head right and you'll find yourself before the boss soon enough.
+
+Be sure to grab the invincibility monitor that's hidden behind a pipe before running towards the boss arena, you'll be able to get a lot of hits in with it. After he submerges, go under the platforms on the left or right and keep jumping to stay above the oil (DON'T hug the wall while you're under there as you have a high chance of clipping back up to the platform accidentally). After the laser submerges and Eggman pops out, you'll be able to finish the boss.
+
+Metropolis Zone:
+Welcome to hell, well, not really in retrospect (due to the level layouts being from the Simon Wai prototype which are much shorter than what is seen in the final game). You also don't need to worry about Asterons (star-like Badniks) for most of the time here because the regular shield actually deflects projectiles now (if you haven't noticed it already).
+
+Act 1 is pretty straight-forward; grab the regular shield at the start and go down after the first ring monitor. After you reach another button, go down again. Continue right until you pass the 2nd crusher in that area. DON'T go on the screw nut. Instead, drop down twice and head right to find a invincibility monitor. Be careful of the bottomless pit right after using it but having this will make the trek up the brown square spike platforms much easier.
+- (2025-12-14) For Act 2, after the first transporter and bouncing up the yellow triangular springs, go left (the left path is way easier than the right path). Once you reach a moving platform that's below spikes, stand on the very left of it and crouch down, keep crouching down to activate and avoid the Asteron. After jumping up from the platform, it's basically a straight shot to the goal.
+
+Lastly, for Act 3, be thankful that it's WAY shorter than the final game. If you pick the right path, there will be no Badniks in your way. For the boss, it's another boss where you can use a Thunder Barrier (recommended more for this boss so you can avoid the first attack easier) or a Aqua Barrier to defeat it easily.
+
+Genocide Zone:
+Welcome to the 2nd and final break of the damageless run and this is also the last fan-made prototype zone (technically it isn't, since most of the level uses the Chemical Plant layout found in the Nick Arcade prototype). The only obstacle here is the blue bubbles that pop out of tubes, but if you get lucky with the transport tubes, you won't encounter any of them (or any Badniks for that matter). First, get to where the level layout resembles Chemical Plant Zone by jumping up instead of falling near the beginning. When you get there, head through the bottom path and avoid the speed booster shortly after to find the first transport tube. From here on out, it's just hoping you get to the end.
+
+I have a strong feeling the transport tubes are NOT random, but for some reason, the way it calculates where you go is based on both the first AND second digit on the timer (maybe it's based on the remainder again? I'm out of ideas...) and it's unreliable to calculate that much data near the end of a damageless run. It's better to just hope it sends you to the end (and the chance of it doing that is usually very high). Besides, the obstacles here are very easy to avoid.
+
+Sky Chase Zone:
+This zone is also pretty easy. Stay near the top and watch out for Badniks.
+- (2025-12-14) Wing Fortress Zone:
+First of all, be sure to not mess up the jump from Tails' plane. As an alternative, you can just spin dash when Tails' plane is about to go down. When you get to the first Clucker (chicken-like Badnik), jump up to the shield monitor and destroy it (as this will make the level easier due to the shield being able to deflect projectiles like in Metropolis Zone). Above the shield monitor is a fan, jump to the left of the fan and you'll phase through it. Go through the rest of the level.
+
+When you get to the boss, try to get a Thunder Barrier or a Aqua Barrier from the star post. Once you enter the arena, go to the right wall. When the laser opens up, hit it 4 times by bouncing/double-jumping and then run to the left wall. While hugging the left wall, hit the laser 4 times again by bouncing/double-jumping. It's that easy.
+
+Death Egg Zone:
+I bid you good luck here. The first boss (Silver Sonic) can be easily done with the spin dash to get 4 easy hits in and then you can jump on him after he goes to the left side (if you can't get the last 4 hits in while he's standing still, he'll dash to the right and back so be sure to charge up a quick spin-dash to hit him while he's going). For the Death Egg Robot, use your insta-shield and jump into Eggman when his hands are in-line with his body, it makes the boss way easier.
+
+When you load into the ending cutscene after finishing Death Egg Zone (and if the achievement is still activated), the achievement will unlock. Congratulations!
+
+======================================================================
+Angel Island Devastated (100 pts) - id 155101
+Sonic 3: As Sonic, complete every Act without taking any hits
+6 comentario(s)
+
+- (2023-11-19) try 69
+
+I hate Marble Garden and Launch Base
+- (2025-12-14) Angel Island Zone:
+Hope you have your fast-forward button on the ready because you'll be watching this beginning cutscene a LOT (it's even longer than normal with the addition of the surfboard animation). Nothing here is hard as it is the first level on Angel Island (like Green Hill Zone and Emerald Hill Zone). For the bosses, both can be easily defeated with the Flame Barrier (there's a Flame Barrier monitor near the end of both acts).
+
+Hydrocity Zone:
+Hold right once you load in the level to head into the propeller tunnel quickly. After you break out of the tunnel, hold left and you'll find a invincibility monitor. If you're fast enough, the invincibility will last you until you submerge from the water blast (if you mess up, the ring monitor on the ocean floor is a spring to air; be careful of the Blastoids afterwards). Head right after being blasted out by the water and get the Thunder Barrier located on top of a loop. Continue until you reach some slopes with Buggernauts (mosquito-like Badniks) and spikes. 
+
+On the second slope, spin-dash to reach a small floating platform which will then let you get on top of the loop. After that, it's a straight shot to the goal (be careful of the Blastoid near the end). The Act 1 boss is easy, just insta-shield him when he's done going around the arena. For Act 2, there isn't really anything note-worthy except for a few minor skips here and there (try to get into the tall revolving drum shaft when you're launched high into the air for the 3rd time). Be sure to grab the Aqua Barrier near the end of the act as you can basically destroy the Act 2 boss in either 2 or 3 cycles with it.
+- (2025-12-14) Marble Garden Zone:
+There are 2 screen wraps that you can do to practically skip the entirety of Act 1. First, go down to the bottom route at the start (be careful of the chained spike ball) and after you jump up platforms that were lowered by the Act 1 boss, stop at the arrow signs. Crouch to pan the screen down and then jump to do a screen wrap. After you land from your jump, do a spin-dash to the right. If done correctly, you should be in the ceiling above a Power Sneakers monitor which you'll be able to escape from without much effort. Continue the level for a little bit until you reach a loop that goes into a long pillar that goes down (let it put you on the right side). 
+
+Once you reach the bottom and before the first pillar in the foreground, crouch to pan the screen down and jump again to do another screen wrap. Once you screen wrap, hold right and once the camera catches up to you, you should be inside a spring. While facing right, start a spin-dash and pause. Immediately after you un-pause, jump and you should be in the wall. Hold left to go right and you'll be spat out near the end of Act 1. Grab the Flame Barrier on a platform that requires a bit of momentum if you want to and you'll be at the Act 1 boss shortly after (the boss is easy, just be careful of where and when he comes down to  try and crush you).
+
+There isn't really any clever tricks in Act 2, but I would recommend taking the top path after you encounter Eggman for the first time (and from there, you can use the spinning top on the right to avoid encountering the chained spike ball; be careful of speeding through the hill right after as it'll lead right into another chained spike ball if you aren't careful, try to eject off the spinning top AFTER you see Bubbles [blue puffer-like Badnik]).
+- (2025-12-14) Continue until you reach a star post near the top of the level. Use the red spring to jump onto a small ledge and from there on, you'll find a loop and another long pillar, try to jump to the right where the life monitor is to skip a hefty portion of this area. After that, spin-dash past the chained spike ball and use the spinning top to reach the character junction area. Since you're Sonic, go right. The rest of his area is pretty straight-forward, just be careful of Spikers (fake spike Badnik) in the rising floor area.
+
+Before the Act 2 boss, get a Thunder Barrier from a little alcove after passing by the moving spiked pillar. In the Act 2 boss arena and when Eggman appears, get a couple hits in by double-jumping. Don't get too greedy as there's a very high chance you can take damage from Eggman or die by the collapsing ceiling (for some reason) if you try to hit him too many times (you can't kill him in this state anyways). After that, just deal the last few hits when Tails is carrying you.
+
+Carnival Night Zone:
+Welcome to your one and only break of this damageless run! Again, not anything really note-worthy here except for the bosses. The Act 1 boss can be easily defeated by just hitting it 4 times right after the spiky top ejects and hits it. For the Act 2 boss, be sure to have a Thunder Barrier (there's 3 Thunder Barrier monitors scattered throughout the level, 2 of them are near the end). After he drops his green orb and tries to pick it up after using it, do a double-jump onto Eggman and hold jump while bouncing on him. If done correctly, you should be able to defeat the boss pretty quickly.
+
+IceCap Zone:
+Like Carnival Night Zone, there's nothing really note-worthy here. Act 1 is straight-forward, but for Act 2, I would recommended taking the top paths by using momentum. Both bosses can be easily dealt with by using the Thunder Barrier (be careful of the Act 2 boss and Eggman's freeze guns, his platform breaks after 6 hits).
+- (2025-12-14) Launch Base Zone:
+Of course, the last zone is the hardest. Act 1 is straight-forward but be sure to grab the Flame Barrier near the start of the level to avoid flame throwers throughout the level and to deflect projectiles (especially from those dumb Snail Blasters [snail-like Badnik]). Be careful of the spinning yellow cup inside one of the internal sections as if you let it hit the wall with you in it then you will take damage (and that counts for some reason). The Act 1 boss can be easily defeated by just waiting for it to stop spinning; if you think you're going to run out of space to dodge the 2 chains of spikeballs, spin-dash under after hitting it as it will move up when you jump. 
+
+For Act 2, after going through the water and running across the horizontal cylinder, use the pulley and after reaching the top, jump up to the right and fall down after encountering a Flybot to find a Flame Barrier. Climb back up to the top of the level and continue. After destroying the switch and dropping down, you'll be at water height again. Go right and jump over the speed zipper that would of forced you to go left. Now, there's a star post above us and of course, we're going to take advantage of it. 
+
+Use the 3 rings in the water before the red springs to manipulate your ring count (be sure to add 1 to your ring count as you'll have to collect 1 ring to get to the star post). Use the star post to get a Thunder Barrier (or a Aqua Barrier but the Thunder Barrier is HEAVILY recommended for something later on) and when you return to the level, spin-dash to the right in order to avoid the water. Once you head right, you'll find a curving tube that would transport you somewhere else in the level. If you have the Thunder Barrier, simply double-jump up and over the curving tube. If you have the Aqua Barrier, you will have to lure the Flybots near you and bound off of them to bounce up and over the curving tube. Doing this will skip a modest chunk of the level.
+- (2025-12-14) After that, once you get to a spinning yellow cup and while it's moving underwater, jump left to find a invincibility monitor that lasts until the end of the level. Since you went underwater, your Thunder Barrier is gone (which is great because it lets you use your insta-shield which is a big help for these next 3 fights). If you still have a Aqua Barrier, your best bet is to manipulate your rings again and change your elemental shield to the Thunder Barrier using the last star post as that at least makes the 1st fight easier.
+
+For the first fight, if you have access to utilizing your insta-shield, just spam insta-shield hits on Eggman. Just be careful of the 1st giant bowling ball (it fires out the top first). If you have the Thunder Barrier, you can just double-jump and bounce on him until he's defeated. Once you drop onto the hanging platform, the 2nd fight begins. Try not to be greedy with your hits as the ball of spikes above him and the lasers that he shoots can mess you up. 
+
+For Big Arm (3rd fight) use your insta-shield for every hit you deal to him. If you've noticed, Sonic's Big Arm fight in Sonic Delta 40Mb acts similar to Knuckles' Big Arm fight as you're able to hit him 4 times in the 1st phase (unlike in standalone Sonic 3 where you can only hit him twice in the 1st phase). For the 2nd phase, be EXTRA careful of when he pauses and starts flying away after he sweeps the ceiling and floor as it can catch you off guard sometimes.
+
+When you load into Mushroom Valley Zone after finishing Launch Base Zone (and if the achievement is still activated), the achievement will unlock.
+
+======================================================================
+SEGA Saga Shattered (100 pts) - id 155102
+Sonic K: As Sonic, complete every Act without taking any hits
+8 comentario(s)
+
+- (2023-11-12) Wow! Lucky me
+
+Try 7
+
+Death Egg - BAD LUCK door glitch
+- (2024-09-01) Espero não ter que fazer isso denovo Droga de Death egg
+- (2024-09-02) https://www.youtube.com/watch?v=XYV2PZW6plY
+- (2025-12-14) Mushroom Valley Zone/Mushroom Hill Zone:
+Be sure to have your fast-forward ready again for the beginning cutscene (even though this cutscene is way shorter than the beginning cutscene in Sonic 3). Like Angel Island Zone, there's nothing really to note here. Both bosses can be easily defeated using the Flame Barrier.
+
+Flying Battery Zone:
+For Act 1, I would recommend learning the glitch that basically skips the entire act (Visual Guide for AsIntended in FBZ1: https://youtu.be/jAvFn7WEwNA; 0:00-3:57 is relevant, if you can't do a fast enough spin-dash before pausing, try using a Turbo button). The Act 1 boss can be easily defeated by walking off and on the button. In Act 2, get a Flame Barrier and keep it for the boss. Be sure to be on the right side of the arena at the start as he comes down in the middle. Play it safe here and don't be afraid to use your Flame Barrier if he's cornering you (his arms will shift 10 spaces either left or right depending on where you are before he starts swinging around the platform). When he starts to swing around the platform, use your Flame Barrier to safely hit him (he swings around the platform 4 times). Be careful after you defeat him as the spiked limbs still have a damage hitbox for a few seconds.
+
+Sandopolis Zone:
+This whole zone is basically about going slow. Try to stay on the top path (do the speed jump to get over a wall that's near the Knuckles-exclusive area) and be careful of Scorps throughout Act 1. The Act 1 boss is a literal joke (get close to activate him and then go left and keep jumping in the sand and he will eventually die a painful death). For Act 2, be super careful of Scorps as there are a lot of them here. If you also play well, you won't run into any problems with Hyudoros (ghost-like Badnik). Be sure to grab the Thunder Barrier near the start of Act 2 in order to make the Act 2 boss really easy (just jump into him repeatedly until Eggman is defeated).
+- (2025-12-14) Lava Reef Zone:
+Nothing really note-worthy here except for the bosses but you should most definitely get the Flame Barrier that's located at the first star post as you'll basically be invincible to almost everything here with it. For the Act 1 boss, since you have the Flame Barrier and the large sphere projectiles deflect off of you, just stay in the middle until the giant robotic hand comes up (or if you want, you can try to destroy the left large sphere while waiting in order to have the whole left wall clear for luring the giant robotic hand). It's best to wait near the left wall for a bit and then walk right. Once he stops and lowers his hand, hit him twice and then repeat that until the boss is defeated.
+
+In Act 2, your flame barrier will help you a lot here as it basically makes every flame thrower impossible to hurt you. The only thing that I could recommend here is going the through the path on the right near the start to avoid spike ball pairs that are swinging around posts (which are situated on the top path). When you are near the end of the level (and instead of facing the 3 spike ball pairs that are swinging around posts after going through the large, dark, and curving tunnel), go to where the last Giant Ring is in the level and press the button to open the door on the right to basically skip that entire section.
+
+When you're in the boss arena, be careful when jumping across the platforms and after that, you've basically finished the zone. The boss can be easily dealt with by using the Flame Barrier. Just be careful of when you jump as sometimes the platforms could cancel your jump input when you're walking on lava.
+- (2025-12-14) Hidden Palace Zone:
+The calm before the storm (and your one and only break in the damageless run)... The only risk of failing here is the spikes before the Knuckles fight and the Knuckles fight itself, but he's a joke (just wait until he's done his move after each time you hit him; if you hit him towards the right then he will glide, if you hit him towards the left then he will spin-dash). Fast-forward through the cutscenes after defeating him.
+
+Sky Sanctuary Zone:
+A little bit hard but if you get the Thunder Barrier near the start, the Mecha Sonic bosses and practically the entire level becomes a joke. Just be careful near the 2nd & 3rd levels while ascending as the spikeballs or the Eggrobos can catch you off-guard.
+
+Death Egg Zone:
+Welcome to ACTUAL hell as this zone is WAY harder than Metropolis Zone. For Act 1, try to take the top path to avoid the rising elevator that's in the path on the right. Be sure to grab a Thunder Barrier on the way. If you go slow, you'll have little to no problems getting to the end. Once you get to Red Eye (the Act 1 boss), prepare for hell as this is the hardest part of the damageless run. 
+
+For the 1st phase, use your Thunder Barrier and double-jump to hit the eyeball safely. Be careful of the metal fragments that come from the exploding orbs and don't get greedy on the amount of hits you can get as Red Eye extends the orb's range of orbit about halfway through their cycle of letting their orbs down to the ground. For the 2nd phase, it's all about patience. What I recommend is waiting until he goes to the right side of the arena and then hit him while you're on the left of Red Eye. After you hit him, retreat and cower in the corner on the left (the reason we're doing this on the left wall is because you don't get hit here if you crouch with Red Eye above you; if you're on the right wall, you can get hit when you're crouched). Repeat this until he's dead.
+- (2025-12-14) If you've made it here, welcome to Act 2! The strategy here is first of all, going through the path on the left that you start from in the white tunnels. Don't be afraid of the descending elevator when you come across it after entering the path. The spikes on the right are harmless! I'm not kidding. The rest of the level can be done slow and steady.
+The bosses for Act 2 are also not that bad (and are WAY easier than Red Eye). 
+
+For Death Ball, the easiest strategy is to use the gravity tube on the right immediately after you enter the boss arena. When you're up there, wait for it to drop a spiked object and spin-dash left into it to launch the spiked object back at it. Be sure to jump immediately after launching the spiked object to avoid going into the gravity tube as the whole strategy could become useless if you go into one after the first time. If you do mess up the strategy, your best bet is to just keep going in and out of the gravity tubes and eventually, the boss will be defeated.
+- (2025-12-14) Kyodai Eggman Robo is way easier than Death Ball (in my opinion) since you have the Thunder Barrier. For the 1st phase, just hold a spin-dash to the right while under its fingers on both sides and eventually you'll move on to the 2nd phase. Even though you have to hit the emerald chamber 12 times in Sonic Delta 40Mb (instead of the usual 8 times in S&K/S3&K), this phase is trivial with the Thunder Barrier. It's best to go slow here and only hit him once when you open the emerald chamber. 
+
+If you're low on time, you can hit him a 2nd time right before he shoots his deadly laser and a 3rd time right after he shoots his deadly laser. For the 3rd phase, be careful of hitting the right wall as you'll lose all your momentum. The best strategy is to jump to the right of Eggman when you're at a moderate running pace (be sure to hit him in this way for the last hit in order to have the highest chance of not falling after the ground stops collapsing).
+
+When you load into the ending cutscene after finishing Death Egg Zone (and if the achievement is still activated), the achievement will unlock. Congratulations!
+
+======================================================================
+Brilliant Green Hill (10 pts) - id 155103
+Green Hill: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 0 try
+
+======================================================================
+Brilliant Marble (10 pts) - id 155104
+Marble: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 3 try
+
+======================================================================
+Brilliant Spring Yard (10 pts) - id 155105
+Spring Yard: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 1 try
+
+======================================================================
+Brilliant Labyrinth (25 pts) - id 155106
+Labyrinth: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 2 try
+
+======================================================================
+Brilliant Star Light (10 pts) - id 155107
+Star Light: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 5 try
+
+======================================================================
+Brilliant Scrap Brain (25 pts) - id 155108
+Scrap Brain: Complete all three Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 15 try
+
+======================================================================
+Brilliant Emerald Hill (10 pts) - id 155109
+Emerald Hill: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 4 try
+
+======================================================================
+Brilliant Winter Hill (10 pts) - id 155110
+Winter Hill: Complete both Acts without taking any hits [No Jump Abilities]
+2 comentario(s)
+
+- (2024-07-20) Try 35
+- (2024-08-14) consegui de primeira mais eu sei o quão maldita essa fase é
+
+======================================================================
+Brilliant Wood (10 pts) - id 155111
+Wood: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 1 try
+
+======================================================================
+Brilliant Sand Shower (25 pts) - id 155112
+Sand Shower: Complete both Acts without taking any hits [No Jump Abilities]
+2 comentario(s)
+
+- (2023-10-21) 1 try. Lucky!
+- (2024-08-14) existiram fases piores admito
+
+======================================================================
+Brilliant Chemical Plant (10 pts) - id 155113
+Chemical Plant: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 7
+
+======================================================================
+Brilliant Neo Green Hill (10 pts) - id 155114
+Neo Green Hill: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 4
+
+======================================================================
+Brilliant Casino Night (10 pts) - id 155115
+Casino Night: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 22, because boss hit me
+
+======================================================================
+Brilliant Hill Top (10 pts) - id 155116
+Hill Top: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-11-12) try 45 (spoils the passage of one enemy at a random point and falling into the lava after defeating the boss)
+
+======================================================================
+Brilliant Dust Hill (10 pts) - id 155117
+Dust Hill: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 13
+
+======================================================================
+Brilliant Hidden Palace (10 pts) - id 155118
+Hidden Palace (S2): Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-11-12) Try 35 (Random mines from the sky and Bats)
+
+======================================================================
+Brilliant Oil Ocean (25 pts) - id 155119
+Oil Ocean: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 19. Dont luck press
+
+======================================================================
+Brilliant Metropolis (50 pts) - id 155120
+Metropolis: Complete all three Acts without taking any hits [No Jump Abilities]
+2 comentario(s)
+
+- (2023-11-12) Try 25 Lucky
+- (2026-10-14) Essa conquista vai me fazer odiar ainda mais a Metrópolis do que já odeio kkkk.
+
+======================================================================
+Brilliant Angel Island (10 pts) - id 155121
+Angel Island: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 0 try
+
+======================================================================
+Brilliant Hydrocity (10 pts) - id 155122
+Hydrocity: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 0 try
+
+======================================================================
+Brilliant Marble Garden (10 pts) - id 155123
+Marble Garden: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 35.... I hate in zone
+
+======================================================================
+Brilliant Carnival Night (10 pts) - id 155124
+Carnival Night: Complete both Acts without taking any hits [No Jump Abilities, must defeat Graviton Mobile]
+1 comentario(s)
+
+- (2023-11-12) Try 7
+
+======================================================================
+Brilliant IceCap (10 pts) - id 155125
+IceCap: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 5 for my ''Speed fall''
+
+======================================================================
+Brilliant Launch Base (25 pts) - id 155126
+Launch Base: Complete both Acts without taking any hits [No Jump Abilities]
+2 comentario(s)
+
+- (2022-06-01) warning: jump the disk and avoid the crash or those chevos goes eliminated by that disk.
+- (2023-11-19) try 45... bruh... I hate it zone
+
+======================================================================
+Brilliant Mushroom Valley (10 pts) - id 155127
+Mushroom Valley: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-10-21) 15 try
+
+======================================================================
+Brilliant Flying Battery (10 pts) - id 155128
+Flying Battery: Complete both Acts without taking any hits [No Jump Abilities]
+2 comentario(s)
+
+- (2023-10-21) 1 try
+- (2024-08-14) eu te odeio flying battery
+
+======================================================================
+Brilliant Sandopolis (25 pts) - id 155129
+Sandopolis: Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2023-11-12) Try 45
+
+======================================================================
+Brilliant Lava Reef (50 pts) - id 155130
+Lava Reef: Complete both Acts without taking any hits [No Jump Abilities, must defeat Hot Mobile]
+1 comentario(s)
+
+- (2023-11-12) WOW! Lucky! Try 3
+
+======================================================================
+Brilliant Death Egg (50 pts) - id 155131
+Death Egg (SK): Complete both Acts without taking any hits [No Jump Abilities]
+1 comentario(s)
+
+- (2024-07-20) Try 69. I hate "Door glitch"
+
+======================================================================
+Live And Learn (100 pts) - id 155132
+40Mb: As Sonic, complete every Act without losing a Life [Must complete The Doomsday]
+2 comentario(s)
+
+- (2023-11-11) try 35
+- (2023-11-12) The most dangerous areas for this hedgehog:
+
+- Scrab Brain
+- Desert Dazzle
+- Winter Hill
+- Oil Ocean
+- Metrorpolis
+- Genocide City
+- Marble Garden (Bad Luck Glitch With a pressing spiked press)
+- Ice Cap
+- Flying Battery
+- DEATH EGG (Bad Luck Door Glitch)
+
+======================================================================
+Believe In Myself (100 pts) - id 155133
+40Mb: As Tails, complete every Act without losing a Life
+3 comentario(s)
+
+- (2023-11-19) try 67
+- (2024-09-10) Foi muito tranquilo
+- (2024-09-10) https://www.youtube.com/watch?v=8EoX45_8DVQ
+
+======================================================================
+Unknown from M.E. (100 pts) - id 155134
+40Mb: As Knuckles, complete every Act without losing a Life
+3 comentario(s)
+
+- (2023-10-21) try 7
+- (2023-11-12) Dangerous areas for Echidnas:
+- Dessert Dazzle
+- Genocide City
+- Wind Fortress
+- Marble Garden
+- Ice Cap
+- Flying Battery
+- (2026-05-29) What is the M.E?
+

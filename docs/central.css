@@ -1,0 +1,37 @@
+/* Tokens que o runtime do Claude fornecia; agora definidos aqui (claro e escuro). */
+:root{
+  color-scheme:light dark;
+  --font-anthropic-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-anthropic-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --color-bg:light-dark(#f4f1ec,#141210);
+  --color-panel:light-dark(#ffffff,#1e1b18);
+  --color-fg:light-dark(#151311,#efe9e1);
+  --color-fg-muted:light-dark(#5f5a53,#a39b90);
+  --color-border-line:light-dark(#d9d3ca,#3a352f);
+  --color-ok:light-dark(#1f8a52,#4fc184);
+  --color-bad:light-dark(#c8371e,#ff6a4d);
+  --color-warn:light-dark(#b7791f,#f0b44c);
+  --cds-font-size-caption:13px;--cds-font-size-body:16px;--cds-font-size-heading:18px;--cds-font-size-title:34px;
+  --cds-font-weight-medium:600;
+  --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:16px;--cds-gap-lg:24px;--cds-gap-xl:40px;
+  --cds-radius:10px;--cds-pad-lg:16px;
+  --cds-chart-grid:light-dark(#e3ded6,#2c2823);
+  --cds-chart-axis:light-dark(#9c958b,#6f675d);
+  --cds-chart-status-critical:#d9488f;
+  --cds-text-secondary:light-dark(#5f5a53,#a39b90);
+  --cds-surface-popover:var(--color-panel);
+  --cds-border:var(--color-border-line);
+  --cds-shadow-popover:0 6px 20px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.55 var(--font-anthropic-sans);overflow-x:clip}
+.pagina{max-width:1240px;margin:0 auto;padding:24px 16px 64px}
+.dash-skeleton{color:transparent!important;background:linear-gradient(90deg,var(--cds-chart-grid),transparent,var(--cds-chart-grid));background-size:200% 100%;border-radius:4px;animation:skel 1.4s linear infinite}
+@keyframes skel{to{background-position:-200% 0}}
+.dash-select{font:inherit;font-size:16px;padding:8px 10px;border:2px solid var(--color-fg);border-radius:0;background:var(--color-bg);color:var(--color-fg)}
+.carregando{color:var(--color-fg-muted);font-size:13px;margin:8px 0 0}
+.rc button:focus-visible,.rc a:focus-visible,.rc input:focus-visible,.rc select:focus-visible,.rc summary:focus-visible{outline:2px solid var(--color-bad);outline-offset:2px}
+.rc-backup{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.rc-backup button{font:inherit;font-size:12px;background:var(--color-panel);color:var(--color-fg);border:1px solid var(--color-border-line);padding:6px 10px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

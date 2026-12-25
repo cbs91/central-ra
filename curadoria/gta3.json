@@ -1,0 +1,1879 @@
+{
+  "id": "gta3",
+  "titulo": "GTA III",
+  "console": "PlayStation 2",
+  "sets": [
+    2738
+  ],
+  "mapa": "https://mapgenie.io/grand-theft-auto-3/maps/liberty-city",
+  "wiki": "https://gta.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Portland · Luigi",
+    "História · Portland · Joey",
+    "Telefone · Marty Chonks",
+    "História · Portland · Toni",
+    "História · Portland · Salvatore",
+    "Portland · antes de Last Requests",
+    "Telefone · El Burro",
+    "História · Staunton · Asuka (condomínio)",
+    "História · Staunton · Kenji",
+    "História · Staunton · Ray",
+    "História · Staunton · Donald Love",
+    "História · Shoreside · Asuka (obra)",
+    "História · Shoreside · The Exchange",
+    "Extras e curiosidades",
+    "Telefone · King Courtney",
+    "Telefone · D-Ice",
+    "Desafios off-road",
+    "Pacotes escondidos",
+    "Começo de jogo novo",
+    "Armas e itens",
+    "Import/Export",
+    "Missões de veículo",
+    "Carrinhos RC",
+    "Rampages",
+    "Stunt jumps e acrobacias",
+    "Nível de procurado",
+    "100%"
+  ],
+  "truques": "**Câmera apaga o trânsito:** passar pela câmera de cima (Top-Down) e voltar faz sumir os carros à frente (viaturas não somem). Remapeie a troca de câmera (Select) pro L1 no emulador.\n**Widescreen:** a opção do próprio jogo reduz o tráfego, ótimo pra corridas e Paramédico. Pra fazer carro raro nascer (Bus, Flatbed, Blista), desligue o widescreen do jogo e o patch do PCSX2 e reinicie o jogo.\n**60 FPS atrapalha:** causa falha em No Bumps on the Road, You Sunk!, The Best Bartender e High Jump. Jogue essas a 30 FPS.\n**Serviços cedo:** Paramédico, Vigilante, Bombeiro e Táxi são bem mais fáceis assim que você chega em cada ilha, antes das gangues ficarem hostis. O Vigilante deixa 2 subornos no esconderijo, que salvam várias conquistas de sem Pay 'n' Spray.\n**Veículos especiais:** Cheetah à prova de bala e fogo da corrida Turismo (vire um e empurre até a garagem); Patriot blindado do Ray depois de Marked Man; Rhino de Arms Shortage (bloqueie as duas portas do tanque com contêiner e Barracks OL e aperte triângulo na frente dele). Guardados na garagem, ficam à prova de explosão.\n**Ícone no canto:** com o desafio valendo, o ícone da conquista aparece embaixo à direita; se sumir, falhou. Se não aparecer ao começar, reinicie o emulador.\n**Pacotes:** não pegue todos cedo, Multitasking pede 5 durante Escort Service.\n**Chuva:** nas de direção, espere passar; o clima segue um ciclo fixo.\n**Não perdíveis:** Turismo e as missões de telefone do Courtney podem ser repetidas; Bent Cop Blues e Loyalty for the Right Price podem ser pegas depois de zerar.",
+  "alertas": [
+    {
+      "t": "Antes de concluir Last Requests",
+      "fecha": "Welcome to Staunton Island",
+      "c": [
+        "Ball Succeeded",
+        "Takers",
+        "Rare Cars - Cheetah",
+        "Rare Cars - Banshee",
+        "A Miracle!",
+        "Against All Odds",
+        "Wanted Man",
+        "Street War in Portland"
+      ]
+    },
+    {
+      "t": "Antes de concluir A Drop in the Ocean",
+      "c": [
+        "Interpol's Target",
+        "Street War in Staunton Island"
+      ]
+    },
+    {
+      "t": "Antes de Waka-Gashira Wipeout! (todas do Kenji)",
+      "c": [
+        "Yakuza Connection"
+      ]
+    },
+    {
+      "t": "Antes de Grand Theft Aero (Two-Faced Tanner)",
+      "c": [
+        "Tanner's Nightmare"
+      ]
+    },
+    {
+      "t": "Antes de Escort Service: deixe 5+ pacotes escondidos sem pegar (os do aeroporto de Shoreside são os mais práticos) pra Multitasking",
+      "c": [
+        "Multitasking"
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "💰 Dinheiro",
+      "d": "Bomb Da Base: Act II pede $100.000 e The Exchange pede $500.000 pra começar."
+    },
+    {
+      "t": "🎥 Marty Chonks",
+      "d": "Vertigo: faça as missões do Marty todas numa sessão, com a câmera cinemática ligada ao dirigir. Planeje antes da primeira.",
+      "some_com": "Vertigo"
+    }
+  ],
+  "gangues": [
+    {
+      "v": "Triads ficam hostis",
+      "m": "The Pick-Up (ou Trial By Fire)",
+      "w": "Chinatown e Callahan Point, Portland",
+      "x": "Andam de bastão e pistola: mais chato que perigoso, mas atrapalham as missões de veículo em Portland.",
+      "depois": [
+        "Back Alley Brawl",
+        "Bloodbath at Chinatown",
+        "Chinese Delivery",
+        "Restricted Area",
+        "Cleaning Out the Trash",
+        "Twisted Firestarter",
+        "Portland's Diablos",
+        "Welcome to Staunton Island"
+      ],
+      "c": [
+        "Hidden Packages - Portland",
+        "It's Time to Get High - Portland",
+        "Portland's Ambulance",
+        "Portland's Taxi Driver"
+      ]
+    },
+    {
+      "v": "Diablos ficam hostis",
+      "m": "Uzi Rider (King Courtney)",
+      "w": "Hepburn Heights, Portland",
+      "x": "Faça as missões do El Burro antes: depois os Diablos atiram em você no bairro dele.",
+      "depois": [
+        "Carmageddon",
+        "Holiday Season",
+        "Rude Boy Driver",
+        "Die, Peeg Dog, Die!"
+      ],
+      "c": [
+        "Chinatown Racer",
+        "Bring Me Back My 1997",
+        "Twisted Firestarter",
+        "Portland's Diablos",
+        "Avid Reader",
+        "Master of Shortcuts"
+      ]
+    },
+    {
+      "v": "Máfia fica hostil",
+      "m": "Sayonara Salvatore (1ª da Asuka)",
+      "w": "Saint Mark's e Portland View, Portland",
+      "x": "Andam de Mafia Sentinel com escopeta e explodem seu carro em poucos tiros. Termine o que der em Portland antes: dá pra segurar a Sayonara e fazer o resto primeiro.",
+      "depois": [
+        "Goodfella No More",
+        "Against the Mob",
+        "Little Tokyo",
+        "Yakuza Connection"
+      ],
+      "c": [
+        "The Crook, the Thief, His Wife & Her Lover",
+        "Vertigo",
+        "Hidden Packages - Portland",
+        "It's Time to Get High - Portland",
+        "Industrial Vehicles Collector",
+        "Emergency Vehicles Collector",
+        "Securicars Galore",
+        "Portland's Firefighter",
+        "Portland's Police",
+        "Portland's Ambulance",
+        "Portland's Taxi Driver",
+        "Portland's Hardcore Jumping"
+      ]
+    },
+    {
+      "v": "Yardies ficam hostis",
+      "m": "Kingdom Come (King Courtney)",
+      "w": "Newport, Staunton",
+      "x": "Deixe a Kingdom Come pra depois das missões de veículo e dos pacotes de Staunton.",
+      "depois": [
+        "Die, Peeg Dog, Die!"
+      ],
+      "c": [
+        "Hidden Packages - Staunton Island",
+        "It's Time to Get High - Staunton Island",
+        "Staunton Island's Firefighter",
+        "Staunton Island's Police",
+        "Staunton Island's Ambulance",
+        "Staunton Island's Taxi Driver",
+        "Staunton Island's Hardcore Jumping"
+      ]
+    },
+    {
+      "v": "Cartel passa a usar AK-47",
+      "m": "The Exchange (final)",
+      "w": "Cedar Grove e Fort Staunton",
+      "x": "O Cartel já é hostil o jogo todo. Depois do final troca pistola e Uzi por AK-47: faça o grosso de Shoreside antes de The Exchange.",
+      "depois": [
+        "A Dish Served Cold"
+      ],
+      "c": [
+        "Hidden Packages - Shoreside Vale",
+        "It's Time to Get High - Shoreside Vale",
+        "Shoreside Vale's Firefighter",
+        "Shoreside Vale's Police",
+        "Shoreside Vale's Ambulance",
+        "Shoreside Vale's Taxi Driver",
+        "Shoreside Vale's Hardcore Jumping"
+      ]
+    }
+  ],
+  "checklists": {
+    "Everything We Got": [
+      {
+        "h": "História"
+      },
+      {
+        "l": "Missões do Luigi",
+        "a": [
+          "Ball Succeeded"
+        ]
+      },
+      {
+        "l": "Missões do Joey",
+        "a": [
+          "Takers"
+        ]
+      },
+      {
+        "l": "Missões do Toni",
+        "a": [
+          "Cleaning Out the Trash"
+        ]
+      },
+      {
+        "l": "Salvatore até Last Requests",
+        "a": [
+          "Welcome to Staunton Island"
+        ]
+      },
+      {
+        "l": "Missões da Asuka (condomínio)",
+        "a": [
+          "Little Tokyo"
+        ]
+      },
+      {
+        "l": "Missões do Kenji",
+        "a": [
+          "Yakuza Connection"
+        ]
+      },
+      {
+        "l": "Missões do Ray",
+        "a": [
+          "Bent Cop Blues"
+        ]
+      },
+      {
+        "l": "Missões do Donald Love",
+        "a": [
+          "Loyalty for the Right Price"
+        ]
+      },
+      {
+        "l": "Missões da Asuka (obra)",
+        "a": [
+          "Farewell, Asuka"
+        ]
+      },
+      {
+        "l": "The Exchange (final)",
+        "a": [
+          "A Dish Served Cold"
+        ]
+      },
+      {
+        "h": "Telefone (17)"
+      },
+      {
+        "l": "Marty Chonks",
+        "a": [
+          "The Crook, the Thief, His Wife & Her Lover",
+          "Vertigo"
+        ]
+      },
+      {
+        "l": "El Burro",
+        "a": [
+          "Portland's Diablos"
+        ]
+      },
+      {
+        "l": "King Courtney",
+        "a": [
+          "Rude Boy Driver"
+        ]
+      },
+      {
+        "l": "D-Ice",
+        "a": [
+          "Boyz n the Hood"
+        ]
+      },
+      {
+        "h": "Desafios"
+      },
+      {
+        "l": "Patriot Playground",
+        "a": [
+          "All-Terrain Vehicle",
+          "I Know All the Sidewalk Cracks"
+        ]
+      },
+      {
+        "l": "Multistorey Mayhem",
+        "a": [
+          "Through the Roof",
+          "Flying High"
+        ]
+      },
+      {
+        "l": "A Ride in the Park",
+        "a": [
+          "Central Park Ride",
+          "Off-Road King"
+        ]
+      },
+      {
+        "l": "Gripped!",
+        "a": [
+          "Scenic Route",
+          "Defying Gravity"
+        ]
+      },
+      {
+        "l": "4 missões de carrinho RC",
+        "a": [
+          "Toys vs. Gangs"
+        ]
+      },
+      {
+        "l": "20 Rampages",
+        "a": [
+          "Blood in the Streets"
+        ]
+      },
+      {
+        "l": "20 Unique Stunt Jumps",
+        "a": [
+          "It's a Bird, It's a Plane"
+        ]
+      },
+      {
+        "h": "Pacotes escondidos (100)"
+      },
+      {
+        "l": "Portland",
+        "a": [
+          "Hidden Packages - Portland"
+        ],
+        "n": 33
+      },
+      {
+        "l": "Staunton Island",
+        "a": [
+          "Hidden Packages - Staunton Island"
+        ],
+        "n": 36
+      },
+      {
+        "l": "Shoreside Vale",
+        "a": [
+          "Hidden Packages - Shoreside Vale"
+        ],
+        "n": 31
+      },
+      {
+        "h": "Missões de veículo"
+      },
+      {
+        "l": "Bombeiro · Portland",
+        "a": [
+          "Portland's Firefighter"
+        ]
+      },
+      {
+        "l": "Bombeiro · Staunton",
+        "a": [
+          "Staunton Island's Firefighter"
+        ]
+      },
+      {
+        "l": "Bombeiro · Shoreside",
+        "a": [
+          "Shoreside Vale's Firefighter"
+        ]
+      },
+      {
+        "l": "Vigilante · Portland",
+        "a": [
+          "Portland's Police"
+        ]
+      },
+      {
+        "l": "Vigilante · Staunton",
+        "a": [
+          "Staunton Island's Police"
+        ]
+      },
+      {
+        "l": "Vigilante · Shoreside",
+        "a": [
+          "Shoreside Vale's Police"
+        ]
+      },
+      {
+        "l": "Paramédico nível 12",
+        "a": [
+          "Portland's Ambulance",
+          "Staunton Island's Ambulance",
+          "Shoreside Vale's Ambulance"
+        ]
+      },
+      {
+        "l": "Táxi · 100 corridas",
+        "a": [],
+        "n": 100
+      },
+      {
+        "h": "Import/Export"
+      },
+      {
+        "l": "Lista industrial (garagem de Portland)",
+        "a": [
+          "Industrial Vehicles Collector"
+        ]
+      },
+      {
+        "l": "Lista de emergência (guindaste de Portland)",
+        "a": [
+          "Emergency Vehicles Collector"
+        ]
+      },
+      {
+        "l": "Lista particular (garagem de Shoreside)",
+        "a": [
+          "Private Cars Collector"
+        ]
+      }
+    ]
+  },
+  "ligadas": [
+    [
+      "Girls Galore",
+      "VIP Delivery"
+    ],
+    [
+      "Chinatown Homicide",
+      "8-Ball Almighty"
+    ],
+    [
+      "Excess Baggage",
+      "Band of Brothers"
+    ],
+    [
+      "Chinese Delivery",
+      "Restricted Area"
+    ],
+    [
+      "Perfect Spy",
+      "Fare Game"
+    ],
+    [
+      "You Sunk!",
+      "Car Accident",
+      "Clean Shot"
+    ],
+    [
+      "Workaround",
+      "Public Transportation",
+      "Headlong Rush",
+      "Spread Your Wings",
+      "Bent Cop Blues"
+    ],
+    [
+      "All-Terrain Vehicle",
+      "I Know All the Sidewalk Cracks"
+    ],
+    [
+      "Through the Roof",
+      "Flying High"
+    ],
+    [
+      "Central Park Ride",
+      "Off-Road King"
+    ],
+    [
+      "Scenic Route",
+      "Defying Gravity"
+    ],
+    [
+      "Starting a Game - Pistol",
+      "Starting a Game - Shotgun",
+      "Starting a Game - Uzi and Armor",
+      "Starting a Game - Molotov",
+      "Starting a Game - AK47 and Armor",
+      "Starting a Game - Flamethrower",
+      "No Sleep Till Brooklyn"
+    ],
+    [
+      "Rare Cars - Cheetah",
+      "Rare Cars - Banshee",
+      "A Miracle!",
+      "Against All Odds",
+      "Welcome to Staunton Island",
+      "Wanted Man",
+      "Street War in Portland"
+    ],
+    [
+      "Interpol's Target",
+      "Street War in Staunton Island",
+      "Done Nothing Wrong"
+    ],
+    [
+      "Enemy Number One",
+      "From Rags to Riches",
+      "Street War in Shoreside Vale"
+    ],
+    [
+      "Portland's Firefighter",
+      "Staunton Island's Firefighter",
+      "Shoreside Vale's Firefighter"
+    ],
+    [
+      "Portland's Police",
+      "Staunton Island's Police",
+      "Shoreside Vale's Police",
+      "Police Legend"
+    ],
+    [
+      "Portland's Ambulance",
+      "Staunton Island's Ambulance",
+      "Shoreside Vale's Ambulance"
+    ],
+    [
+      "Portland's Taxi Driver",
+      "Staunton Island's Taxi Driver",
+      "Shoreside Vale's Taxi Driver"
+    ],
+    [
+      "It's a Bird, It's a Plane",
+      "The Ugly Duckling",
+      "Portland's Hardcore Jumping",
+      "Staunton Island's Hardcore Jumping",
+      "Shoreside Vale's Hardcore Jumping"
+    ],
+    [
+      "Flipper",
+      "Long Jump",
+      "High Jump",
+      "Frenzy",
+      "Stuntman"
+    ],
+    [
+      "Dirty Money",
+      "Filthy Rich"
+    ],
+    [
+      "Hidden Packages - Portland",
+      "Hidden Packages - Staunton Island",
+      "Hidden Packages - Shoreside Vale"
+    ],
+    [
+      "It's Time to Get High - Portland",
+      "It's Time to Get High - Staunton Island",
+      "It's Time to Get High - Shoreside Vale"
+    ],
+    [
+      "Industrial Vehicles Collector",
+      "Emergency Vehicles Collector",
+      "Private Cars Collector",
+      "Securicars Galore"
+    ],
+    [
+      "Getting Rid of Useless Stuff",
+      "Crush 'n Burn",
+      "Slam Dunk"
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 284229,
+      "t": "My New Home",
+      "g": 0,
+      "w": "Give Me Liberty",
+      "ms": "Faça antes de Last Requests (senão a missão some)",
+      "tip": "Automática. Se não disparar, reinicie o emulador e refaça a missão."
+    },
+    {
+      "id": 293852,
+      "t": "Just Keep Your Hands on the Wheel",
+      "g": 0,
+      "w": "Give Me Liberty",
+      "ms": "Só durante a missão Give Me Liberty",
+      "tip": "Chata, não difícil: dirija devagar, pare nos cruzamentos e deixe o trânsito passar. Qualquer encostada conta como dano."
+    },
+    {
+      "id": 297066,
+      "t": "Don't Waste Ma Time Up",
+      "g": 0,
+      "w": "Don't Spank Ma Bitch Up",
+      "ms": "Só durante a missão Don't Spank Ma Bitch Up",
+      "tip": "Banshee ou viatura. Não pegue o taco: atropele o traficante. Quem conseguiu estacionou na garagem por volta de 1:58."
+    },
+    {
+      "id": 304096,
+      "t": "A Driver You Can Trust",
+      "g": 0,
+      "w": "Drive Misty For Me",
+      "ms": "Faça antes de Last Requests (senão a missão some)",
+      "tip": "Automática."
+    },
+    {
+      "id": 304097,
+      "t": "Most Wanted Driver",
+      "g": 0,
+      "w": "Drive Misty For Me",
+      "ms": "Só durante a missão Drive Misty For Me",
+      "tip": "Esteja com 0 estrela já antes de iniciar a missão. Só depois que a Misty entrar, arrume 3 estrelas e entregue."
+    },
+    {
+      "id": 307466,
+      "t": "Protecting the Hood",
+      "g": 0,
+      "w": "Pump-Action Pimp",
+      "ms": "Só durante a missão Pump-Action Pimp",
+      "tip": "Bata no carro deles pra descerem e passe por cima de ré."
+    },
+    {
+      "id": 307467,
+      "t": "Ball Succeeded",
+      "g": 0,
+      "ms": "Faça antes de Last Requests (senão a missão some)",
+      "tip": "Automática."
+    },
+    {
+      "id": 307468,
+      "t": "Girls Galore",
+      "g": 0,
+      "w": "The Fuzz Ball",
+      "ms": "Só durante a missão The Fuzz Ball · Excludente com VIP Delivery: salve antes",
+      "tip": "**Antes de iniciar:** pegue um Coach no depósito de ônibus perto do porto (do outro lado do muro do marcador do Joey).\n**Rota:** comece pelas do norte e termine perto do Old School Hall.\n**Tempo:** chegue com 30+ s. Elas descem uma por uma e o relógio continua correndo."
+    },
+    {
+      "id": 396683,
+      "t": "VIP Delivery",
+      "g": 0,
+      "w": "The Fuzz Ball",
+      "ms": "Só durante a missão The Fuzz Ball · Faça antes de Last Requests · Excludente com Girls Galore: salve antes",
+      "tip": "A mais odiada do set: a maioria levou de 1 a 6 h.\n**Carro:** Banshee (ou Infernus/Cheetah tirados do Vigilante), sem a porta do passageiro (raspe 3 vezes de leve num poste). Deixe a porta do motorista aberta e o carro virado pro norte em frente ao marcador.\n**Rota:** a primeira é a garota perto da Head Radio. Corte pela grama e pelas árvores perto da delegacia.\n**Trânsito:** truque da câmera + widescreen do jogo.\n**Condução:** freio de mão nas paradas e já acelere quando ela começar a entrar.\n**Cuidado:** não tente na chuva. Termine com uns 10 s de sobra: se a última entrar no prédio com o relógio zerado, pode não contar.\n[▶ Vídeo de rota](https://www.youtube.com/watch?v=2iNmiryts7E)"
+    },
+    {
+      "id": 307634,
+      "t": "Fully Stuffed Mike",
+      "g": 1,
+      "w": "Mike Lips Last Lunch",
+      "ms": "Só durante a missão Mike Lips Last Lunch",
+      "tip": "O carro amassa com qualquer coisa. Quem fez o Paramédico de Portland antes chegou com a mão mais calibrada."
+    },
+    {
+      "id": 308842,
+      "t": "Chinatown Homicide",
+      "g": 1,
+      "w": "Farewell 'Chunky' Lee Chong",
+      "ms": "Só durante a missão Farewell 'Chunky' Lee Chong · Excludente com 8-Ball Almighty: salve antes",
+      "tip": "Ignore os capangas e cole no Chunky. Quando ele entrar no carro, arranque-o de lá e atropele; ou atropele quando ele passar pelos postes que fecham Chinatown."
+    },
+    {
+      "id": 396852,
+      "t": "8-Ball Almighty",
+      "g": 1,
+      "w": "Farewell 'Chunky' Lee Chong",
+      "ms": "Só durante a missão Farewell 'Chunky' Lee Chong · Excludente com Chinatown Homicide: salve antes",
+      "tip": "Arme a bomba no Perennial do Chunky. O carro dele aparece em dois pontos: entre na área pelo lado oposto ao que você estacionou, pra ele fugir pro carro certo.\n[▶ Vídeo](https://youtu.be/CXy0DFc1Xj8?t=73)"
+    },
+    {
+      "id": 315717,
+      "t": "Reasonable Consumption",
+      "g": 1,
+      "w": "Van Heist",
+      "ms": "Só durante a missão Van Heist",
+      "tip": "Depois de iniciar, entrar em outro veículo (ou no mesmo duas vezes) cancela. Pegue antes um Linerunner no porto ou o caminhão de bombeiro em frente ao posto e raspe o Securicar numa parede até os guardas saírem."
+    },
+    {
+      "id": 315719,
+      "t": "Meeting Toni",
+      "g": 1,
+      "w": "Cipriani's Chauffeur",
+      "ms": "Faça antes de Last Requests (senão a missão some)",
+      "tip": "Automática."
+    },
+    {
+      "id": 315754,
+      "t": "Proving One's Worth",
+      "g": 1,
+      "w": "Cipriani's Chauffeur",
+      "ms": "Só durante a missão Cipriani's Chauffeur",
+      "tip": "Mate os 4 primeiros atacantes do Toni sem sair do carro (toca um ding de bônus) e depois mais 6 Tríades. No GTA III motorista não faz drive-by: atropele."
+    },
+    {
+      "id": 379226,
+      "t": "Excess Baggage",
+      "g": 1,
+      "w": "Dead Skunk in the Trunk",
+      "ms": "Só durante a missão Dead Skunk in the Trunk · Excludente com Band of Brothers: salve antes",
+      "tip": "Provoque os Forelli antes e prenda-os no pátio cercado do Marty Chonks (feche o portão), ou bloqueie um com um Coach. Depois vá ao ferro-velho pela plataforma cinza à beira-mar, sob os trilhos, onde a IA se perde.\n**Cuidado:** se usou o glitch do Borgnine antecipado em Cipriani's Chauffeur, ela não dispara."
+    },
+    {
+      "id": 451583,
+      "t": "Band of Brothers",
+      "g": 1,
+      "w": "Dead Skunk in the Trunk",
+      "ms": "Só durante a missão Dead Skunk in the Trunk · Excludente com Excess Baggage: salve antes",
+      "tip": "Faça por último (dá $5 mil por carro destruído). Pegue o caminhão do porto e empurre os carros dos Forelli do cais pra água."
+    },
+    {
+      "id": 320428,
+      "t": "Takers",
+      "g": 1,
+      "ms": "Faça antes de Last Requests (senão a missão some)",
+      "tip": "Automática."
+    },
+    {
+      "id": 320437,
+      "t": "My True Colors",
+      "g": 1,
+      "w": "The Getaway",
+      "wm": 1,
+      "ms": "Só durante a missão The Getaway",
+      "tip": "Subornos no beco ao norte do banco e no telhado do diner (suba com Patriot ou Perennial). Se já fez o Vigilante de Portland, os 2 subornos do esconderijo resolvem. Pare virado de volta antes de chegar ao banco."
+    },
+    {
+      "id": 399102,
+      "t": "The Crook, the Thief, His Wife & Her Lover",
+      "g": 2,
+      "tip": "Faça antes de Last Requests, enquanto a Máfia não está hostil. Combine com Vertigo."
+    },
+    {
+      "id": 399103,
+      "t": "Vertigo",
+      "g": 2,
+      "w": "Cinematic",
+      "ms": "Planeje antes de começar as missões do Marty (todas numa sessão, câmera cinemática)",
+      "tip": "A câmera muda com Select. Não faça outras missões entre as do Marty. O telefone só toca das 9h às 19h: salvar no esconderijo (pula 6 h) pode, recarregar não. Salve num slot novo e use Pay 'n' Spray se o carro estiver pra explodir."
+    },
+    {
+      "id": 324117,
+      "t": "A Quick Job",
+      "g": 3,
+      "w": "Taking Out The Laundry",
+      "ms": "Só durante a missão Taking Out The Laundry",
+      "tip": "Compre Uzis antes e atire nas vans de dentro do carro, ou use as granadas. O terceiro caminhão pode ir direto pro mar com você dentro: a missão passa antes de você afogar."
+    },
+    {
+      "id": 419428,
+      "t": "My Hands Are Clean",
+      "g": 3,
+      "w": "Taking Out The Laundry",
+      "ms": "Só durante a missão Taking Out The Laundry",
+      "tip": "Roube cada van e bata até explodir, ou jogue no mar (dá pra empurrar a pé). Dá pra fazer em menos de 3 min e pegar junto com A Quick Job."
+    },
+    {
+      "id": 324332,
+      "t": "Back Alley Brawl",
+      "g": 3,
+      "w": "The Pick-Up",
+      "wm": 1,
+      "ms": "Só durante a missão The Pick-Up",
+      "tip": "Tem que matar os Tríades a pé; explodir o caminhão com eles dentro não conta. Granadas resolvem, ou bloqueie dois becos com veículos grandes e vá no taco."
+    },
+    {
+      "id": 324425,
+      "t": "Welcome to the Family",
+      "g": 4,
+      "w": "Salvatore's Called A Meeting",
+      "tip": "Automática."
+    },
+    {
+      "id": 327445,
+      "t": "It's Party Time",
+      "g": 4,
+      "w": "Chaperone",
+      "wm": 1,
+      "ms": "Só durante a missão Chaperone",
+      "tip": "Quando a SWAT começar a batida, atire num policial e num SWAT e descarregue num carro até explodir. Depois fuja com a Maria."
+    },
+    {
+      "id": 327446,
+      "t": "Perfect Spy",
+      "g": 4,
+      "w": "Cutting the Grass",
+      "ms": "Só durante a missão Cutting the Grass · Excludente com Fare Game: salve antes",
+      "tip": "Vá direto da mansão do Salvatore pra Portland Harbor e espere afastado do ponto final; mate o Curly Bob quando ele chegar.\n[📍 Ponto seguro](https://imgur.com/a/prmrMd6)"
+    },
+    {
+      "id": 453667,
+      "t": "Fare Game",
+      "g": 4,
+      "w": "Cutting the Grass",
+      "ms": "Só durante a missão Cutting the Grass · Excludente com Perfect Spy: salve antes",
+      "tip": "O Borgnine só destrava depois de 100 corridas de táxi. Com ele sem dano, pare atrás do táxi amarelo: o Curly Bob entra sozinho, nem precisa buzinar."
+    },
+    {
+      "id": 327447,
+      "t": "Bloodbath at Chinatown",
+      "g": 3,
+      "w": "Triads and Tribulations",
+      "ms": "Só durante a missão Triads and Tribulations",
+      "tip": "Sem dica nos comentários. Leve colete e munição e limpe as ruas em volta antes de ir aos alvos."
+    },
+    {
+      "id": 443130,
+      "t": "Chinese Delivery",
+      "g": 3,
+      "w": "Triads and Tribulations",
+      "ms": "Só durante a missão Triads and Tribulations · Excludente com Restricted Area: salve antes",
+      "tip": "Mate o último alvo estando dentro da Fish Factory."
+    },
+    {
+      "id": 443131,
+      "t": "Restricted Area",
+      "g": 3,
+      "w": "Triads and Tribulations",
+      "ms": "Só durante a missão Triads and Tribulations · Excludente com Chinese Delivery: salve antes",
+      "tip": "Do morro atrás da fábrica, atraia o alvo até o muro e mate com granada ou lança-chamas através dele. Encostar no muro a pé já conta como entrar. Tem AK atrás do restaurante do Toni."
+    },
+    {
+      "id": 335106,
+      "t": "Cleaning Out the Trash",
+      "g": 3,
+      "tip": "Automática."
+    },
+    {
+      "id": 452275,
+      "t": "No Bumps on the Road",
+      "g": 3,
+      "w": "Blow Fish",
+      "wm": 1,
+      "ms": "Só durante a missão Blow Fish",
+      "tip": "Saia do pátio do 8-Ball virando forte à esquerda pelo estacionamento de carros, nunca pela estrada de terra. Desligue os 60 FPS (registram dano fantasma). Não entre em outro veículo antes da explosão."
+    },
+    {
+      "id": 335107,
+      "t": "Silent Scope",
+      "g": 4,
+      "w": "Bomb Da Base: Act II",
+      "tip": "Pegue a pílula de adrenalina perto do armazém (câmera lenta) e baixe a sensibilidade do analógico pra mirar."
+    },
+    {
+      "id": 335112,
+      "t": "One-Man Army",
+      "g": 4,
+      "w": "Bomb Da Base: Act II",
+      "ms": "Só durante a missão Bomb Da Base: Act II",
+      "tip": "**Mais citado:** colete cheio, 125 de vida, pegue a pílula de adrenalina e invada o navio com AK ou Uzi.\n**Alternativas:** bloquear a rampa com um caminhão de bombeiro na diagonal, ou usar o Cheetah blindado do Turismo.\n**Cuidado:** só precisa matar quem está no navio. Não desça a rampa toda, senão o guarda da esquerda pula na água e a missão falha."
+    },
+    {
+      "id": 335113,
+      "t": "Rare Cars - Cheetah",
+      "g": 5,
+      "w": "Last Requests",
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "Em Chaperone há um Cheetah parado em Atlantic Quays: pegue, falhe a missão (exploda a limusine) e guarde. Também aparece com criminosos do Vigilante. O Cheetah de Last Requests não conta."
+    },
+    {
+      "id": 369895,
+      "t": "Rare Cars - Banshee",
+      "g": 5,
+      "w": "Last Requests",
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "Aparece na concessionária perto da oficina do 8-Ball. É o mesmo carro que você vai querer pra VIP Delivery."
+    },
+    {
+      "id": 452120,
+      "t": "A Miracle!",
+      "g": 5,
+      "w": "Last Requests",
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "Desligue o widescreen (jogo e patch) e reinicie o jogo. Pegue um Coach e dê voltas entre a ponte Callahan bloqueada e o Punk Noodles, em Chinatown, com o emulador acelerado. A maioria achou em 5 a 20 min."
+    },
+    {
+      "id": 456484,
+      "t": "Against All Odds",
+      "g": 5,
+      "w": "Last Requests",
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "Ligue e desligue o Vigilante até o criminoso estar num Blista: bem mais rápido que o Bombeiro. No GTA III o Blista é uma minivan, não o compacto dos outros jogos."
+    },
+    {
+      "id": 362138,
+      "t": "Welcome to Staunton Island",
+      "g": 4,
+      "w": "Last Requests",
+      "tip": "Automática. Antes de passar, confira os alertas do painel: várias conquistas de Portland fecham aqui."
+    },
+    {
+      "id": 362139,
+      "t": "Fast Escape",
+      "g": 4,
+      "w": "Last Requests",
+      "ms": "Só durante a missão Last Requests",
+      "tip": "Pule todas as cutscenes. Sai junto com No Sleep Till Brooklyn."
+    },
+    {
+      "id": 369896,
+      "t": "No Sleep Till Brooklyn",
+      "g": 4,
+      "w": "Last Requests",
+      "ms": "Só no começo de um jogo novo",
+      "tip": "**Básico:** uma sessão só, sem salvar no meio. O pessoal fecha entre 35 e 48 min, então tem folga.\n**Pule:** Pump-Action Pimp, The Fuzz Ball, Dead Skunk in the Trunk e The Getaway (não liberam Last Requests). Nada de telefone, Marty ou El Burro.\n**⚠ PCSX2:** tem relato de Cipriani's Chauffeur travando com patch de widescreen ligado. Desligue o patch antes da run.\n**Começo:** pegue uma pistola dos Triads ou de um policial logo na Give Me Liberty. Viatura com porta destrancada dá espingarda (cerca de 1 em 3). Se não vier, muita gente reinicia.\n**Rota:**\n• Don't Spank Ma Bitch Up: atropele o traficante, sem taco.\n• Drive Misty For Me: buzine e saia do carro, que ela corre até você. Use carro de 4 portas.\n• Mike Lips e Cipriani's Chauffeur: dirija com calma pra não chamar a polícia.\n• Chunky Lee Chong: mate de longe com a pistola.\n• Van Heist (a mais odiada): exploda um carro perto do Securicar. Perto demais explode a van, longe demais quase não dá dano. Mate os policiais por perto e nunca dê ré. Alternativa segura: ambulância do hospital, do jeito normal.\n• Taking Out the Laundry: compre Uzi 2x na Ammu-Nation (granada ajuda). A rota das vans é aleatória.\n• The Pick-Up: colete e AK atrás da casa do Toni, depois drive-by.\n• Triads and Tribulations: AK ou granada de fora da fábrica, pelos fundos/portão.\n• Cutting the Grass: táxi pro Curly Bob. Desligar o widescreen do jogo aumenta o tráfego e ajuda a achar táxi.\n• Bomb Da Base II: adrenalina + sniper é o mais seguro. Com o cansaço depois de 30+ min a mira desanda, então guarde tempo pra pílula.\n• Last Requests: corra pro barco sem cair na água.\n**Combo:** dá pra pegar a Starting a Game - Pistol na mesma run.\n[▶ Run de 35min18 (Fenghuang19)](https://youtu.be/SD8JaXMce2E)"
+    },
+    {
+      "id": 379096,
+      "t": "Chinatown Racer",
+      "g": 6,
+      "w": "Turismo",
+      "wm": 1,
+      "tip": "Banshee ou Infernus. Não pare no marcador: encoste num dos Cheetahs pra largar já andando. Decore os atalhos entre postes e use o truque da câmera nas retas. Faça antes da Máfia ficar hostil; o Turismo pode ser repetido depois."
+    },
+    {
+      "id": 449379,
+      "t": "Bring Me Back My 1997",
+      "g": 6,
+      "w": "Turismo",
+      "wm": 1,
+      "tip": "Quase unânime: Borgnine (o táxi vermelho), que aguenta batida de frente. Dirija limpo e deixe os rivais se acidentarem. Como o Turismo pode ser repetido, dá pra voltar com um Rhino e destruir os rivais na largada."
+    },
+    {
+      "id": 379286,
+      "t": "Twisted Firestarter",
+      "g": 6,
+      "w": "Trial By Fire",
+      "ms": "Só durante a missão Trial By Fire",
+      "tip": "O bônus vem de matar os Tríades na quadra de basquete. Se pararem de nascer, mude de lugar."
+    },
+    {
+      "id": 384842,
+      "t": "Portland's Diablos",
+      "g": 6,
+      "tip": "Não exploda o Mr. Whoopee em I Scream You Scream: ele vale pro Import/Export de Portland."
+    },
+    {
+      "id": 452582,
+      "t": "Avid Reader",
+      "g": 6,
+      "w": "Big'n'Veiny",
+      "ms": "Só durante a missão Big'n'Veiny",
+      "tip": "O cronômetro só começa quando você entra na van: antes, empurre-a até a árvore perto da ponte. Faça cedo, antes das gangues."
+    },
+    {
+      "id": 452583,
+      "t": "Master of Shortcuts",
+      "g": 6,
+      "w": "Big'n'Veiny",
+      "ms": "Só durante a missão Big'n'Veiny",
+      "tip": "Empurre a van com um caminhão de bombeiro até perto do destino antes de entrar nela. Se for pela rota de atalho dos vídeos, ela tem 41 revistas: pule uma.\n[▶ Rota](https://www.youtube.com/watch?v=bpidyVebrng)"
+    },
+    {
+      "id": 365954,
+      "t": "Goodfella No More",
+      "g": 7,
+      "w": "Sayonara Salvatore",
+      "tip": "Automática. A Máfia fica hostil depois dela: termine o que der em Portland antes."
+    },
+    {
+      "id": 365955,
+      "t": "Against the Mob",
+      "g": 7,
+      "w": "Sayonara Salvatore",
+      "ms": "Só durante a missão Sayonara Salvatore",
+      "tip": "**Mais fácil:** espere em frente à porta verde do Luigi's com o taco e bata em todo mundo assim que ela abrir; o Salvatore morre ao sair.\n**Alternativa:** atropelá-lo com o caminhão de bombeiro que fica perto da prensa.\n**Cuidado:** pegar qualquer outra arma apaga o ícone.\n[▶ Vídeo](https://youtu.be/xq2ELtyJsFY)"
+    },
+    {
+      "id": 385487,
+      "t": "You Sunk!",
+      "g": 7,
+      "w": "Paparazzi Purge",
+      "ms": "Só durante a missão Paparazzi Purge · Excludente com Car Accident, Clean Shot: salve antes",
+      "tip": "O barco da polícia tem metralhadora própria e sobra tempo. Desligue os 60 FPS, senão a missão fica quase impossível."
+    },
+    {
+      "id": 385488,
+      "t": "Car Accident",
+      "g": 7,
+      "w": "Paparazzi Purge",
+      "ms": "Só durante a missão Paparazzi Purge · Excludente com You Sunk!, Clean Shot: salve antes",
+      "tip": "Bloqueie com um carro a escada do píer sul, onde ele desembarca: ele fica preso e você atira. Se a lancha não aparecer, navegue até carregar outra área e volte."
+    },
+    {
+      "id": 452601,
+      "t": "Clean Shot",
+      "g": 7,
+      "w": "Paparazzi Purge",
+      "ms": "Só durante a missão Paparazzi Purge · Excludente com You Sunk!, Car Accident: salve antes",
+      "tip": "O sniper às vezes não dá dano suficiente. Use M16 (tem um numa garagem de Staunton) ou lança-foguetes da escada ao lado do prédio da Asuka, antes de ele começar a andar.\n[▶ Vídeo](https://www.youtube.com/watch?v=gBA3CjI0GcE)"
+    },
+    {
+      "id": 385884,
+      "t": "Anytime, Anywhere",
+      "g": 7,
+      "w": "Payday For Ray",
+      "wm": 1,
+      "ms": "Só durante a missão Payday For Ray",
+      "tip": "Bateu, reinicie. Referência: 3º orelhão com ~1:37 a 1:40 e último com 1:02 ou mais (1:00 exato não contou pra um jogador).\n[▶ Vídeo](https://www.youtube.com/watch?v=98fLYkmD5r8)"
+    },
+    {
+      "id": 400476,
+      "t": "Little Tokyo",
+      "g": 7,
+      "tip": "Automática."
+    },
+    {
+      "id": 385886,
+      "t": "Tanner's Nightmare",
+      "g": 7,
+      "w": "Two-Faced Tanner",
+      "ms": "Só durante a missão Two-Faced Tanner · e antes de Grand Theft Aero",
+      "tip": "Caminhão de bombeiro: empurre o carro do Tanner pro mar ou capote e atropele. Socos contam como arma. Um Rhino guardado também resolve."
+    },
+    {
+      "id": 400007,
+      "t": "Police Brutality",
+      "g": 8,
+      "w": "Kanbu Bust-out",
+      "ms": "Só durante a missão Kanbu Bust-out",
+      "tip": "Pare em frente à cela antes de seguir. Faça numa passada e recarregue pra fazer a de tempo, se precisar."
+    },
+    {
+      "id": 400008,
+      "t": "A Worthy Gaijin",
+      "g": 8,
+      "w": "Kanbu Bust-out",
+      "ms": "Só durante a missão Kanbu Bust-out",
+      "tip": "Viatura; a delegacia fica logo ao lado do início. Deixe o Kanbu no banco da frente: no de trás ele trava na entrada do dojo.\n[▶ Vídeo](https://www.youtube.com/watch?v=zdo6tiYtFGY)"
+    },
+    {
+      "id": 400011,
+      "t": "Back to the Roots",
+      "g": 8,
+      "w": "Grand Theft Auto",
+      "wm": 1,
+      "ms": "Só durante a missão Grand Theft Auto",
+      "tip": "Sobra tempo; o difícil é estacionar na garagem. Dá pra fazer junto com Mint Condition. Um Blista sempre aparece perto e serve de carro rápido."
+    },
+    {
+      "id": 452616,
+      "t": "Mint Condition",
+      "g": 8,
+      "w": "Grand Theft Auto",
+      "wm": 1,
+      "ms": "Só durante a missão Grand Theft Auto",
+      "tip": "Deixe antes um carro rápido perto da garagem de entrega; com dois funciona, com três um some. Truque da câmera ajuda a não bater."
+    },
+    {
+      "id": 452617,
+      "t": "Mercy for the Cartel",
+      "g": 8,
+      "w": "Deal Steal",
+      "ms": "Só durante a missão Deal Steal",
+      "tip": "Fique dentro de um carro rodando em círculos (no leste do estacionamento) enquanto o parceiro Yakuza mata todos; fora do carro ele trava. Explosão causada pelos tiros deles não conta como sua. Atropelar pedestre cancela."
+    },
+    {
+      "id": 413420,
+      "t": "Quick Punishment",
+      "g": 8,
+      "w": "Shima",
+      "wm": 1,
+      "ms": "Só durante a missão Shima",
+      "tip": "O tempo real precisa ficar em ~4:28 por causa da cutscene. Infernus, Banshee ou Yakuza Stinger do estacionamento do cassino; drive-by nos Diablos; volte pela ponte Callahan. Chegue aos marcadores quase parado, sem estacionar.\n[▶ Vídeo](https://www.youtube.com/watch?v=Msp6Sd9QTdg)"
+    },
+    {
+      "id": 411024,
+      "t": "Yakuza Connection",
+      "g": 8,
+      "ms": "Faça antes de Waka-Gashira Wipeout! (senão a missão some)",
+      "tip": "Automática. Termine todas antes de Waka-Gashira Wipeout!."
+    },
+    {
+      "id": 411025,
+      "t": "Spanking Yardies",
+      "g": 8,
+      "w": "Smack Down",
+      "wm": 1,
+      "ms": "Só durante a missão Smack Down",
+      "tip": "Pura sorte de spawn. Cada morte faz nascer outro Yardie: vá só no que aparecer perto. Matar primeiro o do parque ajudou alguns."
+    },
+    {
+      "id": 456460,
+      "t": "The Best Bartender",
+      "g": 9,
+      "w": "Silence the Sneak",
+      "ms": "Só durante a missão Silence the Sneak",
+      "tip": "Molotov pela janela, de cima de um Yankee (o mais recomendado) ou do parapeito da rampa do Pay 'n' Spray. Depois mate o McAffrey fugindo com M16. Desligue os 60 FPS: o molotov sai baixo demais."
+    },
+    {
+      "id": 443135,
+      "t": "Defender",
+      "g": 9,
+      "w": "Arms Shortage",
+      "wm": 1,
+      "tip": "RPG e granadas nos carros. É também a hora de roubar o Rhino: não fale com o Phil ainda, bloqueie as duas portas do tanque (contêiner e Barracks OL) e aperte triângulo na frente dele. Guarde na garagem."
+    },
+    {
+      "id": 419391,
+      "t": "Bus Driver",
+      "g": 9,
+      "w": "Evidence Dash",
+      "wm": 1,
+      "ms": "Só durante a missão Evidence Dash",
+      "tip": "**Regra:** as 6 provas têm que ser pegas dentro do mesmo ônibus, nunca a pé. Não precisa destruir a picape (ela é indestrutível).\n**Antes:** ache um Bus (Chinatown, ou voltas no estádio de Aspatria com um Coach, widescreen desligado) e guarde na garagem.\n**Durante:** a 1ª batida dá 2 estrelas, use os subornos do Vigilante. Conserte na garagem (não cabe no Pay 'n' Spray) e bloqueie o caminho da picape em vez de persegui-la.\n**No fim:** pra alguns só destravou depois de explodir o ônibus."
+    },
+    {
+      "id": 425875,
+      "t": "A Fishing Place",
+      "g": 9,
+      "w": "Gone Fishing",
+      "wm": 1,
+      "ms": "Só durante a missão Gone Fishing",
+      "tip": "Tire metade da vida do barco sem afundá-lo: ele foge pra praia. Mate-o na areia e entre no barco dele (Ghost Missing); nem precisa navegar.\n[▶ Rota rápida](https://www.youtube.com/watch?v=OJcAdouXLdE)"
+    },
+    {
+      "id": 426160,
+      "t": "Control Shot",
+      "g": 9,
+      "w": "Plaster Blaster",
+      "ms": "Só durante a missão Plaster Blaster",
+      "tip": "Exploda as ambulâncias (Pay 'n' Spray logo ao lado pra limpar estrelas) e termine com granadas a pé."
+    },
+    {
+      "id": 444059,
+      "t": "The Quiet Man",
+      "g": 10,
+      "w": "Liberator",
+      "wm": 1,
+      "ms": "Só durante a missão Liberator",
+      "tip": "Guarde um Cartel Cruiser na garagem, atropele os Colombianos dentro da cerca e mate o último, na garagem, no taco. Colete é obrigatório. Pegar o AK que cai quebra a conquista."
+    },
+    {
+      "id": 456478,
+      "t": "Afraid of Heights",
+      "g": 10,
+      "w": "Waka-Gashira Wipeout!",
+      "ms": "Só durante a missão Waka-Gashira Wipeout!",
+      "tip": "Do penúltimo andar, lança-foguetes no teto embaixo do Kenji. O jogo só avisa que ele morreu quando você volta pro carro."
+    },
+    {
+      "id": 462753,
+      "t": "Done Nothing Wrong",
+      "g": 10,
+      "w": "A Drop in the Ocean",
+      "ms": "Só durante a missão A Drop in the Ocean",
+      "tip": "Deixe o avião soltar mais pacotes antes de coletar. Um Barracks OL ou o Rhino guardado aguenta o FBI na volta."
+    },
+    {
+      "id": 444064,
+      "t": "On Your Feet",
+      "g": 10,
+      "w": "A Drop in the Ocean",
+      "ms": "Só durante a missão A Drop in the Ocean",
+      "tip": "Tenha 4+ subornos no esconderijo, colete e vida cheios e a corrida infinita do Paramédico. Atraque perto do prédio da Asuka e corra pelos becos até o esconderijo. Não pule quando uma viatura vier na sua direção. Mais fácil fazer separada de Done Nothing Wrong."
+    },
+    {
+      "id": 444217,
+      "t": "Workaround",
+      "g": 9,
+      "w": "Marked Man",
+      "ms": "Só durante a missão Marked Man · Excludente com Public Transportation, Headlong Rush, Spread Your Wings: salve antes",
+      "tip": "Sobra tempo (um jogador chegou com 20 s mesmo com a câmera ruim do túnel). Se não disparar, salve, reinicie e refaça."
+    },
+    {
+      "id": 445028,
+      "t": "Public Transportation",
+      "g": 9,
+      "w": "Marked Man",
+      "ms": "Só durante a missão Marked Man · Excludente com Workaround, Headlong Rush, Spread Your Wings: salve antes",
+      "tip": "Entrada do metrô em Belleville, entre o prédio do Donald Love e o cassino. Siga de Staunton South até o terminal de Shoreside; com Infernus sobram ~30 s."
+    },
+    {
+      "id": 449376,
+      "t": "Headlong Rush",
+      "g": 9,
+      "w": "Marked Man",
+      "ms": "Só durante a missão Marked Man · Excludente com Workaround, Public Transportation, Spread Your Wings: salve antes",
+      "tip": "De graça com o Cheetah blindado do Turismo ou um Rhino. Sem eles, derrube os agentes com sniper de longe."
+    },
+    {
+      "id": 462755,
+      "t": "Spread Your Wings",
+      "g": 9,
+      "w": "Marked Man",
+      "ms": "Só durante a missão Marked Man · Excludente com Workaround, Public Transportation, Headlong Rush: salve antes",
+      "tip": "Leve o Dodo antes e decole da ponte Callahan: dali é reta até Shoreside. Deixar o Dodo perto do aeroporto e só usar no fim não contou.\n[▶ Vídeo](https://www.youtube.com/watch?v=y2JWX3-1oD4)"
+    },
+    {
+      "id": 444216,
+      "t": "Bent Cop Blues",
+      "g": 9,
+      "w": "Marked Man",
+      "tip": "Deixou de ser perdível: dá pra pegar depois de zerar. Rende o Patriot blindado, útil em várias outras."
+    },
+    {
+      "id": 448207,
+      "t": "Flying License",
+      "g": 10,
+      "w": "Grand Theft Aero",
+      "ms": "Só durante a missão Grand Theft Aero",
+      "tip": "Decole do aeroporto, voe até Staunton, pouse e siga rodando até a obra. Atravessar dirigindo a ponte Shoreside–Staunton desativa a conquista; dá pra só saltar a parte levadiça voando 3 a 4 s."
+    },
+    {
+      "id": 462754,
+      "t": "Mission Impossible",
+      "g": 10,
+      "w": "Grand Theft Aero",
+      "ms": "Só durante a missão Grand Theft Aero",
+      "tip": "Use o Patriot blindado do Ray. Estacione em cima de cada Colombiano, saia e gire a câmera com o analógico direito: eles morrem sem contar como sua morte. Comece pelo do M16, à esquerda. Na obra, pule o muro com a van do hangar. Não atropele pedestres.\n[▶ Vídeo](https://www.youtube.com/watch?v=F2zpvePxdy4)"
+    },
+    {
+      "id": 448212,
+      "t": "Step Ahead",
+      "g": 10,
+      "w": "Escort Service",
+      "wm": 1,
+      "ms": "Só durante a missão Escort Service",
+      "tip": "Fique longe do carro-forte: assim os inimigos não nascem. Chato, mas trivial.\n[▶ Vídeo](https://www.youtube.com/watch?v=835L1-kH4qg)"
+    },
+    {
+      "id": 448213,
+      "t": "A Small Stash",
+      "g": 10,
+      "w": "Escort Service",
+      "wm": 1,
+      "ms": "Só durante a missão Escort Service",
+      "tip": "Fica na grama ao lado do carro-forte, no início da missão. Se não aparecer, recarregue. Pode falhar se você já tiver M16: gaste a munição antes.\n[📍 Local](https://ibb.co/m88fzdr)"
+    },
+    {
+      "id": 450218,
+      "t": "Multitasking",
+      "g": 10,
+      "w": "Escort Service",
+      "wm": 1,
+      "ms": "Só durante a missão Escort Service",
+      "tip": "Corra ao aeroporto de Shoreside e pegue os pacotes de lá; o carro-forte para quando você se afasta e volta a andar quando você volta."
+    },
+    {
+      "id": 464787,
+      "t": "No Easy Way Out",
+      "g": 10,
+      "w": "Decoy",
+      "wm": 1,
+      "ms": "Só durante a missão Decoy",
+      "tip": "Depois da pintura saem tanques. Vá ao aeroporto fora da estrada e dê voltas no terreno plano até o tempo acabar."
+    },
+    {
+      "id": 448428,
+      "t": "Loyalty for the Right Price",
+      "g": 10,
+      "tip": "Deixou de ser perdível. Depois de Decoy, é só ir ao marcador do Love."
+    },
+    {
+      "id": 445966,
+      "t": "Three Stooges",
+      "g": 11,
+      "w": "Bait",
+      "wm": 1,
+      "ms": "Só durante a missão Bait",
+      "tip": "Patriot do Ray. Passe primeiro pelo carro mais distante e deixe o mais perto do Pay 'n' Spray te ver por último. Se um desistir, saia e entre de novo na armadilha que eles voltam a seguir.\n[▶ Vídeo](https://youtu.be/YYXeILkLAco)"
+    },
+    {
+      "id": 445958,
+      "t": "Caffeine Mayhem",
+      "g": 11,
+      "w": "Espresso-2-Go!",
+      "ms": "Só durante a missão Espresso-2-Go!",
+      "tip": "O tempo só começa na 1ª barraca. Com o Patriot do Ray, atravesse as barracas sem descer; comece por Shoreside. Um jogador fez em 3:10.\n[▶ Vídeo](https://www.youtube.com/watch?v=FqxdrC68bBI)"
+    },
+    {
+      "id": 448431,
+      "t": "Farewell, Asuka",
+      "g": 11,
+      "tip": "Automática."
+    },
+    {
+      "id": 449065,
+      "t": "Small Cruise",
+      "g": 11,
+      "w": "S.A.M.",
+      "ms": "Só durante a missão S.A.M.",
+      "tip": "Pegue o barco, derrube o avião e volte com o mesmo barco ao mesmo píer."
+    },
+    {
+      "id": 449066,
+      "t": "Landlubber",
+      "g": 11,
+      "w": "S.A.M.",
+      "ms": "Só durante a missão S.A.M.",
+      "tip": "Tanque ou carro rápido até o aeroporto, RPG no avião, e volte rodando. Cuidado com a ponte levadiça erguida."
+    },
+    {
+      "id": 470589,
+      "t": "My Lucky Shot",
+      "g": 11,
+      "w": "S.A.M.",
+      "ms": "Só durante a missão S.A.M.",
+      "tip": "Posicione-se como no vídeo, mire contando os postes e dispare em 1:17, sem esperar ver o avião.\n[▶ Vídeo](https://youtu.be/Ok3tGgENscM?t=733)"
+    },
+    {
+      "id": 449375,
+      "t": "A Dish Served Cold",
+      "g": 12,
+      "w": "The Exchange",
+      "wm": 1,
+      "tip": "As armas do esconderijo funcionam na missão: pegue os pacotes antes. Tem um lança-foguetes na casa do Toni perto da represa."
+    },
+    {
+      "id": 464788,
+      "t": "Invulnerable",
+      "g": 12,
+      "w": "The Exchange",
+      "wm": 1,
+      "ms": "Só durante a missão The Exchange",
+      "tip": "Estacione um Rhino bem colado no marcador (longe dele, ele some). Pegue as armas do esconderijo de Shoreside, limpe o chão com o tanque e os do alto com sniper, e derrube o helicóptero com lança-foguetes. O Patriot do Ray também ajuda."
+    },
+    {
+      "id": 449377,
+      "t": "Liberty City Belongs to Me",
+      "g": 13,
+      "tip": "Rhino de Arms Shortage, ou roube um dos soldados com 6 estrelas."
+    },
+    {
+      "id": 453668,
+      "t": "Flawless Victory",
+      "g": 14,
+      "w": "Bling-bling Scramble",
+      "ms": "Só durante a missão Bling-bling Scramble",
+      "tip": "Destruir os rivais não falha a missão: espere-os perto do 1º ou 2º checkpoint e use lança-foguetes (5 foguetes por $25 mil no Phil, depois de Arms Shortage) ou o Rhino. Depois pegue os 15 sem pressa."
+    },
+    {
+      "id": 439393,
+      "t": "Carmageddon",
+      "g": 14,
+      "w": "Uzi Rider",
+      "ms": "Só durante a missão Uzi Rider",
+      "tip": "Tenha Uzi com munição antes: receber uma Uzi nova desliga a conquista. Atropele os Diablos sem sair do carro."
+    },
+    {
+      "id": 439394,
+      "t": "Holiday Season",
+      "g": 14,
+      "w": "Gangcar Round-up",
+      "ms": "Só durante a missão Gangcar Round-up",
+      "tip": "Guarde antes um Mafia Sentinel e um Diablo Stallion na garagem; pegue o Yakuza Stinger na obra perto do esconderijo. A garagem conserta o carro."
+    },
+    {
+      "id": 443849,
+      "t": "Rude Boy Driver",
+      "g": 14,
+      "tip": "Automática. Kingdom Come deixa os Yardies hostis: faça o Paramédico de Staunton antes."
+    },
+    {
+      "id": 443850,
+      "t": "Die, Peeg Dog, Die!",
+      "g": 14,
+      "w": "Kingdom Come",
+      "wm": 1,
+      "ms": "Só durante a missão Kingdom Come · as missões de telefone do Courtney podem ser repetidas, na ordem",
+      "tip": "Com um Rhino estacionado lá fica trivial. As missões de telefone do Courtney podem ser repetidas, na ordem.\n[▶ Sem tanque](https://youtu.be/z4FaZNius1Y)"
+    },
+    {
+      "id": 464695,
+      "t": "Just Wear Red",
+      "g": 15,
+      "w": "Uzi Money",
+      "ms": "Só durante a missão Uzi Money",
+      "tip": "Patriot do Ray ou qualquer carro: rode devagar em círculos e atire só nos de roxo. Se os Purple Nines não aparecerem, é um bug conhecido do save.\n[🔧 Correção](https://gtaforums.com/topic/978436-purple-nines-glitch-fix-ps2-savegame-repair/)"
+    },
+    {
+      "id": 465254,
+      "t": "Reckless Driving",
+      "g": 15,
+      "w": "Rigged to Blow",
+      "ms": "Só durante a missão Rigged to Blow",
+      "tip": "Salte do penhasco à esquerda caindo perto da entrada do túnel e atravesse-o. Referências: entrar no túnel por volta de 5:30 e sair com 1:15 a 1:20. O túnel é sorte de trânsito."
+    },
+    {
+      "id": 465569,
+      "t": "A Little Greed",
+      "g": 15,
+      "w": "Bullion Run",
+      "ms": "Só durante a missão Bullion Run",
+      "tip": "Infernus da missão anterior (policial não consegue abrir a porta). O ícone aparece quando você já pegou o suficiente."
+    },
+    {
+      "id": 465571,
+      "t": "Boyz n the Hood",
+      "g": 15,
+      "tip": "Automática."
+    },
+    {
+      "id": 465572,
+      "t": "Batting Contest",
+      "g": 15,
+      "w": "Rumble",
+      "wm": 1,
+      "ms": "Só durante a missão Rumble",
+      "tip": "Suba na frente do capô de um táxi e bata de lá: eles não alcançam. Outra opção: câmera de cima e um de cada vez no taco."
+    },
+    {
+      "id": 420080,
+      "t": "All-Terrain Vehicle",
+      "g": 16,
+      "w": "Patriot Playground",
+      "tip": "Se pegar a de tempo na primeira vez que passar, esta pode não disparar: recarregue um save sem a missão feita."
+    },
+    {
+      "id": 420081,
+      "t": "I Know All the Sidewalk Cracks",
+      "g": 16,
+      "w": "Patriot Playground",
+      "tip": "Siga a rota do vídeo abaixo, mais fácil que a outra. No checkpoint 11, passe a borda e volte com calma.\n[▶ Rota](https://www.youtube.com/watch?v=nSoCofIz-PU)"
+    },
+    {
+      "id": 410993,
+      "t": "Through the Roof",
+      "g": 16,
+      "w": "Multistorey Mayhem",
+      "tip": "Automática."
+    },
+    {
+      "id": 425879,
+      "t": "Flying High",
+      "g": 16,
+      "w": "Multistorey Mayhem",
+      "tip": "Salte entre os andares em vez de descer as rampas.\n[▶ Rota](https://www.youtube.com/watch?v=IEP4v9VlaMQ)"
+    },
+    {
+      "id": 425877,
+      "t": "Central Park Ride",
+      "g": 16,
+      "w": "A Ride in the Park",
+      "tip": "Comece com o Landstalker da missão; quem reiniciou com outro Landstalker não recebeu."
+    },
+    {
+      "id": 425878,
+      "t": "Off-Road King",
+      "g": 16,
+      "w": "A Ride in the Park",
+      "tip": "Uma das mais difíceis do set.\n**Rota:** a de speedrun (vídeo abaixo).\n**Freios:** só freio de mão, menos nos checkpoints 4 e 5, que se pega colado no muro.\n**Ponte:** pegue o 9 de frente e devagar, senão capota.\n**FPS:** opiniões divergem entre 30 e 60; teste os dois.\n[▶ Rota](https://www.youtube.com/watch?v=E7PjJP0NiqE)"
+    },
+    {
+      "id": 467561,
+      "t": "Scenic Route",
+      "g": 16,
+      "w": "Gripped!",
+      "tip": "Automática."
+    },
+    {
+      "id": 467562,
+      "t": "Defying Gravity",
+      "g": 16,
+      "w": "Gripped!",
+      "tip": "Depois do checkpoint 15, pegue primeiro o mais alto e só depois os de baixo. Não faça na chuva.\n[▶ Rota do zramy1](https://youtu.be/2m1-26sSLCc)"
+    },
+    {
+      "id": 451580,
+      "t": "Hidden Packages - Portland",
+      "g": 17,
+      "tip": "Dois só dão pra pegar depois de liberar Staunton (ou por glitch). Com 30 pacotes no total, o esconderijo passa a dar granadas."
+    },
+    {
+      "id": 451581,
+      "t": "Hidden Packages - Staunton Island",
+      "g": 17,
+      "tip": "O set conta aqui o pacote da ponte pra Shoreside (guias contam 35). Dá pra pegá-lo de Dodo."
+    },
+    {
+      "id": 451582,
+      "t": "Hidden Packages - Shoreside Vale",
+      "g": 17,
+      "tip": "Deixe 5 (os do aeroporto são ideais) pra Multitasking."
+    },
+    {
+      "id": 396357,
+      "t": "Starting a Game - Pistol",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "Dá pra tomar a pistola dos Tríades logo no início de Give Me Liberty.\n[▶ Rota](https://youtu.be/cxyN-fU68S8)"
+    },
+    {
+      "id": 385874,
+      "t": "Starting a Game - Shotgun",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "Entrar numa viatura dá escopeta automática. Vá à delegacia de Portland: as viaturas paradas às vezes estão destrancadas (~30%). Desligar o widescreen faz aparecer mais viatura na rua."
+    },
+    {
+      "id": 397265,
+      "t": "Starting a Game - Uzi and Armor",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "Os dois ficam no telhado ao lado do depósito de ônibus. Não precisa da rampa: suba no carro, pule o portão, suba o cascalho e corra (~46 s).\n[▶ Rota](https://youtu.be/T1d0gu36Y6o)"
+    },
+    {
+      "id": 420775,
+      "t": "Starting a Game - Molotov",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "No túnel atrás do Supa Save, com os mendigos. Rota rápida: pela delegacia, entre as árvores e desce a escada (~45 s).\n[▶ Rota](https://youtu.be/6LII_TdSqzQ)"
+    },
+    {
+      "id": 420777,
+      "t": "Starting a Game - AK47 and Armor",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "Use o pickup atrás da casa do Toni, em Saint Mark's, e não o do telhado perto do Joey (no do Toni, ~51 s).\n[▶ Rota](https://youtu.be/8fBiSV0DgYE)"
+    },
+    {
+      "id": 420776,
+      "t": "Starting a Game - Flamethrower",
+      "g": 18,
+      "ms": "Só no começo de um jogo novo",
+      "tip": "Leve o carro até a escada da estação do trem elevado (~30 s) e siga a pé pelos trilhos até o telhado da Head Radio.\n[▶ Rota](https://youtu.be/05j1M79sb60)"
+    },
+    {
+      "id": 470588,
+      "t": "Up Your Arsenal",
+      "g": 19,
+      "tip": "O detonador só sai na oficina de bombas de Shoreside. Tem que estar com todas as armas no inventário ao mesmo tempo."
+    },
+    {
+      "id": 449472,
+      "t": "It's Time to Get High - Portland",
+      "g": 19,
+      "tip": "Pegue em sequência, sem outros itens no meio. Inclui a pílula do esconderijo, que vem do Paramédico.\n[▶ Locais](https://www.youtube.com/watch?v=RFYjAxCF9EU)"
+    },
+    {
+      "id": 450217,
+      "t": "It's Time to Get High - Staunton Island",
+      "g": 19,
+      "tip": "Mesma lógica de Portland: em sequência, numa sessão.\n[▶ Locais](https://www.youtube.com/watch?v=RFYjAxCF9EU)"
+    },
+    {
+      "id": 462479,
+      "t": "It's Time to Get High - Shoreside Vale",
+      "g": 19,
+      "tip": "Mesma lógica de Portland: em sequência, numa sessão.\n[▶ Locais](https://www.youtube.com/watch?v=RFYjAxCF9EU)"
+    },
+    {
+      "id": 442317,
+      "t": "Industrial Vehicles Collector",
+      "g": 20,
+      "tip": "O Mr. Whoopee sai de I Scream You Scream se você não explodi-lo."
+    },
+    {
+      "id": 442318,
+      "t": "Emergency Vehicles Collector",
+      "g": 20,
+      "tip": "Ao entregar o último, não saia do cais antes de receber o dinheiro, senão não registra. O Rhino de Arms Shortage completa a lista e depois libera tanques ali."
+    },
+    {
+      "id": 448210,
+      "t": "Private Cars Collector",
+      "g": 20,
+      "tip": "Carros de passeio; os esportivos aparecem mais em Staunton e Shoreside."
+    },
+    {
+      "id": 449194,
+      "t": "Securicars Galore",
+      "g": 20,
+      "tip": "Não é no Import/Export: é a porta sem número na fileira de garagens ao lado do Kuruma estacionado. Securicar é raro no PS2; terminar o Import/Export de Portland ajuda."
+    },
+    {
+      "id": 424478,
+      "t": "Portland's Firefighter",
+      "g": 21,
+      "tip": "Faça cedo. Rodar o Bombeiro também serve pra caçar carro raro."
+    },
+    {
+      "id": 424479,
+      "t": "Staunton Island's Firefighter",
+      "g": 21,
+      "tip": "Faça assim que chegar em Staunton."
+    },
+    {
+      "id": 424480,
+      "t": "Shoreside Vale's Firefighter",
+      "g": 21,
+      "tip": "A que mais irrita: o tempo depende muito da sorte. Muitos usaram o glitch do cronômetro (vídeo).\n**Legitimamente:** leve o caminhão pra perto de Pike Creek e reinicie até o 1º carro sair em Pike Creek, na represa ou no aeroporto. Acelere até juntar ~3 min de reserva e use os saltos aeroporto→Wichita e Cedar Grove→represa. O caminhão quase não explode.\n[▶ Glitch do cronômetro](https://youtu.be/skN3eK3hWkQ)"
+    },
+    {
+      "id": 425012,
+      "t": "Portland's Police",
+      "g": 21,
+      "tip": "Truque do pause: perto do carro do criminoso, pause e despause; ele para e desce. A garagem do esconderijo conserta a viatura. Carro fantasma não conta."
+    },
+    {
+      "id": 425013,
+      "t": "Staunton Island's Police",
+      "g": 21,
+      "tip": "Mesmo truque do pause; o Rhino guardado também funciona."
+    },
+    {
+      "id": 425014,
+      "t": "Shoreside Vale's Police",
+      "g": 21,
+      "tip": "Mesmo truque do pause. Com as 3 ilhas feitas, os subornos dos esconderijos resolvem From Rags to Riches."
+    },
+    {
+      "id": 425874,
+      "t": "Police Legend",
+      "g": 21,
+      "tip": "Faça em Portland antes da Máfia ficar hostil (as escopetas deles destroem a viatura), com o truque do pause. Em Staunton, a Enforcer nas avenidas longas também dá certo. Perdeu a viatura? Pegue outra rápido na delegacia.\n[▶ Vídeo](https://youtu.be/Fki8ZOwc1iY)"
+    },
+    {
+      "id": 449475,
+      "t": "Portland's Ambulance",
+      "g": 21,
+      "tip": "Faça logo no começo do jogo. Busque primeiro o paciente mais distante: o primeiro define o bônus de tempo. Sem pressa nas curvas. Desmapeie o botão de sair do veículo pra não perder a sequência. Dá corrida infinita."
+    },
+    {
+      "id": 449474,
+      "t": "Staunton Island's Ambulance",
+      "g": 21,
+      "tip": "**Quando:** depois de Grand Theft Aero (a Yakuza toma a obra) e antes de Kingdom Come (Yardies hostis).\n**Preparação:** arranque as portas traseiras raspando de ré numa parede, 3 toques curtos.\n**Hospital:** entre pela grama ou pela escada, devagar, e volte por Liberty Campus, longe da obra.\n**Ritmo:** leva ~1 h. O tempo sobra; o inimigo é o dano na ambulância."
+    },
+    {
+      "id": 449476,
+      "t": "Shoreside Vale's Ambulance",
+      "g": 21,
+      "tip": "**Quando:** assim que chegar em Shoreside, antes das missões da obra da Asuka (o Cartel ainda só tem pistola e Uzi).\n**Rota:** use a represa pra chegar a Wichita Gardens, nunca o túnel. Nas curvas em S, câmera de cima pros Colombianos não nascerem.\n**Leitura:** após cada entrega, siga rumo ao aeroporto pra ver no radar onde estão os pacientes."
+    },
+    {
+      "id": 452272,
+      "t": "Portland's Taxi Driver",
+      "g": 21,
+      "tip": "Tem que ser táxi de verdade: o truque de virar táxi com outro carro não conta. Vá até 100 corridas pra destravar o Borgnine (pedido em Fare Game). Faça cedo."
+    },
+    {
+      "id": 452273,
+      "t": "Staunton Island's Taxi Driver",
+      "g": 21,
+      "tip": "Não tem contador na tela, mas dispara na 35ª. Táxi de verdade, de novo."
+    },
+    {
+      "id": 452274,
+      "t": "Shoreside Vale's Taxi Driver",
+      "g": 21,
+      "tip": "Truque de tempo: com destino ruim (The Park, North West Towers), bata o táxi até o passageiro fugir, conserte no Pay 'n' Spray e pegue outro; o bônus de tempo fica. Destinos bons: aeroporto, represa, hospital, Import/Export."
+    },
+    {
+      "id": 466404,
+      "t": "Toys vs. Gangs",
+      "g": 22,
+      "tip": "Sem dica específica; a de Portland com os Mafia Sentinels é a mais tranquila."
+    },
+    {
+      "id": 466331,
+      "t": "Dedicated RC Player",
+      "g": 22,
+      "tip": "Faça a Mafia Massacre: antes de iniciar, empilhe uns 5 Mafia Sentinels no trânsito. Bem mais fácil que a Diablo Destruction."
+    },
+    {
+      "id": 456485,
+      "t": "Blood in the Streets",
+      "g": 23,
+      "tip": "As piores são as de headshot (sniper e M16): faça no nível da rua com vida e colete cheios e ajuste a sensibilidade do analógico. Se falhar, a Rampage muda pra um local alternativo."
+    },
+    {
+      "id": 472325,
+      "t": "Quick Fury",
+      "g": 23,
+      "tip": "Rampage de escopeta de 8 veículos em Belleville Park: empilhe 7 carros antes, jogue uma granada e pegue o ícone logo em seguida."
+    },
+    {
+      "id": 472326,
+      "t": "Careful Psycho",
+      "g": 23,
+      "tip": "A de sniper dos Yardies em Staunton: eles nem atiram de volta."
+    },
+    {
+      "id": 472335,
+      "t": "It's a Bird, It's a Plane",
+      "g": 24,
+      "tip": "Sai naturalmente com as Hardcore Jumping das três ilhas."
+    },
+    {
+      "id": 472336,
+      "t": "The Ugly Duckling",
+      "g": 24,
+      "tip": "No aeroporto tem um Dodo fixo perto dos helicópteros e um salto único na grama: ganhe velocidade, puxe o analógico pra baixo e salte."
+    },
+    {
+      "id": 472876,
+      "t": "Portland's Hardcore Jumping",
+      "g": 24,
+      "tip": "Banshee. Siga a ordem do vídeo; outros preferem deixar o mais difícil por último, porque mesmo capotando o salto conta. O ícone só aparece no último salto.\n[▶ Ordem dos saltos](https://www.youtube.com/watch?v=83ydfpX6dKI)"
+    },
+    {
+      "id": 472877,
+      "t": "Staunton Island's Hardcore Jumping",
+      "g": 24,
+      "tip": "Só 4 saltos, com Pay 'n' Spray perto; costuma sair de primeira."
+    },
+    {
+      "id": 472878,
+      "t": "Shoreside Vale's Hardcore Jumping",
+      "g": 24,
+      "tip": "Cheetah (passa melhor pelos telhados do aeroporto). Ordem: base da represa, os 2 do Pay 'n' Spray, os 4 do aeroporto e a ponte quebrada por último. O ícone só aparece com 5 de 6 feitos."
+    },
+    {
+      "id": 472562,
+      "t": "Flipper",
+      "g": 24,
+      "tip": "Banshee no meio-fio em frente ao aeroporto, soltando o acelerador na batida. Costuma dar Frenzy e Stuntman junto.\n[▶ Vídeo](https://youtu.be/QZvQC6YhACA)"
+    },
+    {
+      "id": 472725,
+      "t": "Long Jump",
+      "g": 24,
+      "tip": "Ponte Callahan a toda velocidade pelo meio, saltando na divisória amarela e preta do fim. De Rhino, atirar pra trás dá impulso."
+    },
+    {
+      "id": 472726,
+      "t": "High Jump",
+      "g": 24,
+      "tip": "Rampa cinza perto do esconderijo de Portland, que joga por cima dos trilhos, com Infernus e boa corrida. Faça a 30 FPS (a 60 fica em ~40 pés)."
+    },
+    {
+      "id": 472728,
+      "t": "Frenzy",
+      "g": 24,
+      "tip": "Sai junto com Flipper, no mesmo meio-fio do aeroporto."
+    },
+    {
+      "id": 472729,
+      "t": "Stuntman",
+      "g": 24,
+      "tip": "Mesmo meio-fio do aeroporto; funciona com carro baixo (Banshee, não Stinger).\n[▶ Vídeo](https://youtu.be/QZvQC6YhACA)"
+    },
+    {
+      "id": 425009,
+      "t": "Wanted Man",
+      "g": 25,
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "Sai junto com Street War in Portland."
+    },
+    {
+      "id": 425010,
+      "t": "Interpol's Target",
+      "g": 25,
+      "ms": "Só antes de concluir A Drop in the Ocean",
+      "tip": "Lança-foguetes na rua do esconderijo até o FBI chegar; fuja pra dentro e use os subornos. De quebra, roube um carro do FBI pro guindaste."
+    },
+    {
+      "id": 425011,
+      "t": "Enemy Number One",
+      "g": 25,
+      "tip": "Sai junto com Street War in Shoreside Vale."
+    },
+    {
+      "id": 472301,
+      "t": "From Rags to Riches",
+      "g": 25,
+      "tip": "Complete o Vigilante nas 3 ilhas (subornos nos esconderijos), pegue 6 estrelas de Rhino e ande entre esconderijo e delegacia pegando subornos."
+    },
+    {
+      "id": 470632,
+      "t": "Street War in Portland",
+      "g": 25,
+      "ms": "Só antes de concluir Last Requests",
+      "tip": "30 pacotes escondidos destravam granadas no esconderijo. Fique no recuo do esconderijo, na entrada do Luigi's ou entre as janelas perto da Banshee (o helicóptero não acerta) jogando granadas. Depois saia de carro atrás de um bloqueio da SWAT."
+    },
+    {
+      "id": 470633,
+      "t": "Street War in Staunton Island",
+      "g": 25,
+      "ms": "Só antes de concluir A Drop in the Ocean",
+      "tip": "Fique no esconderijo e saia só pra atrair o FBI ao beco; entre pra pegar vida. Compre foguetes antes pros helicópteros."
+    },
+    {
+      "id": 471001,
+      "t": "Street War in Shoreside Vale",
+      "g": 25,
+      "tip": "Do telhado da Rampage de sniper, lança-foguetes nos helicópteros e granadas na rua (câmera de cima ajuda a mirar). Ou roube um tanque dos soldados e destrua os Barracks OL."
+    },
+    {
+      "id": 470595,
+      "t": "Whirlybird's Demise",
+      "g": 25,
+      "tip": "Só o M16 derruba (as outras armas não fazem efeito). Bom lugar: o terraço da Rampage do beco em frente ao Luigi's."
+    },
+    {
+      "id": 461861,
+      "t": "Absolute Boss",
+      "g": 13,
+      "tip": "Veja o ranking nas estatísticas quando estiver em Capo (4.000 a 4.999) e de novo em Boss. Pausar ou salvar faz disparar. Atirar num tanque com M16 sobe o ranking rápido. Trapaças derrubam o ranking."
+    },
+    {
+      "id": 461956,
+      "t": "Everything We Got",
+      "g": 26,
+      "tip": "Pump-Action Pimp, Fuzz Ball, Dead Skunk e The Getaway somem depois de Last Requests; as missões do Kenji somem depois de Waka-Gashira Wipeout; Two-Faced Tanner some depois de Grand Theft Aero. Visite as 3 garagens de Import/Export pra registrá-las. Parado em 99%: faça mais uma vez o nível 12 do Paramédico."
+    },
+    {
+      "id": 448208,
+      "t": "Flight Unlimited",
+      "g": 13,
+      "tip": "Pilote só com o D-pad (inverta cima/baixo se preferir). Quando aparecer vermelho na ponta do nariz, desça um pouco. Precisa pousar pra registrar.\n[📖 Como voar o Dodo](https://www.reddit.com/r/GTATrilogy/comments/rl0qur/how_to_fly_the_dodo_in_gta_iii/)"
+    },
+    {
+      "id": 467000,
+      "t": "Under the Bridge",
+      "g": 13,
+      "tip": "**Voando:** decole na pista sul, passe logo sob a Lift Bridge (não pelo vão que levanta), contorne Staunton pra Callahan e termine na ponte da represa. Evite os gatilhos de salto.\n**Sem saber voar:** dá pra taxiar o Dodo por baixo das três pontes, devagar (túnel até a represa, depois a Lift Bridge, depois a Callahan pelo lado do diner).\n[▶ Vídeo](https://www.youtube.com/watch?v=D61lunwCIHY)"
+    },
+    {
+      "id": 466325,
+      "t": "Getting Rid of Useless Stuff",
+      "g": 13,
+      "tip": "Inicie a Mafia Massacre e dirija o carrinho até a prensa."
+    },
+    {
+      "id": 466326,
+      "t": "Crush 'n Burn",
+      "g": 13,
+      "tip": "Infernus, Cheetah ou Cartel Cruiser intactos. Em saves avançados vários recebiam $124; num jogo novo saiu $125."
+    },
+    {
+      "id": 466914,
+      "t": "Slam Dunk",
+      "g": 13,
+      "tip": "Decole do cais de pedra à direita da prensa e caia dentro dela. Não saia do Dodo: sair mata na hora e cancela.\n[▶ Vídeo](https://youtu.be/lwcTggeu0H4)"
+    },
+    {
+      "id": 396781,
+      "t": "Survival",
+      "g": 13,
+      "tip": "Com exatamente 68 de vida, jogue um molotov aos seus pés: fica com 1. Com colete, uma granada a média distância gasta o colete antes."
+    },
+    {
+      "id": 449473,
+      "t": "Lonely No More",
+      "g": 13,
+      "tip": "Pague uma prostituta: a vida passa de 100 até 125."
+    },
+    {
+      "id": 448211,
+      "t": "Dirty Money",
+      "g": 13,
+      "tip": "Vem com o progresso."
+    },
+    {
+      "id": 452116,
+      "t": "Filthy Rich",
+      "g": 13,
+      "tip": "Vem com o progresso."
+    },
+    {
+      "id": 419413,
+      "t": "The Moon",
+      "g": 13,
+      "tip": "Atire na Lua com o sniper."
+    },
+    {
+      "id": 425892,
+      "t": "What Are You Doing Here?",
+      "g": 13,
+      "tip": "No estacionamento de Bedford Point usado em Kingdom Come: suba de carro a escada do beco, salte pro telhado e desça no beco de trás. Chegue bem perto da placa."
+    },
+    {
+      "id": 448209,
+      "t": "Where It All Started",
+      "g": 13,
+      "tip": "Atrás dos morros ao norte de Shoreside, sem colisão: só sobrevoe. Combina com Remember the Name.\n[▶ Vídeo](https://www.youtube.com/watch?v=9fjTJiBGqdQ)"
+    },
+    {
+      "id": 466915,
+      "t": "Remember the Name",
+      "g": 13,
+      "tip": "Pra não travar: emulador em 4:3 e resolução nativa, e não encoste na borda do mapa. Voe de Dodo de Shoreside pro nordeste olhando o radar.\n[▶ Vídeo](https://youtu.be/1QP5ZhuJ9Uc)"
+    }
+  ]
+}

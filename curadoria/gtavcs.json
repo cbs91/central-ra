@@ -1,0 +1,1009 @@
+{
+  "id": "gtavcs",
+  "titulo": "GTA Vice City Stories",
+  "console": "PlayStation 2",
+  "sets": [
+    2762
+  ],
+  "nomes_sets": {
+    "2762": "Jogo base"
+  },
+  "wiki": "https://gta.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História",
+    "Missões de veículo",
+    "Stand de tiro do Phil",
+    "Crash! e Rush!",
+    "Roupas",
+    "Império",
+    "Time trials · BMX",
+    "Time trials · Sanchez",
+    "Time trials · Quadriciclo",
+    "Time trials · Jet ski",
+    "Turismo",
+    "Missões de checkpoint",
+    "Extras",
+    "Balões vermelhos",
+    "Rampages, saltos e apreensões",
+    "Veículos especiais",
+    "Easter eggs"
+  ],
+  "truques": "**Sumir com o trânsito:** entregue vários carros na lista de apreensão do Civil Assets (depois de liberar a ilha leste) ou faça rodadas de cafetão em Little Havana até o tráfego quase sumir. Salve antes de começar a lista pra poder repetir. Vale pra Turismo, time trials e checkpoints.\n**Moto de corredor:** vá ao início de qualquer corrida de moto do Turismo sem começar, mate um corredor e pegue a moto dele antes da missão falhar. Ela faz curvas bem mais fechadas e é a chave dos Playgrounds.\n**Começar com outro veículo:** missões que começam ao entrar num veículo aceitam o mesmo modelo estacionado na área de gatilho.\n**Largada rápida:** estacione no primeiro checkpoint, fique ao lado do veículo e atire na moto de um corredor: a corrida começa na hora.\n**Mira:** sensibilidade do analógico entre 50% e 75% ajuda no stand de tiro; mouse mapeado no PCSX2 é outra opção.\n**Jet ski e moto:** incline pra frente ou spamme cima no D-pad pra ganhar velocidade.",
+  "alertas": [
+    {
+      "t": "Veículos especiais: exigem rejogar missões que você já concluiu. Só com um save anterior a cada missão ou num jogo novo",
+      "fecha": 336220,
+      "c": [
+        336371,
+        336372,
+        336373,
+        336374,
+        336375,
+        336376,
+        336383,
+        336384,
+        336387
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "💾 Tem save antigo?",
+      "d": "Confira nos seus memory cards do PCSX2 se há um save de antes das missões dos veículos especiais (Truck Stop, Marked Men, Cholo Victory…). É o único jeito de pegar essas 9 sem recomeçar o jogo."
+    }
+  ],
+  "ligadas": [
+    [
+      336283,
+      336285,
+      336286
+    ],
+    [
+      336360,
+      336361,
+      336362
+    ],
+    [
+      336364,
+      336365,
+      336366,
+      336367,
+      336369,
+      336370
+    ],
+    [
+      336315,
+      336317,
+      336318,
+      336319,
+      336320,
+      336321,
+      336322
+    ],
+    [
+      336332,
+      336333,
+      336334,
+      336335
+    ],
+    [
+      336372,
+      336373
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 336202,
+      "t": "Oh Mary, Quite Contrary",
+      "g": 0,
+      "w": "Conduct Unbecoming"
+    },
+    {
+      "id": 336203,
+      "t": "A Brother in Arms",
+      "g": 0,
+      "w": "Marked Men"
+    },
+    {
+      "id": 336204,
+      "t": "Loud and Clear, Boss",
+      "g": 0,
+      "w": "Got Protection?"
+    },
+    {
+      "id": 336205,
+      "t": "I'm your gang boss now, Honey",
+      "g": 0,
+      "w": "To Victor, the Spoils"
+    },
+    {
+      "id": 336206,
+      "t": "How was I to Know Better?",
+      "g": 0,
+      "w": "Robbing the Cradle"
+    },
+    {
+      "id": 336207,
+      "t": "Lance T. Vance, T For Trust",
+      "g": 0,
+      "w": "The Audition"
+    },
+    {
+      "id": 336208,
+      "t": "The Manila Billa",
+      "g": 0,
+      "w": "Blitzkrieg"
+    },
+    {
+      "id": 336209,
+      "t": "You Stupid Gorilla",
+      "g": 0,
+      "w": "Turn on, Tune in, Bug out"
+    },
+    {
+      "id": 336210,
+      "t": "You passed stupid and kept on going",
+      "g": 0,
+      "w": "Where it Hurts Most"
+    },
+    {
+      "id": 336211,
+      "t": "Family Is What Matters",
+      "g": 0,
+      "w": "Light My Pyre"
+    },
+    {
+      "id": 336212,
+      "t": "I Love You Man, Like a Son, or a Dog",
+      "g": 0,
+      "w": "Havana Good Time"
+    },
+    {
+      "id": 336213,
+      "t": "What's Popping, Partner?",
+      "g": 0,
+      "w": "The Bum Deal"
+    },
+    {
+      "id": 336214,
+      "t": "Too Much Love in the Air",
+      "g": 0,
+      "w": "Kill Phil: Part 2"
+    },
+    {
+      "id": 336215,
+      "t": "Once You've Been With Reni, Nothing Compares",
+      "g": 0,
+      "w": "In the Air Tonight"
+    },
+    {
+      "id": 336216,
+      "t": "Gracias, Señor!",
+      "g": 0,
+      "w": "High Wire"
+    },
+    {
+      "id": 336217,
+      "t": "You're Done, You're Obsolete",
+      "g": 0,
+      "w": "Burning Bridges"
+    },
+    {
+      "id": 336218,
+      "t": "Si, Si...No problem",
+      "g": 0,
+      "w": "Farewell To Arms"
+    },
+    {
+      "id": 336219,
+      "t": "That's Why I Killed My Brother",
+      "g": 0,
+      "w": "Domo Arigato Domestoboto"
+    },
+    {
+      "id": 336220,
+      "t": "I'm Doing It for Me!",
+      "g": 0,
+      "w": "Last Stand"
+    },
+    {
+      "id": 336278,
+      "t": "AssHole in One",
+      "g": 0,
+      "w": "Home's on the Range",
+      "ms": "Só durante a missão Home's on the Range"
+    },
+    {
+      "id": 336221,
+      "t": "Joe le Taxi",
+      "g": 1
+    },
+    {
+      "id": 336222,
+      "t": "Police and Thieves in the Street (Oh Yeah)",
+      "g": 1
+    },
+    {
+      "id": 337481,
+      "t": "Fighting the Nation Without Their Guns and Ammunition",
+      "g": 1
+    },
+    {
+      "id": 336223,
+      "t": "Hot Child in Vice City",
+      "g": 1
+    },
+    {
+      "id": 336224,
+      "t": "You Say It's Urgent, so Urgent!",
+      "g": 1
+    },
+    {
+      "id": 336227,
+      "t": "Baby Hold On to Me",
+      "g": 1
+    },
+    {
+      "id": 336228,
+      "t": "We Didn't Start the Fire",
+      "g": 1
+    },
+    {
+      "id": 336229,
+      "t": "Fun Is in the Air",
+      "g": 1
+    },
+    {
+      "id": 336225,
+      "t": "Vice City! Vice Beaches!",
+      "g": 1
+    },
+    {
+      "id": 336226,
+      "t": "I'll Be Ready, Never You Fear",
+      "g": 1
+    },
+    {
+      "id": 336281,
+      "t": "Cause I'm Always Ready",
+      "g": 1
+    },
+    {
+      "id": 336230,
+      "t": "You Give Guns a Bad Name",
+      "g": 2
+    },
+    {
+      "id": 336282,
+      "t": "Oh, You're a Loaded Gun",
+      "g": 2
+    },
+    {
+      "id": 336283,
+      "t": "Oh, There's Nowhere to Run",
+      "g": 2,
+      "tip": "Baixe a **sensibilidade do analógico** pra 50–75% e decore a sequência de alvos (guia do GTASeriesVideos). Pré-mire onde o próximo alvo vai surgir. Mapear o analógico no **mouse** no PCSX2 deixa trivial pra quem mira bem com mouse."
+    },
+    {
+      "id": 336284,
+      "t": "No One Can Save Them",
+      "g": 2
+    },
+    {
+      "id": 336285,
+      "t": "The Damage Is Done",
+      "g": 2,
+      "tip": "Sem comentários no RA. A mesma receita do round 2 vale: sensibilidade baixa, decorar a ordem e pré-mirar."
+    },
+    {
+      "id": 336286,
+      "t": "Shot Through the Heart and You're to Blame",
+      "g": 2,
+      "tip": "Sem comentários no RA. Pontuação perfeita: sensibilidade baixa (50–75%), padrão decorado e pré-mira. Mouse no PCSX2 é a saída se o controle não der."
+    },
+    {
+      "id": 336251,
+      "t": "Hello, You Fool, I'll Crush You",
+      "g": 3
+    },
+    {
+      "id": 336324,
+      "t": "C'Mon Join the Joyride",
+      "g": 3
+    },
+    {
+      "id": 336325,
+      "t": "Be a Joyrider",
+      "g": 3
+    },
+    {
+      "id": 336231,
+      "t": "Beat Them",
+      "g": 4
+    },
+    {
+      "id": 336232,
+      "t": "Shady Business",
+      "g": 4
+    },
+    {
+      "id": 336233,
+      "t": "Pimp My Vic",
+      "g": 4
+    },
+    {
+      "id": 336234,
+      "t": "Running Wild",
+      "g": 4
+    },
+    {
+      "id": 336235,
+      "t": "So Many Pockets",
+      "g": 4
+    },
+    {
+      "id": 336236,
+      "t": "Going Dark",
+      "g": 4
+    },
+    {
+      "id": 336237,
+      "t": "We Built This City",
+      "g": 5
+    },
+    {
+      "id": 336238,
+      "t": "Ultimate Badass",
+      "g": 5
+    },
+    {
+      "id": 336239,
+      "t": "Crim Reaper",
+      "g": 5
+    },
+    {
+      "id": 336240,
+      "t": "Mack Daddy",
+      "g": 5
+    },
+    {
+      "id": 336241,
+      "t": "Smack Daddy",
+      "g": 5
+    },
+    {
+      "id": 336242,
+      "t": "Pirate Captain",
+      "g": 5
+    },
+    {
+      "id": 336243,
+      "t": "Heist Meister",
+      "g": 5
+    },
+    {
+      "id": 336287,
+      "t": "And Through It All They Offer Me Protection",
+      "g": 5
+    },
+    {
+      "id": 336288,
+      "t": "Chicks for Free",
+      "g": 5
+    },
+    {
+      "id": 336289,
+      "t": "You Do Have to Wear That Dress Tonight",
+      "g": 5
+    },
+    {
+      "id": 336290,
+      "t": "I Wanna Be Sedated",
+      "g": 5
+    },
+    {
+      "id": 336291,
+      "t": "Smooth Operator",
+      "g": 5
+    },
+    {
+      "id": 336292,
+      "t": "Big Money Make a Million Dreams",
+      "g": 5
+    },
+    {
+      "id": 336247,
+      "t": "Bicycle Race",
+      "g": 6
+    },
+    {
+      "id": 336351,
+      "t": "All I Wanna Do Is",
+      "g": 6
+    },
+    {
+      "id": 336352,
+      "t": "Bicycle, Bicycle, Bicycle",
+      "g": 6
+    },
+    {
+      "id": 336353,
+      "t": "I Want to Ride My Bicycle, Bicycle, Bicycle",
+      "g": 6
+    },
+    {
+      "id": 336354,
+      "t": "I Want to Ride My Bicycle",
+      "g": 6
+    },
+    {
+      "id": 336355,
+      "t": "I Want to Ride My Bike",
+      "g": 6
+    },
+    {
+      "id": 336356,
+      "t": "I Want to Ride It Where I Like",
+      "g": 6
+    },
+    {
+      "id": 336357,
+      "t": "Bicycle Race, Bicycle Race, Bicycle Race",
+      "g": 6
+    },
+    {
+      "id": 336358,
+      "t": "(I Want A) Bicycle Race",
+      "g": 6
+    },
+    {
+      "id": 336248,
+      "t": "Defying the Laws of Gravity",
+      "g": 7
+    },
+    {
+      "id": 336339,
+      "t": "She's Got a Chain That It Seems to Me",
+      "g": 7
+    },
+    {
+      "id": 336340,
+      "t": "Reminds Me of Childhood Memories",
+      "g": 7
+    },
+    {
+      "id": 336341,
+      "t": "Where Everything Was as Fresh as the Bright Blue Sky",
+      "g": 7
+    },
+    {
+      "id": 336342,
+      "t": "Now and Then When I See Her Seat",
+      "g": 7
+    },
+    {
+      "id": 336343,
+      "t": "She Takes Me Away to That Special Place",
+      "g": 7
+    },
+    {
+      "id": 336344,
+      "t": "And if I Ride Too Long, I'd Probably Break Down and Cry",
+      "g": 7
+    },
+    {
+      "id": 336345,
+      "t": "Where Do We Go?",
+      "g": 7
+    },
+    {
+      "id": 336346,
+      "t": "Oh, Where Do We Go Now?",
+      "g": 7
+    },
+    {
+      "id": 336347,
+      "t": "Oh, Where Do We Go?",
+      "g": 7
+    },
+    {
+      "id": 336348,
+      "t": "Now, Now, Now, Now, Now, Now, Now",
+      "g": 7
+    },
+    {
+      "id": 336349,
+      "t": "Sweet Bike o' Mine",
+      "g": 7
+    },
+    {
+      "id": 336350,
+      "t": "Sweet Dirty Bike",
+      "g": 7
+    },
+    {
+      "id": 336249,
+      "t": "I'm a Racing Quad Passing By",
+      "g": 8
+    },
+    {
+      "id": 336359,
+      "t": "Revvin' up Your Engine",
+      "g": 8
+    },
+    {
+      "id": 336360,
+      "t": "Listen to Her Howlin' Roar",
+      "g": 8,
+      "tip": "O quadriciclo perde a direção quando as rodas da frente saem do chão: corte **pela grama** nas curvas em vez de seguir a terra por fora. É repetição até o RNG da física colaborar."
+    },
+    {
+      "id": 336361,
+      "t": "Metal Under Tension",
+      "g": 8,
+      "tip": "Use o relevo da pista pra ganhar velocidade (rampas e descidas no ângulo certo)."
+    },
+    {
+      "id": 336362,
+      "t": "Beggin' You to Touch and Go",
+      "g": 8,
+      "tip": "Evite a rampa perto do fim da volta e pegue o checkpoint pelo lado."
+    },
+    {
+      "id": 336246,
+      "t": "Way Down in Kokomo",
+      "g": 9
+    },
+    {
+      "id": 336363,
+      "t": "Aruba, Jamaica, Ooh, I Wanna Take You",
+      "g": 9
+    },
+    {
+      "id": 336364,
+      "t": "Bermuda, Bahama, Come On Pretty Mama",
+      "g": 9,
+      "tip": "Use **freio de mão** nas curvas: tempo virando é tempo sem inclinar pra frente. Desvie das rampas e passe por baixo ou ao lado dos checkpoints."
+    },
+    {
+      "id": 336365,
+      "t": "Key Largo, Montego",
+      "g": 9,
+      "tip": "Desvie das rampas e pegue os checkpoints pelo lado. Esse é mais fácil que o 2, porque os checkpoints não vêm logo depois de rampa."
+    },
+    {
+      "id": 336366,
+      "t": "Baby, Why Don't We Go?",
+      "g": 9,
+      "tip": "Desvie das rampas e pegue os checkpoints pelo lado. Incline pra frente (ou spamme cima no D-pad) pra ganhar velocidade."
+    },
+    {
+      "id": 336367,
+      "t": "Ooh, I Wanna Take You Down to Kokomo",
+      "g": 9,
+      "tip": "Desvie das rampas e pegue os checkpoints pelo lado. Incline pra frente (ou spamme cima no D-pad) pra ganhar velocidade."
+    },
+    {
+      "id": 336368,
+      "t": "We'll Get There Fast",
+      "g": 9
+    },
+    {
+      "id": 336369,
+      "t": "And Then We'll Take It Slow",
+      "g": 9,
+      "tip": "Desvie das rampas e pegue os checkpoints pelo lado. Ondas na 2ª/3ª volta estragam a run: se vierem, recomece."
+    },
+    {
+      "id": 336370,
+      "t": "That's Where We Wanna Go",
+      "g": 9,
+      "tip": "O pior dos jet skis (gente levou mais de 1h). Nos canais o jet ski desacelera: **spamme cima no D-pad**, faça o mínimo de curvas e posicione rápido depois de cada checkpoint. Ondas derrubam o tempo; recomece quando aparecerem."
+    },
+    {
+      "id": 336245,
+      "t": "We Gonna Rock Down to Electric Avenue",
+      "g": 10
+    },
+    {
+      "id": 336315,
+      "t": "Here She Comes, Full Blast and Top Down",
+      "g": 10,
+      "tip": "Tempo apertado com trânsito pesado. Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336316,
+      "t": "Hot Shoe, Burnin' Down the Avenue",
+      "g": 10
+    },
+    {
+      "id": 336317,
+      "t": "Model Citizen Zero Discipline",
+      "g": 10,
+      "tip": "Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336318,
+      "t": "Ain't Nothin' Like It, Her Shiny Machine",
+      "g": 10,
+      "tip": "Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336319,
+      "t": "Got the Feel for the Wheel",
+      "g": 10,
+      "tip": "Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336320,
+      "t": "She's Blinding, I'm Flying",
+      "g": 10,
+      "tip": "Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336321,
+      "t": "Right Behind the Rear-View Mirror Now",
+      "g": 10,
+      "tip": "Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336322,
+      "t": "Got the Feeling, Power Steering",
+      "g": 10,
+      "tip": "Considerada impossível com trânsito: quem conseguiu reduziu o tráfego antes (lista de apreensão do Civil Assets ou várias rodadas de cafetão em Little Havana). Se o trânsito estiver atrapalhando, veja o truque de **sumir com o tráfego** em 'Truques'."
+    },
+    {
+      "id": 336323,
+      "t": "Pistons Popping, Ain't No Stopping Now",
+      "g": 10
+    },
+    {
+      "id": 336252,
+      "t": "Pretty in Pink",
+      "g": 11
+    },
+    {
+      "id": 336326,
+      "t": "Riding in a Material Way",
+      "g": 11,
+      "tip": "**Stoppie** nos orbes azuis, **wheelie** nos verdes, vermelhos de qualquer jeito. Rota usada: 6 primeiros no sentido anti-horário, escada, perímetro de cima, meio, escada rolante, zigue-zague na praça de alimentação. Mais aprendizado que sorte."
+    },
+    {
+      "id": 336327,
+      "t": "Don't Rock the Boat Baby",
+      "g": 11,
+      "tip": "O hovercraft gira com qualquer toque: toques curtos e leves. O tempo é próximo do exigido pela missão, então dá pra conseguir em poucas tentativas."
+    },
+    {
+      "id": 336328,
+      "t": "Don't Tip the Boat Over",
+      "g": 11,
+      "tip": "Tempo folgado e pouco trânsito. Mesmo cuidado com os toques curtos no hovercraft."
+    },
+    {
+      "id": 336329,
+      "t": "Fly, Vincent, Fly",
+      "g": 11
+    },
+    {
+      "id": 336330,
+      "t": "From the Ocean to the Sky!",
+      "g": 11,
+      "tip": "Sem comentários no RA. O Skimmer é lento: trace a rota mais reta entre os checkpoints e evite subir demais."
+    },
+    {
+      "id": 336331,
+      "t": "Hungry Like the Wolf",
+      "g": 11,
+      "tip": "O tempo já foi aumentado em 10 s. O Hunter é duro de controlar: decore a rota e evite correções bruscas."
+    },
+    {
+      "id": 336336,
+      "t": "Earth, Water & Wind",
+      "g": 11,
+      "tip": "Quase recorde mundial (WR é 3:54). Referências que funcionaram: entrar no jet ski entre 0:40 e 0:45 e no helicóptero entre 2:30 e 2:35. Ganhe o máximo no jet ski e pule a animação do barco subindo nele pela areia. Incline pra frente na moto e no jet ski."
+    },
+    {
+      "id": 336337,
+      "t": "And the Master of The Motorverse",
+      "g": 11,
+      "tip": "Muito depende do trânsito na parte da moto: cair uma vez custa caro. Recomece se a rua estiver cheia."
+    },
+    {
+      "id": 336338,
+      "t": "Caddy Shaky",
+      "g": 11
+    },
+    {
+      "id": 336332,
+      "t": "Up on the Roof",
+      "g": 11,
+      "tip": "Use uma **PCJ de corredor do Turismo** (veja 'Truques'): faz curvas bem mais fechadas e deixa o telhado viável. Estacione ela onde fica a PCJ da missão, desça e suba de novo pra começar com ela. Chuva: recarregue."
+    },
+    {
+      "id": 336333,
+      "t": "Out on the Street",
+      "g": 11,
+      "tip": "Sem comentários no RA. A PCJ de corredor do Turismo ajuda em todos os playgrounds."
+    },
+    {
+      "id": 336334,
+      "t": "Down in the Playground",
+      "g": 11,
+      "tip": "Há um vídeo de rota nos comentários do RA. [▶ Rota](https://youtu.be/m3f09O5pyk4)"
+    },
+    {
+      "id": 336335,
+      "t": "The Hot Concrete",
+      "g": 11,
+      "tip": "A PCJ de corredor do Turismo facilita muito. O pulo do prédio pro hotel é a parte mais difícil.\n[▶ Rota](https://youtu.be/V_hTn5smEQc)"
+    },
+    {
+      "id": 336250,
+      "t": "Don't Stop 'Til You Get a Hole in One",
+      "g": 12
+    },
+    {
+      "id": 337478,
+      "t": "Like Toy Soldiers",
+      "g": 12
+    },
+    {
+      "id": 337479,
+      "t": "It's the Eye of the Tiger",
+      "g": 12
+    },
+    {
+      "id": 337480,
+      "t": "I'm Gonna Go, Go, Go",
+      "g": 12
+    },
+    {
+      "id": 336254,
+      "t": "10 Red Balloons",
+      "g": 13
+    },
+    {
+      "id": 336255,
+      "t": "20 Floating in the Summer Sky",
+      "g": 13
+    },
+    {
+      "id": 336256,
+      "t": "30 Panic Bells, It's Red Alert!",
+      "g": 13
+    },
+    {
+      "id": 336257,
+      "t": "When 40 Red Balloons Go By",
+      "g": 13
+    },
+    {
+      "id": 336258,
+      "t": "50 Decision Street",
+      "g": 13
+    },
+    {
+      "id": 336259,
+      "t": "60 Ministers Meet",
+      "g": 13
+    },
+    {
+      "id": 336260,
+      "t": "70 Dreams I Have Had",
+      "g": 13
+    },
+    {
+      "id": 336261,
+      "t": "80 Knights of the Air",
+      "g": 13
+    },
+    {
+      "id": 336262,
+      "t": "90 Scramble in the Summer Sky",
+      "g": 13
+    },
+    {
+      "id": 336263,
+      "t": "As 99 Red Balloons Go By",
+      "g": 13
+    },
+    {
+      "id": 336244,
+      "t": "Now in the Street There Is Violence",
+      "g": 14
+    },
+    {
+      "id": 336279,
+      "t": "Might as Well Jump",
+      "g": 14
+    },
+    {
+      "id": 336280,
+      "t": "Go Ahead and Jump",
+      "g": 14
+    },
+    {
+      "id": 336253,
+      "t": "In Cars",
+      "g": 14
+    },
+    {
+      "id": 336371,
+      "t": "Charred Cholo",
+      "g": 15,
+      "w": "Cholo Victory",
+      "ms": "Exige rejogar a missão Cholo Victory : só com save anterior ou recomeçando o jogo",
+      "tip": "Com lança-chamas, tire o Cholo do Sabre sem deixar o Phil danificar muito o carro. Método mais simples relatado: roube o carro, leve pra garagem (a missão falha e o carro fica salvo), depois complete a missão normalmente e entre no carro guardado."
+    },
+    {
+      "id": 336372,
+      "t": "Don't Give It to the Drunkard",
+      "g": 15,
+      "w": "Truck Stop",
+      "ms": "Exige rejogar a missão Truck Stop : só com save anterior ou recomeçando o jogo",
+      "tip": "Tire o motorista com molotov/lança-chamas. Destruir o carro do Phil só funciona se você estiver **dentro** do Barracks na hora. O jeito mais seguro é o da água no vídeo.\n[▶ Vídeo](https://www.youtube.com/watch?v=asx38QYIUMk)"
+    },
+    {
+      "id": 336373,
+      "t": "I Got Protection Now",
+      "g": 15,
+      "w": "Truck Stop",
+      "ms": "Exige rejogar a missão Truck Stop : só com save anterior ou recomeçando o jogo",
+      "tip": "Em Truck Stop, com lança-chamas ou molotov, assuste os inimigos que chegam no **Admiral à prova de balas**, pegue o carro e fuja (a missão falha). Guarde na garagem e use esse Admiral em Got Protection? pra virar EP/PP.\n[▶ Vídeo](https://www.youtube.com/watch?v=sypj40FBkPI)"
+    },
+    {
+      "id": 336374,
+      "t": "Fallen For It",
+      "g": 15,
+      "w": "Marked Men",
+      "ms": "Exige rejogar a missão Marked Men : só com save anterior ou recomeçando o jogo",
+      "tip": "Em Marked Men, depois da emboscada, siga até o estaleiro com Stallions pretos atrás. Estacione a Walton perto do marcador, roube um Stallion parado com seta vermelha, guarde perto e então termine a missão. Os 2 Stallions da emboscada **não** contam."
+    },
+    {
+      "id": 336375,
+      "t": "'Cause That's My Fun Day",
+      "g": 15,
+      "w": "When Funday Comes",
+      "ms": "Exige rejogar a missão When Funday Comes : só com save anterior ou recomeçando o jogo",
+      "tip": "Faça o piloto do quadriciclo bater em você, mate-o e suba no quad **rápido, segurando X**, antes que ele termine as voltas.\n[▶ Vídeo](https://youtu.be/MwIqprZT5io)"
+    },
+    {
+      "id": 336376,
+      "t": "Should Have Run When You Could",
+      "g": 15,
+      "w": "Takin' Out the White-Trash",
+      "ms": "Exige rejogar a missão Takin' Out the White-Trash : só com save anterior ou recomeçando o jogo",
+      "tip": "Pegue um dos Bobcats que te perseguem e termine a missão dirigindo ele."
+    },
+    {
+      "id": 336377,
+      "t": "Papá Está Que Quema",
+      "g": 15
+    },
+    {
+      "id": 336378,
+      "t": "That Ain't Workin'",
+      "g": 15
+    },
+    {
+      "id": 336379,
+      "t": "That's the Way You Do It",
+      "g": 15
+    },
+    {
+      "id": 336380,
+      "t": "Ebony and White Cream",
+      "g": 15
+    },
+    {
+      "id": 336381,
+      "t": "I Said Methaphoricaly!",
+      "g": 15
+    },
+    {
+      "id": 336383,
+      "t": "Dawn of the Ventoso",
+      "g": 15,
+      "w": "Brawn of the Dead",
+      "ms": "Exige rejogar a missão Brawn of the Dead : só com save anterior ou recomeçando o jogo",
+      "tip": "A moto fica no telhado do shopping. Pare antes do último marcador (levar o Lance pra casa), deixe a moto perto e entre no marcador de carro; a conquista sai quando você sobe nela."
+    },
+    {
+      "id": 336384,
+      "t": "Jetmax, the Ultimate in Armored Boats",
+      "g": 15,
+      "w": "The Colonel's Coke",
+      "ms": "Exige rejogar a missão The Colonel's Coke : só com save anterior ou recomeçando o jogo",
+      "tip": "**Pule a cutscene final** na hora pra o Jetmax ficar fora da garagem e suba nele. Às vezes ele não aparece: refaça a missão."
+    },
+    {
+      "id": 336385,
+      "t": "Something Happened on the Way to Hotel",
+      "g": 15
+    },
+    {
+      "id": 336386,
+      "t": "Only Ride With Style, Darling",
+      "g": 15
+    },
+    {
+      "id": 336387,
+      "t": "Paint It Black",
+      "g": 15,
+      "w": "In the Air Tonight",
+      "ms": "Exige rejogar a missão In the Air Tonight : só com save anterior ou recomeçando o jogo",
+      "tip": "Com as 30 propriedades do império, os capangas pegam veículos e eles ficam pretos BP/PP. Monte negócios pros 6 modelos (Admiral, Idaho, Polaris V8, Stallion, Sabre Turbo, Landstalker), dirija cada um e depois termine In the Air Tonight."
+    },
+    {
+      "id": 336264,
+      "t": "Last Christmas, we had a blast",
+      "g": 16
+    },
+    {
+      "id": 336265,
+      "t": "Hello",
+      "g": 16
+    },
+    {
+      "id": 336266,
+      "t": "Is It Me You're Looking For?",
+      "g": 16
+    },
+    {
+      "id": 336267,
+      "t": "I Can See It in Your Eyes",
+      "g": 16
+    },
+    {
+      "id": 336268,
+      "t": "I Can See It in Your Smile",
+      "g": 16
+    },
+    {
+      "id": 336269,
+      "t": "Are You Somewhere Feeling Lonely?",
+      "g": 16
+    },
+    {
+      "id": 336270,
+      "t": "Or Is Someone Looking For You?",
+      "g": 16
+    },
+    {
+      "id": 336271,
+      "t": "'Cause I Wonder Where You Are",
+      "g": 16
+    },
+    {
+      "id": 336272,
+      "t": "And I Wonder What You Do",
+      "g": 16
+    },
+    {
+      "id": 336273,
+      "t": "But Let Me Start by Saying",
+      "g": 16
+    },
+    {
+      "id": 336274,
+      "t": "I Found You",
+      "g": 16
+    },
+    {
+      "id": 336275,
+      "t": "And You Too",
+      "g": 16
+    },
+    {
+      "id": 336276,
+      "t": "But Not You",
+      "g": 16
+    },
+    {
+      "id": 336277,
+      "t": "I Can Phil It, Collin in the Air Tonight",
+      "g": 16
+    }
+  ]
+}

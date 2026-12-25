@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central RetroAchievements</title>
+<meta name="description" content="Central RetroAchievements do cassiobs91: pontos, ranking, jogos masterizados, zerados, pendentes e painéis de caça com checklist, perdíveis e dicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="central.css">
+<link rel="stylesheet" href="painel.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="dash.js"></script>
+</head>
+<body>
+<main class="pagina">
+<div class="rc" lang="pt-BR">
+  <header class="rc-top" id="topo">
+    <div class="rc-foto" data-draw="foto"></div>
+    <div>
+      <h1>Central RetroAchievements</h1>
+      <div class="quem"><span data-draw="usuario">—</span> · membro desde <span data-draw="membro">—</span></div>
+    </div>
+    <button type="button" class="rc-anim" id="anim-toggle" aria-pressed="false"><span class="anim-off">⏸ Parar animações</span><span class="anim-on" hidden>▶ Ligar animações</span></button>
+  </header>
+  <div class="rc-faixa" aria-hidden="true"><div class="rc-faixa-in"><span>RETROACHIEVEMENTS ✦ HARDCORE ONLY ✦ CAÇA 2026 ✦ B1 · L2 · S3 ✦ NO SAVE STATES ✦ RETROACHIEVEMENTS ✦ HARDCORE ONLY ✦ CAÇA 2026 ✦ B1 · L2 · S3 ✦ NO SAVE STATES ✦&nbsp;</span><span>RETROACHIEVEMENTS ✦ HARDCORE ONLY ✦ CAÇA 2026 ✦ B1 · L2 · S3 ✦ NO SAVE STATES ✦ RETROACHIEVEMENTS ✦ HARDCORE ONLY ✦ CAÇA 2026 ✦ B1 · L2 · S3 ✦ NO SAVE STATES ✦&nbsp;</span></div></div>
+  <nav class="pc-abas" id="abas" data-draw="abas" aria-label="Seções da central"></nav>
+
+  <div id="visao-geral" data-aba="geral">
+  <p class="rc-take" id="resumo-frase">Você está no top <b data-draw="top" class="dash-skeleton">—</b>% do RetroAchievements, com <b data-draw="maestrias-frase" class="dash-skeleton">—</b> jogos masterizados. Mais perto de fechar: <b data-draw="prox">—</b>.</p>
+  <span class="rc-play" id="jogando" data-draw="presenca">—</span>
+
+  <div class="rc-kpis" id="kpis">
+    <div class="rc-card" id="kpi-pontos"><div class="lbl">Pontos hardcore</div><div class="big dash-skeleton" data-draw="pontos">—</div><div class="nota">+ <span data-draw="pontos-sc">—</span> em softcore</div></div>
+    <div class="rc-card" id="kpi-true"><div class="lbl">TruePoints (peso por raridade)</div><div class="big dash-skeleton" data-draw="true">—</div><div class="nota"><span data-draw="ratio">—</span>× os pontos normais</div></div>
+    <div class="rc-card" id="kpi-rank"><div class="lbl">Ranking geral</div><div class="big dash-skeleton" data-draw="rank">—</div><div class="nota">de <span data-draw="ranked">—</span> jogadores</div></div>
+    <div class="rc-card" id="kpi-premios"><div class="lbl">Masterizados · zerados (HC)</div><div class="big dash-skeleton"><span data-draw="mast">—</span> · <span data-draw="zer">—</span></div><div class="nota">prêmios no perfil</div></div>
+    <div class="rc-card" id="kpi-jogos"><div class="lbl">Jogos com progresso</div><div class="big dash-skeleton" data-draw="njogos">—</div><div class="nota"><span data-draw="nconq">—</span> conquistas em hardcore</div></div>
+  </div>
+
+  <section id="marcos">
+    <h2>Conquistas de caçador</h2>
+    <p class="sub">Seus marcos no estilo dos perfis de troféus, contando só o hardcore. No RA, masterizar um jogo é o equivalente a platinar; "mais difícil" usa a média de TruePoints por ponto do set.</p>
+    <div data-draw="marcos"></div>
+    <h3 class="mc-calh">Calendário do último ano</h3>
+    <div data-draw="calendario"></div>
+  </section>
+  </div>
+
+  <div data-aba="zerados" hidden>
+  <section id="zerados">
+    <h2>Jogos zerados</h2>
+    <p class="sub">Jogos que você zerou (prêmio de zerado) e ainda não masterizou. O progresso é o das conquistas do set; o tempo vai da primeira conquista em hardcore até o prêmio de zerado.</p>
+    <p class="rc-take">Você tem <b data-draw="z-n" class="dash-skeleton">—</b> jogos zerados sem maestria. Mais perto de masterizar: <b data-draw="z-perto">—</b> (faltam <b data-draw="z-faltam-perto">—</b>).</p>
+    <div class="rc-kpis" id="z-kpis">
+      <div class="rc-card"><div class="lbl">Zerados sem maestria</div><div class="big dash-skeleton" data-draw="z-k-n">—</div><div class="nota">jogos com prêmio de zerado</div></div>
+      <div class="rc-card"><div class="lbl">Conclusão média</div><div class="big dash-skeleton" data-draw="z-k-pct">—</div><div class="nota">das conquistas de cada set</div></div>
+      <div class="rc-card"><div class="lbl">Falta pra masterizar</div><div class="big dash-skeleton" data-draw="z-k-faltam">—</div><div class="nota">conquistas, somando todos</div></div>
+      <div class="rc-card"><div class="lbl">Tempo até zerar</div><div class="big dash-skeleton" data-draw="z-k-dias">—</div><div class="nota">típico (mediana)</div></div>
+    </div>
+    <h3 class="mc-calh">Progresso de cada um</h3>
+    <div class="rc-cons" data-draw="z-bars"></div>
+    <h3 class="mc-calh">Lista</h3>
+    <div class="rc-tab">
+      <table id="z-tabela">
+        <thead><tr>
+          <th data-field="titulo">Jogo</th>
+          <th data-field="console" class="col-opt">Console</th>
+          <th data-field="modo">Modo</th>
+          <th data-field="data_premio" class="num">Zerado em</th>
+          <th data-field="ganhas" class="num">Conquistas</th>
+          <th data-field="total" class="num col-opt">de</th>
+          <th data-field="pct_txt" class="num">%</th>
+          <th data-field="dias_txt" class="num col-opt">Tempo</th>
+        </tr></thead>
+        <tbody data-draw="z-linhas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="zerados-marcos">
+    <h2>Marcos dos zerados</h2>
+    <p class="sub">Os marcos dos jogos que você zerou e ainda não masterizou: números redondos, recordes, e o resumo por console e por ano.</p>
+    <div data-draw="zm-marcos"></div>
+  </section>
+  </div>
+
+  <div data-aba="masterizados" hidden>
+  <section id="masterizados">
+    <h2>Jogos masterizados</h2>
+    <p class="sub">Todos os jogos em que você ganhou a maestria: totais, tempo até masterizar e a lista completa.</p>
+    <div class="rc-kpis">
+      <div class="rc-card"><div class="lbl">Masterizados</div><div class="big dash-skeleton" data-draw="m-k-n">—</div><div class="nota">jogos com maestria</div></div>
+      <div class="rc-card"><div class="lbl">Conquistas</div><div class="big dash-skeleton" data-draw="m-k-conq">—</div><div class="nota">somando os sets</div></div>
+      <div class="rc-card"><div class="lbl">Pontos</div><div class="big dash-skeleton" data-draw="m-k-pts">—</div><div class="nota">em hardcore, só desses jogos</div></div>
+      <div class="rc-card"><div class="lbl">Tempo até masterizar</div><div class="big dash-skeleton" data-draw="m-k-dias">—</div><div class="nota">típico (mediana)</div></div>
+    </div>
+    <h3 class="mc-calh">Marcos e recordes</h3>
+    <div data-draw="marcos-mast"></div>
+    <h3 class="mc-calh">Por console</h3>
+    <div class="rc-cons" data-draw="m-bars"></div>
+    <h3 class="mc-calh">Lista</h3>
+    <div class="rc-tab">
+      <table id="m-tabela">
+        <thead><tr>
+          <th data-field="titulo">Jogo</th>
+          <th data-field="console" class="col-opt">Console</th>
+          <th data-field="data_premio" class="num">Masterizado em</th>
+          <th data-field="total" class="num">Conquistas</th>
+          <th data-field="pontos" class="num col-opt">Pontos</th>
+          <th data-field="dias_txt" class="num col-opt">Tempo</th>
+        </tr></thead>
+        <tbody data-draw="m-linhas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="revisados">
+    <h2>Sets revisados</h2>
+    <p class="sub">Jogos que você masterizou e depois ganharam conquistas novas no RA. Pegando o que falta em hardcore, a maestria volta a valer os 100%. Do que falta menos pro que falta mais.</p>
+    <div class="rc-lista" data-draw="revisados"></div>
+  </section>
+  </div>
+
+  <div data-aba="paineis" hidden>
+  <section id="paineis">
+    <h2>Painéis de caça</h2>
+    <p class="sub">Um painel detalhado por jogo, com checklist, perdíveis e dicas, aberto pelas abas lá em cima.</p>
+    <div class="rc-paineis">
+      <div class="rc-card rc-novo" id="painel-novo">Próximo jogo? Põe o ID no caca.json e pede pro Antigravity ou pro Gemini: “monta o painel do …”.</div>
+      <div class="rk-paineis" data-draw="paineis-cards"></div>
+    </div>
+    <p class="rc-extra">Também: <a href="https://claude.ai/artifact/YVXiPiTvJ8iq3uRWW5ceBb">Pacotes escondidos GTA III</a> · <a href="https://claude.ai/artifact/Puhh5kBLWKCMzXQmC7LQR5">Guia das 180 conquistas do GTA III</a> · Painéis antigos: <a href="https://claude.ai/artifact/PGwDneuWNsuAayu7TpBewu">GTA III</a>, <a href="https://claude.ai/artifact/7XXLjCg4AGBpo4nmvVfeKH">GTA SA</a></p>
+  </section>
+  </div>
+
+  <div data-aba="pendentes" hidden>
+  <section id="pendentes">
+    <h2>Jogos pendentes</h2>
+    <p class="sub">Jogos que você já começou e ainda não zerou nem masterizou, do mais perto de fechar ao mais longe.</p>
+    <div class="rc-kpis">
+      <div class="rc-card"><div class="lbl">Pendentes</div><div class="big dash-skeleton" data-draw="p-k-n">—</div><div class="nota">jogos em andamento</div></div>
+      <div class="rc-card"><div class="lbl">Conclusão média</div><div class="big dash-skeleton" data-draw="p-k-pct">—</div><div class="nota">das conquistas de cada set</div></div>
+      <div class="rc-card"><div class="lbl">Conquistas por fazer</div><div class="big dash-skeleton" data-draw="p-k-faltam">—</div><div class="nota">somando todos</div></div>
+      <div class="rc-card"><div class="lbl">Mais perto de fechar</div><div class="big dash-skeleton" style="white-space:normal;font-size:1.1rem" data-draw="p-k-perto">—</div><div class="nota">menos conquistas faltando</div></div>
+    </div>
+    <h3 class="mc-calh">Lista</h3>
+    <div class="rc-tab">
+      <table id="p-tabela">
+        <thead><tr>
+          <th data-field="titulo">Jogo</th>
+          <th data-field="console" class="col-opt">Console</th>
+          <th data-field="ganhas" class="num">Conquistas</th>
+          <th data-field="total" class="num col-opt">de</th>
+          <th data-field="faltam" class="num">Faltam</th>
+          <th data-field="pct_txt" class="num">%</th>
+          <th data-field="ultima" class="num col-opt">Última</th>
+        </tr></thead>
+        <tbody data-draw="p-linhas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="quase-la">
+    <h2>Quase lá</h2>
+    <p class="sub">Jogos com pelo menos metade das conquistas em hardcore e ainda sem 100%, do que falta menos para o que falta mais.</p>
+    <div class="rc-lista" data-draw="quase"></div>
+  </section>
+
+  <section id="parados">
+    <h2>Parados</h2>
+    <p class="sub">Jogos pendentes sem conquista nova há mais de <span data-draw="parado-meses">—</span> meses, do mais esquecido pro mais recente. Bom pra decidir o que retomar ou largar de vez.</p>
+    <div class="rc-lista" data-draw="parados"></div>
+  </section>
+  </div>
+
+  <div data-aba="geral">
+  <section id="ranking">
+    <h2>Evolução no ranking</h2>
+    <p class="sub">Um retrato por dia, gravado a cada atualização da central. A variação compara o primeiro dia registrado com o último.</p>
+    <div class="rc-kpis">
+      <div class="rc-card"><div class="lbl">Posição agora</div><div class="big dash-skeleton" data-draw="rk-agora">—</div><div class="nota">no ranking geral</div></div>
+      <div class="rc-card"><div class="lbl">Posições ganhas</div><div class="big dash-skeleton" data-draw="rk-var">—</div><div class="nota">desde <span data-draw="rk-desde">—</span></div></div>
+      <div class="rc-card"><div class="lbl">Pontos no período</div><div class="big dash-skeleton" data-draw="rk-pts">—</div><div class="nota">em hardcore</div></div>
+    </div>
+    <div class="rc-fig" style="min-height:120px;margin-top:var(--cds-gap-md)" data-draw="rk-graf"></div>
+  </section>
+
+  <section id="ritmo">
+    <h2>Pontos por mês</h2>
+    <p class="sub">Pontos das conquistas desbloqueadas em cada mês, pelo seu histórico.</p>
+    <div class="rc-fig" data-draw="mes"></div>
+  </section>
+
+  <section id="consoles">
+    <h2>Por console</h2>
+    <p class="sub">Conquistas em hardcore sobre o total dos jogos que você já começou em cada console.</p>
+    <div class="rc-cons" data-draw="cons"></div>
+  </section>
+
+  <section id="todos">
+    <h2>Todos os jogos</h2>
+    <div class="rc-filtros">
+      <input type="search" id="busca" placeholder="Buscar jogo…" aria-label="Buscar jogo">
+      <select class="dash-select" id="f-console" data-draw="sel-console" aria-label="Console"></select>
+    </div>
+    <div class="rc-tab">
+      <table id="tabela">
+        <thead><tr>
+          <th data-ord="titulo">Jogo</th>
+          <th data-ord="console" class="col-opt">Console</th>
+          <th data-ord="ganhas_hc" class="num">Conquistas</th>
+          <th data-ord="total" class="num col-opt">de</th>
+          <th data-ord="pct" class="num">%</th>
+          <th data-ord="premio">Prêmio</th>
+          <th data-ord="ultima" class="num col-opt">Última</th>
+        </tr></thead>
+        <tbody data-draw="linhas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="recentes">
+    <h2>Desbloqueios recentes</h2>
+    <div class="rc-lista rc-rec" data-draw="rec"></div>
+  </section>
+
+  <details id="sobre">
+    <summary>De onde vêm os números e como atualizar</summary>
+    <p>Tudo sai da Web API do RetroAchievements, coletado todo dia às 23h47 (horário de Brasília) pelo GitHub Actions deste repositório. Pra atualizar na hora: aba Actions › Atualizar Central › Run workflow.</p>
+    <p>“Pontos por mês” soma o histórico de desbloqueios, que pode ficar um pouco abaixo do total do perfil quando o RA rebaixa ou remove conquistas depois. Um jogo masterizado abaixo de 100% teve conquistas novas adicionadas ao set depois do prêmio.</p>
+    <p>Contadores e checks manuais dos painéis ficam salvos só neste navegador. Pra levar pra outro aparelho, copie o backup aqui e cole no outro.</p>
+    <div class="rc-backup">
+      <button type="button" id="marcas-copiar">Copiar backup das marcas</button>
+      <button type="button" id="marcas-colar">Colar backup</button>
+      <span id="marcas-msg" role="status"></span>
+    </div>
+    <textarea id="marcas-txt" rows="3" hidden aria-label="Backup das marcas" style="width:100%;margin-top:8px;font:12px monospace"></textarea>
+    <p>Coletado em <span data-draw="coletado">—</span>.</p>
+  </details>
+  </div>
+
+  <section id="caca" hidden>
+    <div id="painel-jogo" data-draw="painel"></div>
+  </section>
+</div>
+</main>
+
+<script src="js/base.js"></script>
+<script src="js/marcos.js"></script>
+<script src="js/zerados.js"></script>
+<script src="js/zerados-marcos.js"></script>
+<script src="js/abas-jogos.js"></script>
+<script src="js/painel.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>

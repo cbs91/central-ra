@@ -1,0 +1,781 @@
+{
+  "id": "bully",
+  "titulo": "Bully",
+  "console": "PlayStation 2",
+  "sets": [
+    3057
+  ],
+  "nomes_sets": {
+    "3057": "Jogo base"
+  },
+  "wiki": "https://bully.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Capítulo 1",
+    "História · Capítulo 2",
+    "História · Capítulo 3",
+    "História · Capítulo 4",
+    "História · Capítulo 5",
+    "Missões secundárias",
+    "Aulas",
+    "Coleções",
+    "Bicos e corridas",
+    "Fliperama e minigames",
+    "Bagunça e desafios"
+  ],
+  "truques": "**Use a versão americana.** A versão em PT-BR tem o mesmo hash da americana, mas o criador do set avisa que ela causa conquista disparando errado ou não disparando.\n**Sem código de dinheiro:** ele bloqueia todas as conquistas.\n**Quase nada é perdível:** depois do Final Showdown vem o Verão Sem Fim, com o mapa livre pra fechar aulas, corridas, bicos e coleções.\n**Capítulo 1 com cuidado:** é onde ficam as três perdíveis de verdade (Gary, não ser pego, The Big Prank).",
+  "alertas": [
+    {
+      "t": "Capítulo 1: não seja pego e nocauteie o Gary",
+      "fecha": 252410,
+      "c": [
+        252503,
+        252504
+      ]
+    },
+    {
+      "t": "Halloween: os 5 trotes sem ser pego",
+      "fecha": 252409,
+      "c": [
+        252408
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "📸 Foto do Gary pro anuário",
+      "d": "Só dá durante a missão Wrong Part of Town, no capítulo 3. Leve a câmera e tire antes de terminar a missão.",
+      "some_com": 252469
+    }
+  ],
+  "checklists": {},
+  "ligadas": [
+    [
+      252484,
+      252485,
+      252486
+    ],
+    [
+      252487,
+      252510
+    ],
+    [
+      252491,
+      252492
+    ],
+    [
+      252481,
+      252482
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 252398,
+      "t": "Welcome to Bullworth",
+      "g": 0,
+      "w": "Welcome to Bullworth"
+    },
+    {
+      "id": 252399,
+      "t": "This Is Your School",
+      "g": 0,
+      "w": "This Is Your School"
+    },
+    {
+      "id": 252400,
+      "t": "The Setup",
+      "g": 0,
+      "w": "The Setup"
+    },
+    {
+      "id": 252401,
+      "t": "Slingshot",
+      "g": 0,
+      "w": "Slingshot"
+    },
+    {
+      "id": 252402,
+      "t": "Save Algie",
+      "g": 0,
+      "w": "Save Algie"
+    },
+    {
+      "id": 252403,
+      "t": "A Little Help",
+      "g": 0,
+      "w": "A Little Help"
+    },
+    {
+      "id": 252404,
+      "t": "Defend Bucky",
+      "g": 0,
+      "w": "Defend Bucky"
+    },
+    {
+      "id": 252405,
+      "t": "That Bitch",
+      "g": 0,
+      "w": "That Bitch"
+    },
+    {
+      "id": 252406,
+      "t": "The Candidate",
+      "g": 0,
+      "w": "The Candidate"
+    },
+    {
+      "id": 252407,
+      "t": "Halloween",
+      "g": 0,
+      "w": "Halloween"
+    },
+    {
+      "id": 252408,
+      "t": "The Big Prank",
+      "g": 0,
+      "w": "The Big Prank",
+      "tip": "Faça os 5 trotes sem ser pego (busted). Abóboras e lápides podem ficar pra depois.",
+      "ms": "Missão do Halloween: não dá pra repetir."
+    },
+    {
+      "id": 252409,
+      "t": "Help Gary",
+      "g": 0,
+      "w": "Help Gary"
+    },
+    {
+      "id": 252410,
+      "t": "Russell in the Hole",
+      "g": 0,
+      "w": "Russell in the Hole",
+      "tip": "Quebre as caixas do porão antes da luta: às vezes sai uma tábua, que ajuda muito contra o Russell."
+    },
+    {
+      "id": 252413,
+      "t": "Last Minute Shopping",
+      "g": 1,
+      "w": "Last Minute Shopping"
+    },
+    {
+      "id": 252414,
+      "t": "Hattrick Vs Galloway",
+      "g": 1,
+      "w": "Hattrick Vs Galloway",
+      "tip": "No RetroArch (LRPS2), se não der pra pegar a garrafa na vitrine, atualize os Core System Files."
+    },
+    {
+      "id": 252415,
+      "t": "Movie Tickets",
+      "g": 1,
+      "w": "Movie Tickets"
+    },
+    {
+      "id": 252416,
+      "t": "Carnival Date",
+      "g": 1,
+      "w": "Carnival Date"
+    },
+    {
+      "id": 252418,
+      "t": "Prep Challenge",
+      "g": 1,
+      "w": "Prep Challenge"
+    },
+    {
+      "id": 252419,
+      "t": "The Eggs",
+      "g": 1,
+      "w": "The Eggs"
+    },
+    {
+      "id": 252420,
+      "t": "Race the Vale",
+      "g": 1,
+      "w": "Race the Vale"
+    },
+    {
+      "id": 252421,
+      "t": "Beach Rumble",
+      "g": 1,
+      "w": "Beach Rumble"
+    },
+    {
+      "id": 252422,
+      "t": "Tad's House",
+      "g": 1,
+      "w": "Tad's House"
+    },
+    {
+      "id": 252423,
+      "t": "Boxing Challenge",
+      "g": 1,
+      "w": "Boxing Challenge"
+    },
+    {
+      "id": 252424,
+      "t": "Dishonorable Fight",
+      "g": 1,
+      "w": "Dishonorable Fight",
+      "tip": "Agache e bata. Fechar a porta ajuda."
+    },
+    {
+      "id": 252427,
+      "t": "Christmas Is Here",
+      "g": 1,
+      "w": "Christmas Is Here"
+    },
+    {
+      "id": 252428,
+      "t": "Jealous Johnny",
+      "g": 2,
+      "w": "Jealous Johnny"
+    },
+    {
+      "id": 252429,
+      "t": "Bait",
+      "g": 2,
+      "w": "Bait"
+    },
+    {
+      "id": 252430,
+      "t": "Tagging",
+      "g": 2,
+      "w": "Tagging"
+    },
+    {
+      "id": 252431,
+      "t": "Wrong Part of Town",
+      "g": 2,
+      "w": "Wrong Part of Town"
+    },
+    {
+      "id": 252432,
+      "t": "Lola's Race",
+      "g": 2,
+      "w": "Lola's Race"
+    },
+    {
+      "id": 252433,
+      "t": "The Tenements",
+      "g": 2,
+      "w": "The Tenements"
+    },
+    {
+      "id": 252434,
+      "t": "The Rumble",
+      "g": 2,
+      "w": "The Rumble"
+    },
+    {
+      "id": 252435,
+      "t": "Fighting Johnny Vincent",
+      "g": 2,
+      "w": "Fighting Johnny Vincent"
+    },
+    {
+      "id": 252442,
+      "t": "Stronghold Assault",
+      "g": 3,
+      "w": "Stronghold Assault"
+    },
+    {
+      "id": 252443,
+      "t": "Nerd Boss Fight",
+      "g": 3,
+      "w": "Nerd Boss Fight"
+    },
+    {
+      "id": 252444,
+      "t": "Funhouse Fun",
+      "g": 3,
+      "w": "Funhouse Fun"
+    },
+    {
+      "id": 252445,
+      "t": "Paparazzi",
+      "g": 3,
+      "w": "Paparazzi"
+    },
+    {
+      "id": 252446,
+      "t": "Defender of the Castle",
+      "g": 3,
+      "w": "Defender of the Castle"
+    },
+    {
+      "id": 252447,
+      "t": "Discretion Assured",
+      "g": 3,
+      "w": "Discretion Assured"
+    },
+    {
+      "id": 252448,
+      "t": "Nice Outfit",
+      "g": 3,
+      "w": "Nice Outfit"
+    },
+    {
+      "id": 252449,
+      "t": "The Big Game",
+      "g": 3,
+      "w": "The Big Game"
+    },
+    {
+      "id": 252450,
+      "t": "Jock Boss Fight",
+      "g": 3,
+      "w": "Jock Boss Fight"
+    },
+    {
+      "id": 252454,
+      "t": "Making a Mark",
+      "g": 4,
+      "w": "Making a Mark"
+    },
+    {
+      "id": 252455,
+      "t": "Rats in the Library",
+      "g": 4,
+      "w": "Rats in the Library"
+    },
+    {
+      "id": 252456,
+      "t": "The Gym is Burning",
+      "g": 4,
+      "w": "The Gym is Burning"
+    },
+    {
+      "id": 252457,
+      "t": "Finding Johnny Vincent",
+      "g": 4,
+      "w": "Finding Johnny Vincent"
+    },
+    {
+      "id": 252458,
+      "t": "Revenge on Mr. Burton",
+      "g": 4,
+      "w": "Revenge on Mr. Burton"
+    },
+    {
+      "id": 252459,
+      "t": "Preppies Vandalized",
+      "g": 4,
+      "w": "Preppies Vandalized"
+    },
+    {
+      "id": 252460,
+      "t": "Go See the Principal",
+      "g": 4,
+      "w": "Go See the Principal"
+    },
+    {
+      "id": 252461,
+      "t": "Busting In Part I",
+      "g": 4,
+      "w": "Busting In Part I"
+    },
+    {
+      "id": 252462,
+      "t": "Busting In Part II",
+      "g": 4,
+      "w": "Busting In Part II"
+    },
+    {
+      "id": 252463,
+      "t": "Showdown at the Plant",
+      "g": 4,
+      "w": "Showdown at the Plant"
+    },
+    {
+      "id": 252464,
+      "t": "Complete Mayhem",
+      "g": 4,
+      "w": "Complete Mayhem"
+    },
+    {
+      "id": 252465,
+      "t": "Final Showdown",
+      "g": 4,
+      "w": "Final Showdown"
+    },
+    {
+      "id": 252411,
+      "t": "The Diary",
+      "g": 5,
+      "w": "The Diary",
+      "tip": "Só aparece à noite, depois das 19h. Fica bloqueada durante o Halloween e volta depois. Dá pra fazer no Verão Sem Fim também."
+    },
+    {
+      "id": 252412,
+      "t": "Character Sheets",
+      "g": 5,
+      "w": "Character Sheets"
+    },
+    {
+      "id": 252425,
+      "t": "Panty Raid",
+      "g": 5,
+      "w": "Panty Raid"
+    },
+    {
+      "id": 252426,
+      "t": "Weed Killer",
+      "g": 5,
+      "w": "Weed Killer"
+    },
+    {
+      "id": 252436,
+      "t": "Cook's Crush",
+      "g": 5,
+      "w": "Cook's Crush"
+    },
+    {
+      "id": 252437,
+      "t": "Cook's Date",
+      "g": 5,
+      "w": "Cook's Date"
+    },
+    {
+      "id": 252438,
+      "t": "Nerd Challenge",
+      "g": 5,
+      "w": "Nerd Challenge"
+    },
+    {
+      "id": 252439,
+      "t": "Greaser Challenge",
+      "g": 5,
+      "w": "Greaser Challenge"
+    },
+    {
+      "id": 252440,
+      "t": "Comic Klepto",
+      "g": 5,
+      "w": "Comic Klepto",
+      "tip": "Capítulo 3, depois do Nerd Challenge: vá à loja de quadrinhos entre 16h e 19h. Se ele te acertar uma bombinha de perto, ele cai da bike sozinho."
+    },
+    {
+      "id": 252441,
+      "t": "Glass House",
+      "g": 5,
+      "w": "Glass House"
+    },
+    {
+      "id": 252451,
+      "t": "Jock's Challenge",
+      "g": 5,
+      "w": "Jock's Challenge"
+    },
+    {
+      "id": 252452,
+      "t": "Here's to You Ms. Philips",
+      "g": 5,
+      "w": "Here's to You Ms. Philips"
+    },
+    {
+      "id": 252453,
+      "t": "Galloway Away",
+      "g": 5,
+      "w": "Galloway Away"
+    },
+    {
+      "id": 252466,
+      "t": "Cheating Time",
+      "g": 5,
+      "w": "Cheating Time"
+    },
+    {
+      "id": 252467,
+      "t": "Smash It Up",
+      "g": 5,
+      "w": "Smash It Up"
+    },
+    {
+      "id": 252468,
+      "t": "Townie Challenge",
+      "g": 5,
+      "w": "Townie Challenge"
+    },
+    {
+      "id": 252470,
+      "t": "Knowledge Is Power",
+      "g": 6
+    },
+    {
+      "id": 252471,
+      "t": "Artist",
+      "g": 6,
+      "tip": "A mais fácil das aulas (lembra Gals Panic)."
+    },
+    {
+      "id": 252472,
+      "t": "Chemist",
+      "g": 6
+    },
+    {
+      "id": 252473,
+      "t": "Wordsmith",
+      "g": 6
+    },
+    {
+      "id": 252474,
+      "t": "Athlete",
+      "g": 6
+    },
+    {
+      "id": 252475,
+      "t": "Shutterbug",
+      "g": 6,
+      "tip": "Se travar no carregamento depois da aula 2, desligue o patch de 60 fps."
+    },
+    {
+      "id": 252476,
+      "t": "Tradesman",
+      "g": 6
+    },
+    {
+      "id": 252469,
+      "t": "Say Cheese!",
+      "g": 7,
+      "tip": "Foto do Gary: só dá **durante a missão Wrong Part of Town** (capítulo 3), no grupo que cerca o Cornelius na frente do dormitório. Fora isso, só no fim do jogo.\nSe o Donald sumir depois do Final Showdown, salve e carregue: ele reaparece na biblioteca."
+    },
+    {
+      "id": 252477,
+      "t": "Beam Me Up",
+      "g": 7,
+      "tip": "Os transistores ficam espalhados (o primeiro aparece em A Little Help, o segundo em Help Gary). Entregue cada um antes de pegar o próximo."
+    },
+    {
+      "id": 252478,
+      "t": "Accomplished",
+      "g": 7,
+      "tip": "Se faltar troféu mesmo com tudo feito, entre no dormitório dos meninos pra atualizar a contagem."
+    },
+    {
+      "id": 252479,
+      "t": "The Bands Are Back Together",
+      "g": 7,
+      "tip": "75 elásticos. Só dá pra ter todos depois do Nerd Challenge, no capítulo 5. Deixe pra caçar com guia no fim."
+    },
+    {
+      "id": 252480,
+      "t": "Friggin' Gnomes!",
+      "g": 7
+    },
+    {
+      "id": 252481,
+      "t": "Oh My Gourd",
+      "g": 7,
+      "tip": "As abóboras que você não quebrou no Halloween aparecem de novo no porão da missão Help Gary."
+    },
+    {
+      "id": 252482,
+      "t": "Well, That Was Fun... I Guess",
+      "g": 7,
+      "tip": "Não é perdível: as lápides que sobrarem aparecem depois no armazém da Spencer Shipping (missões Smash It Up e Preppies Vandalized)."
+    },
+    {
+      "id": 252483,
+      "t": "Dungeon Master",
+      "g": 7,
+      "tip": "Precisa ter feito Nerd Challenge, Townie Challenge e Busting In Part II / Showdown at the Plant."
+    },
+    {
+      "id": 252484,
+      "t": "Yeah, Okay, I'll Save Your Ass",
+      "g": 8
+    },
+    {
+      "id": 252485,
+      "t": "Jimmy's Here, Don't Worry",
+      "g": 8
+    },
+    {
+      "id": 252486,
+      "t": "Why Is It Everyone Always Needs Me to Do Stuff",
+      "g": 8,
+      "tip": "50 bicos. Anote quais fez: faltando 3 ou 4 no fim, achar os que faltam vira um pesadelo. O mapa do Mapgenie ajuda."
+    },
+    {
+      "id": 252487,
+      "t": "I Almost Don't Feel Ripped Off",
+      "g": 8,
+      "tip": "350 tickets compram tudo (360 com o urso da Pinky). Junte com o Sharpshooter e só compre depois do Carnival Date. A aula 5 de fotografia dobra os tickets."
+    },
+    {
+      "id": 252493,
+      "t": "It's Just Like Riding a Bike",
+      "g": 8,
+      "tip": "São 14 corridas de bike: 3 na cidade, 7 no Vale, 3 em New Coventry e 1 na escola (só no capítulo 5, depois das outras)."
+    },
+    {
+      "id": 252494,
+      "t": "Speed Racer",
+      "g": 8,
+      "tip": "5 no parque de diversões (primeiro), 2 no Vale e 1 no Blue Skies."
+    },
+    {
+      "id": 252495,
+      "t": "Paperboy",
+      "g": 8,
+      "tip": "A última rota tem 24 clientes. Não dá pra usar sua bike, então não adianta comprar a melhor BMX antes."
+    },
+    {
+      "id": 252496,
+      "t": "Cutting Edge Lawn Care",
+      "g": 8
+    },
+    {
+      "id": 252502,
+      "t": "…and a Criminal",
+      "g": 8,
+      "tip": "É a roupa de presidiário: faça todas as detenções de cortar grama (3 em cada um dos 3 lugares). Ser pego no campus 3 vezes manda pra detenção."
+    },
+    {
+      "id": 252511,
+      "t": "Kiss My Grass",
+      "g": 8
+    },
+    {
+      "id": 252488,
+      "t": "Hakkeyoi!",
+      "g": 9,
+      "tip": "Esta pede 1500 pontos, não bater o recorde. Sem pressa: não tem tempo, evite os baiacus e os lutadores."
+    },
+    {
+      "id": 252489,
+      "t": "Poop Flinger",
+      "g": 9,
+      "tip": "Tem uma máquina no esconderijo dos Greasers (ganha no Greaser Challenge): dá pra salvar do lado e repetir."
+    },
+    {
+      "id": 252490,
+      "t": "Absolutely Nuts!",
+      "g": 9,
+      "tip": "Glitch da águia: quando matar a águia, fique em cima dela enquanto cai e você fica invencível."
+    },
+    {
+      "id": 252509,
+      "t": "Bob and Weave",
+      "g": 9,
+      "tip": "Faça contra o primeiro adversário: os seguintes ficam mais difíceis."
+    },
+    {
+      "id": 252510,
+      "t": "Sharpshooter",
+      "g": 9,
+      "tip": "Mire com o analógico esquerdo. Leva tempo; junte com a loja do parque."
+    },
+    {
+      "id": 252514,
+      "t": "Ball Lover",
+      "g": 9
+    },
+    {
+      "id": 252491,
+      "t": "Random Violence, Widespread Destruction, Gratuitous Sadism...",
+      "g": 10
+    },
+    {
+      "id": 252492,
+      "t": "Bullworth's Finest",
+      "g": 10,
+      "tip": "Depois do fim do jogo: aulas, corridas, bicos, coleções, lutas de boxe no ginásio (às 15h30). O The Big Prank vale 0,4% do total."
+    },
+    {
+      "id": 252497,
+      "t": "Cyclist",
+      "g": 10
+    },
+    {
+      "id": 252498,
+      "t": "Golden Boy",
+      "g": 10,
+      "tip": "São 5 lojas: loja da escola, Worn In, Aquaberry, The Final Cut (barbeiro) e a do parque. **Código de dinheiro bloqueia todas as conquistas.**"
+    },
+    {
+      "id": 252499,
+      "t": "Walking's Good for You",
+      "g": 10
+    },
+    {
+      "id": 252500,
+      "t": "Bullseye",
+      "g": 10,
+      "tip": "Atalho: no fim de Defender of the Castle continue disparando o canhão de batatas, ou jogue o extintor num aluno nocauteado."
+    },
+    {
+      "id": 252501,
+      "t": "The Hopkins Special",
+      "g": 10,
+      "tip": "Atire em meninas ou crianças com o estilingue de um telhado pra lotar o medidor rápido."
+    },
+    {
+      "id": 252503,
+      "t": "Get Off, You Psycho!",
+      "g": 10,
+      "tip": "No começo, depois do primeiro tutorial de luta e da cena do Russell, o Gary aparece no dormitório: nocauteie ele.",
+      "ms": "Só no primeiro encontro com o Gary."
+    },
+    {
+      "id": 252504,
+      "t": "Turning Over a New Leaf",
+      "g": 10,
+      "tip": "Não seja pego (busted) nenhuma vez no capítulo 1. Confira em Stats › General › Times busted depois de Russell in the Hole.",
+      "ms": "Só vale no capítulo 1."
+    },
+    {
+      "id": 252505,
+      "t": "Blow the Man Down",
+      "g": 10
+    },
+    {
+      "id": 252506,
+      "t": "The Devastator",
+      "g": 10,
+      "tip": "Depois do capítulo 1, espere o Ethan aparecer perto do dormitório masculino (no estacionamento do ônibus não costuma dar). Se não der pra contratar, saia e volte."
+    },
+    {
+      "id": 252507,
+      "t": "Flushed",
+      "g": 10
+    },
+    {
+      "id": 252508,
+      "t": "I'm Gonna Lay Your Butt Out Like a New Born Baby!",
+      "g": 10
+    },
+    {
+      "id": 252512,
+      "t": "So Cliché",
+      "g": 10,
+      "tip": "Fica fácil depois da aula 5 de artes: converse com uma garota até ela querer beijar, nocauteie um valentão perto e beije."
+    },
+    {
+      "id": 252513,
+      "t": "Sneak Attack",
+      "g": 10
+    },
+    {
+      "id": 252515,
+      "t": "Face Full of Rat",
+      "g": 10,
+      "tip": "Os ratos aparecem à noite no dormitório dos meninos."
+    },
+    {
+      "id": 252516,
+      "t": "Trouble Is My Middle Name",
+      "g": 10
+    },
+    {
+      "id": 252517,
+      "t": "Hands Off!",
+      "g": 10
+    },
+    {
+      "id": 252518,
+      "t": "Big Night Out",
+      "g": 10,
+      "tip": "Depois das 23h, no dormitório: beije alguém, nocauteie, quebre uma janela de dentro e saia pra rua até um policial te agarrar e você escapar."
+    }
+  ]
+}

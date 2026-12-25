@@ -1,0 +1,113 @@
+id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
+81339,Dropping Some Eaves,Infiltrate the 1F ventilation duct and listen in on the guards talking about the intruder,2,missable,,1613,30778,1
+81340,I'm Not Being Stealthy At All!,Infiltrate the 2F ventilation duct and listen in on the guards talking about the intruder,2,missable,,5440,30778,2
+81341,Missing Something,Infiltrate either ventilation duct and listen in on the guards without ever having been spotted,3,missable,,2102,30778,3
+81342,Rookie Eyes,Team up with the mysterious soldier and fight your way out of the prison,5,progression,,6448,30778,4
+81343,"Can You Shoot Me, Rookie?",Reach the prison battle without obtaining the SOCOM,5,missable,,1785,30778,5
+81344,Don't Think! Shoot!,Kill only one enemy during the prison battle (No Bandana),10,missable,,1375,30778,6
+81345,Shalashaska,Defeat Revolver Ocelot and rescue the ArmsTech president,5,progression,,5549,30778,7
+81346,I Give Up. Why?,"Defeat Revolver Ocelot using only the SOCOM, firing no more than 12 bullets (No Bandana)",10,missable,,1113,30778,8
+81347,You're Pretty Good!,Defeat Ocelot before he can reload his gun (No Bandana),10,missable,,1136,30778,9
+81348,Tank You!,Destroy the M-1 Tank and enter the Nuclear warhead storage building,5,progression,,4658,30778,10
+81349,Down the Hatch!,Destroy the tank with only two grenades (No Bandana),10,missable,,922,30778,11
+81350,Remotely Possible,Take out the electric panel in one shot (No Bandana),3,missable,,2305,30778,12
+81352,I Remember That Punch...,Defeat the cyborg ninja and learn his true identity,5,progression,,4157,30778,14
+81353,Hurt Me More!,Defeat the ninja without taking damage (No Bandana),10,missable,,852,30778,15
+81354,I Make My Own Future,Defeat Psycho Mantis and end his games once and for all,5,progression,,3761,30778,16
+81355,It's Wireless!,Defeat Psycho Mantis using the other method,10,missable,,1381,30778,17
+81356,I Can't Read You!,Defeat Psycho Mantis without taking damage (No Bandana),10,missable,,586,30778,18
+81357,True Power,Mantis knows what games you enjoy,10,missable,,690,30778,19
+81358,"Kept You Waiting, Huh?",Defeat Sniper Wolf at the communications tower,5,progression,,3490,30778,20
+81359,Just Say No,Defeat Sniper Wolf without using Diazepam or rations (No Bandana),10,missable,,1047,30778,21
+81360,I've Been Through a Lot Worse,Resist the torture and escape the prison,5,missable,,2891,30778,22
+81361,On the Road Again,Successfully resist the torture scene and escape without having saved for the entire game,10,missable,,458,30778,23
+81362,Eat Nails and Ask For Seconds,Successfully resist five torture sessions on Extreme difficulty,25,missable,,311,30778,24
+81363,Out of Shape,Climb the communications tower,5,progression,,3301,30778,25
+81364,I'm the Stair Master!,Climb the communications tower without killing anyone (No Bandana),10,missable,,1673,30778,26
+81365,Snake Rapellant,Complete the rappel section without taking damage more than twice,10,missable,,842,30778,27
+81366,"It's a Long Shot, But...",Defeat the soldiers at the tower walkway using only the PSG-1 without taking damage,3,missable,,1523,30778,28
+81367,Creamation,Shoot down the Hind,5,progression,,3133,30778,29
+81368,Flyswatter,Shoot down the Hind without taking damage (No Bandana),10,missable,,624,30778,30
+81369,5-4=1,Survive the tower elevator ride,5,progression,,3112,30778,31
+81370,"Before We Get Started, Does Anybody Wanna Get Out?",Survive the tower elevator ride without using any weapons (No Bandana),10,missable,,1176,30778,32
+81371,Born On a Battlefield,Defeat Sniper Wolf in the Snowfield,5,progression,,3084,30778,33
+81372,Moving Target,Shoot Sniper Wolf while she's running in Snowfield using the PSG-1 (No Bandana),2,missable,,1569,30778,34
+81374,I Missile You,Defeat Sniper Wolf in the snowfield using only the Nikita Launcher using no more than 50% of your missiles fuel (No Bandana),10,missable,,1130,30778,35
+81373,But I'm Better,Defeat Sniper Wolf in the Snowfield using only the PSG-1 without missing a single shot (No Bandana),10,missable,,608,30778,36
+81375,Have a Nice Trip,Defeat the enemies on the freight elevator without using any weapons or snapping any necks (No Bandana),10,missable,,1065,30778,37
+81376,My Spirit Will Be Watching You,Defeat Vulcan Raven,5,progression,,2795,30778,38
+81377,Mind-Meld,Defeat Vulcan Raven using only traps without alerting him (No Bandana),10,missable,,566,30778,39
+81378,Eating Crow,Defeat Vulcan Raven using only missiles without taking damage (No Bandana),10,missable,,655,30778,40
+81379,This Job Stinks,Find the PAL key in the drainage ditch,3,missable,,2573,30778,41
+81380,Covert Critter,Take the PAL key back from the rat,5,missable,,640,30778,42
+81381,What a Tangled Web We Weave,Learn the truth about what's really going on,5,progression,,2736,30778,43
+81382,They Played Us Like a DAMN FIDDLE!!!,I really must express my gratitude,5,progression,,2746,30778,44
+81385,Third Time's the Charm,Destroy Metal Gear REX,5,progression,,2623,30778,45
+81383,Take a Shot,Shoot Liquid Snake while he is inside REX using the PSG-1 (No Bandana),5,missable,,544,30778,46
+81384,The Only Thing I Was Ever Good At,Destroy Metal Gear REX without taking damage (No Bandana),10,missable,,448,30778,47
+81386,Superior,Defeat Liquid Snake one-on-one,5,progression,,2597,30778,48
+81387,Bleed the Lizard,Defeat Liquid Snake in 1:45 or less,10,missable,,838,30778,49
+81388,"Yeah, It's Over",Shoot Liquid Snake 10 times in a row without allowing him hit you once,10,missable,,561,30778,50
+81389,Hal and Dave,Escape Shadow Moses with Otacon,10,missable,,834,30778,51
+81390,Enjoy Life,Escape Shadow Moses with Meryl,25,missable,,2233,30778,52
+81391,The Name's Snake. SOLID Snake,Infiltrate Shadow Moses in style,25,,,419,30778,53
+81392,Piece Be With You,Find the SOCOM,1,,,8457,30778,54
+81393,Wasn't There Just Something There?,Run across the heliport and collect the chaff grenades without being seen by the searchlights,2,missable,,4239,30778,55
+81394,You Look Stunning,Collect the stun grenades in the heliport without using chaff grenades or being spotted by the security camera,2,missable,,3456,30778,56
+81395,See? Four!,Collect the C4 in the armory and blow open all hidden entrances,2,,,2754,30778,57
+81397,Uno Mas,Collect the FAMAS and ammo in the armory without tripping the sensors,2,missable,,3922,30778,58
+81398,Clayless,Collect every claymore in the Canyon before the tank battle without using the mine detector,3,missable,,1185,30778,59
+81399,Maggie Q,Collect the Nikita launcher,1,,,4474,30778,60
+81400,She's Dead By Now,Collect the PSG-1 and both boxes of ammo without tripping the sensors,3,missable,,1023,30778,61
+81401,This May Sting a Little,Collect the stinger missile launcher and collect 20 missiles before facing the Hind,2,missable,,3047,30778,62
+81402,Suppressing My Feelings,Collect the suppressor,1,,,5080,30778,63
+81403,You Red My Mind,Collect the thermal goggles before locating the DARPA Chief,2,missable,,4479,30778,64
+81404,Mine Forever,Collect the first available Mine Detector,1,,,2538,30778,65
+81405,This Stinks,Collect the gas mask,1,,,4243,30778,66
+81406,"""Fisher Wuz Here""...?",Collect the night-vision goggles at your earliest opportunity,2,missable,,2757,30778,67
+81407,Poppin Pills,Collect the Diazepam in the cave,2,,,3012,30778,68
+81408,"Just Photographs, Do Not Engage the Enemy",Locate the camera on a new game file,2,missable,,2010,30778,69
+81003,Not a Real Man,Collect the body armor at the first available location,2,missable,,1646,30778,70
+81004,You Should Come Inside the Box. Then You'll Know,"Use the box to hitch a ride to the Heliport, Nuke Building and Snowfield in one session",3,,,1074,30778,71
+81002,"Plop Plop Fizz Fizz, Oh What a Relief It Is",Catch cold and then cure it with the medicine,3,missable,,711,30778,72
+81409,Monologue,Feel the shame of using a mono TV,4,missable,,546,30778,73
+81117,Wise-Ass Say...,Tease Mei Ling until she's had enough of you,3,,,1336,30778,74
+81410,Nevermore,Listen to a poem from Master Miller,2,missable,,786,30778,75
+81411,I'm Nuclear,Learn about Nastasha's past,2,,,1257,30778,76
+81412,Raison D'être,Listen to all briefing files including the two hidden files,5,,,1280,30778,77
+81413,Rat Trap,Kill the rats until you get scolded for it,3,,,713,30778,78
+81414,A Murder of Crows,Kill the ravens until you get scolded for it,3,,,803,30778,79
+81415,Your Biggest Fan,Receive a hidden call from Deepthroat,3,missable,,1940,30778,80
+81416,I Can't Just Knock On the Door and Ask Them To Let Me In,Knock on the door and ask them to let you in,3,,,999,30778,81
+81425,You Pissed Me Off,Plant a C4 on a soldier's back while he's urinating and blow him up,4,,,1008,30778,82
+80362,He's the Bomb!,Plant a C4 on a guard's back and get another guard with the explosion,4,,,681,30778,83
+81417,Knock Knock Knockin' On Heaven's Door,Plant a C4 on the wall and lure a guard to it by knocking on the wall,4,,,660,30778,84
+81418,Special Delivery,Blow up a guard with a C4 explosive when he lifts your box,4,,,590,30778,85
+80924,Boom Box,Lure a guard into your claymore with the box without hurting yourself in the explosion,4,,,626,30778,86
+81419,Hey Dum-Dum. You Give Me Gum-Gum,Found a Moai,3,,,2350,30778,87
+81420,"Yeah, Work It, Baby... Huh? What Mission?",Watch the woman in the cell working out without her pants,4,missable,,1269,30778,88
+81421,So Feminine,Follow Meryl into the bathroom before she can finish... preparing,3,missable,,2186,30778,89
+81422,Lady in Red,Make Meryl blush until she's about the color of a tomato before encountering Psycho Mantis,4,missable,,1217,30778,90
+81423,Puppy Love,The puppy has claimed your box for his own. Hand it over,3,missable,,1307,30778,91
+81424,"Yes, Only a Little",Reunite with Meryl across the minefield in two seconds flat,3,missable,,1040,30778,92
+81426,Chickenshit,Escape the cell without killing or knocking out Johnny Sasaki,3,missable,,1139,30778,93
+81427,Party Pooper,Kill Johnny Sasaki,2,missable,,1261,30778,94
+81428,Open Sez Me,Open the lower walkway door at the communications tower,2,,,2410,30778,95
+81429,There Are No Strings On Me,Discover the parachute,4,missable,,947,30778,96
+81430,I Know Now Why You Cry,Knock an enemy into the blast furnace,3,,,869,30778,97
+81431,Crane Kick,Destroy the crane in the blast furnace,3,,,768,30778,98
+81116,I've Got Your Stealth Right Here!,Survive for five consecutive minutes in alert status [Docks and scripted scenes do not count],10,,,1036,30778,99
+81432,Wraith Stranding,Capture a photo of the ghost of Hideo Kojima,10,,,639,30778,100
+81433,"Video Game Player, Huh?",Complete all VR missions,25,,,420,30778,101
+81434,"NANOMACHINES, SON!!",Rank #1 in all VR Missions,50,,,339,30778,102
+81396,Rookie,Complete the game on Easy or higher difficulty,5,win_condition,,2554,30778,103
+81440,Soldier,Complete the game on Normal or higher difficulty,10,win_condition,,2345,30778,104
+81441,Green Beret,Complete the game on Hard or higher difficulty,25,win_condition,,439,30778,105
+81442,Foxhound,Complete the game on Extreme difficulty,50,win_condition,,299,30778,106
+81435,Age Hasn't Slowed You Down One Bit,Complete the game in less than 3 hours,25,,,353,30778,107
+81436,Never Be Game Over,Complete the game without using any continues,25,missable,,418,30778,108
+81437,That Ninja,Complete the game with no more than 4 alerts,25,missable,,363,30778,109
+81438,Peace Walker,"Complete the game, killing less than 25 enemies",25,missable,,403,30778,110
+81439,Not THAT Hungry,Complete the game without using any rations,25,missable,,319,30778,111
+81443,Little Boss,Earn the Big Boss rank,50,missable,,274,30778,112
+81444,The Greatest Soldier of the 21st Century,Earn the Big Boss rank on a new game file (No stealth camo or bandana),100,missable,,274,30778,113

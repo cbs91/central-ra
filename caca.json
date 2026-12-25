@@ -1,0 +1,21 @@
+{
+  "_leia": "IDs no RetroAchievements dos jogos (e subsets) em caça. A ordem aqui é a ordem dos painéis no site. Depois de adicionar um ID, rode o workflow Atualizar Central (ou espere a rodada diária).",
+  "jogos": [
+    2738,
+    2772,
+    37786,
+    35111,
+    22085,
+    2762,
+    11398,
+    19804,
+    14772,
+    11168,
+    11331,
+    7788,
+    3114,
+    2993,
+    3057,
+    11244
+  ]
+}

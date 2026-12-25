@@ -1,0 +1,36 @@
+name: Validar curadoria
+
+on:
+  pull_request:
+    paths:
+      - "curadoria/**"
+      - "scripts/validar_curadoria.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Conferir as curadorias
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            ARQS=$(git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- 'curadoria/*.json' | grep -v '/_' || true)
+          fi
+          if [ -n "$ARQS" ]; then
+            echo "Conferindo: $ARQS"
+            python scripts/validar_curadoria.py $ARQS
+          else
+            python scripts/validar_curadoria.py
+          fi

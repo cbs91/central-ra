@@ -1,0 +1,790 @@
+Grand Theft Auto 2 - comentarios do RetroAchievements - jogo 11398
+
+======================================================================
+Get ZitZaki! (2 pts) - id 136623
+Complete Yakuza Mission 1 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Bank Robbery! (5 pts) - id 136624
+Complete Yakuza Mission 2 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Destroy Happy Gas! (5 pts) - id 136625
+Complete Yakuza Mission 3 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Get Gama Rei! (5 pts) - id 136626
+Complete Yakuza Mission 4 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Follow Traitor! (5 pts) - id 136627
+Complete Yakuza Mission 5 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Steal Swat Van! (5 pts) - id 136628
+Complete Yakuza Mission 6 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Stop the Tank! (10 pts) - id 136629
+Complete Yakuza Mission 7 on Downtown District after finishing the previous 6 missions.
+0 comentario(s)
+
+
+======================================================================
+Radio Za-Za! (3 pts) - id 136630
+Complete Loonies Mission 1 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Pizza Cake! (5 pts) - id 136631
+Complete Loonies Mission 2 on Downtown District
+2 comentario(s)
+
+- (2025-01-26) Help, i Made the mission And i not get the achievement. How to fix?
+- (2025-11-10) also finished it and cheevo havent unlocked
+
+======================================================================
+Who's Behind You! (5 pts) - id 136632
+Complete Loonies Mission 3 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Destroy J-Lab! (5 pts) - id 136633
+Complete Loonies Mission 4 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Getta Isetta! (5 pts) - id 136634
+Complete Loonies Mission 5 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Taxi Drivers Must Die! (5 pts) - id 136635
+Complete Loonies Mission 6 on Downtown District
+1 comentario(s)
+
+- (2023-01-16) This one not trigger
+
+======================================================================
+Start a Gang War! (10 pts) - id 136636
+Complete Loonies Mission 7 on Downtown District after finishing the previous 6 missions.
+1 comentario(s)
+
+- (2023-01-02) Don't pop to me, the mission apears to be accomplished, but not the achievement.
+
+======================================================================
+Cop Car Crush! (2 pts) - id 136637
+Complete Zaibatsu Mission 1 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Drug Dealing! (5 pts) - id 136638
+Complete Zaibatsu Mission 2 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Kill Loonies! (5 pts) - id 136639
+Complete Zaibatsu Mission 3 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Yutes Must Die! (5 pts) - id 136640
+Complete Zaibatsu Mission 4 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Big Bank Job! (5 pts) - id 136641
+Complete Zaibatsu Mission 5 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Armored Cars! (10 pts) - id 136642
+Complete Zaibatsu Mission 6 on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Bank Van Theft! (10 pts) - id 136643
+Complete Zaibatsu Mission 7 on Downtown District after finishing the previous 6 missions.
+5 comentario(s)
+
+- (2024-02-28) This didn't trigger for me - does this mean that you can't fail or die in the previous 6 missions?
+- (2024-03-02) also didn't trigger for me but maybe it's because the final job started immediately after this one?
+- (2025-01-04) Que triste. Eu já refiz as missões dos Z umas 3 vezes e não consegui esse archievement. Também tive esse problema com a dos redneck quando estava jogando para fazer em softcore (cheguei a consegui refazendo, mas decidi fazer tudo em hardcore). 
+
+ Eu vi que o Hotscrock editou a lógica do archievement e provavelmente resolveu esse problema, mas acabei de refazer as missões e não consegui novamente.
+
+ É muito provável que seja um bug do emulador que esteja entendendo que já recebi esse archievement, então vou por no modo replay para que ele dê os gatilhos em todos os archievement novamente. 
+
+ Espero ter mais sorte agora.
+- (2025-01-06) Depois de muitas tentativas, finalmente consegui. Precisei resetar o troféu da missão 6, colocar o emulador no modo replay, e refazer todas as missões, sendo a 6 e a 7 missões que fiz em sequência. 
+
+ Talvez isso possa ajudar alguém que venha ter esse problema também.
+- (2026-10-25) Nope, still isn't fixed. I just realized i didn't get this one.
+
+======================================================================
+The Final Job - Downtown (5 pts) - id 136644
+Complete the Final Mission on Downtown District
+0 comentario(s)
+
+
+======================================================================
+Gang Car Bang! (10 pts) - id 137431
+Complete Rednecks Mission 1 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Blow-Up! (5 pts) - id 137432
+Complete Rednecks Mission 2 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Benson Burner! (5 pts) - id 137433
+Complete Rednecks Mission 3 on Residential District
+2 comentario(s)
+
+- (2021-05-30) Complete this mission but trigger the #5 mission chev
+- (2021-05-30) Should be fixed now.
+
+======================================================================
+In Too Deep! (5 pts) - id 137434
+Complete Rednecks Mission 4 on Residential District
+1 comentario(s)
+
+- (2025-01-18) I had problems with this trophy. I tried several things, but what worked was resetting the softcore trophy. I did the softcore trophy on an old version of Retroarch on android. And maybe that was the problem now that I tried to do the hardcore trophy.
+
+======================================================================
+Second Hand Tank (10 pts) - id 137435
+Complete Rednecks Mission 5 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Gang Land Nonsense (5 pts) - id 137436
+Complete Rednecks Mission 6 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Alma Mater Return! (10 pts) - id 137437
+Complete Rednecks Mission 7 on Residential District after finishing the previous 6 missions.
+1 comentario(s)
+
+- (2026-08-18) Important note:
+
+You'll lose all your weapons during this mission.
+
+======================================================================
+Downtown Frenzy (25 pts) - id 137438
+Complete all Frenzies on Downtown District
+1 comentario(s)
+
+- (2025-09-16) https://www.gta-growth.com/secciones/gta2/mapas/play_station-frenesis_asesinos-distrito_central.jpg
+
+======================================================================
+Downtown Tokens (10 pts) - id 137439
+Collect all GTA Tokens on Downtown District
+3 comentario(s)
+
+- (2021-06-13) it doens't worked for me
+- (2021-06-13) Make sure you are not using WUGGLES to display coordinates.
+- (2026-04-03) There is a bug in PS1, if you save your game in between the token gathering, it may reset it and bug it.
+Start a new game and try again in a single run, you don't need to finish the map to get the achievement anyway.
+
+This just happened to me and i made a small research and found it out.
+
+There is a YT video: "GTA 2 #4 (PS1) - Area 1: All Tokens", it shows how to collect it all in about 14 minutes, so, it is not such a chore to be honest.
+
+======================================================================
+Pickup n' Drown (5 pts) - id 137584
+Complete Scientists Mission 1 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Fake Truce (5 pts) - id 137585
+Complete Scientists Mission 2 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Labrat's Plan (5 pts) - id 137586
+Complete Scientists Mission 3 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Race n' Kidnap (5 pts) - id 137587
+Complete Scientists Mission 4 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Redneck Attack! (5 pts) - id 137588
+Complete Scientists Mission 5 on Residential District
+0 comentario(s)
+
+
+======================================================================
+RC Taxi! (5 pts) - id 137589
+Complete Scientists Mission 6 on Residential District
+0 comentario(s)
+
+
+======================================================================
+The Dam! (10 pts) - id 137590
+Complete Scientists Mission 7 on Residential District after finishing the previous 6 missions.
+1 comentario(s)
+
+- (2026-07-03) This mission is bugged. When you go to finish it and it tells you to escape, you cross the arrow and nothing happens. If you jump over a car seems it works eventually i got it. VERY annoying..
+
+======================================================================
+Residential Frenzy (25 pts) - id 137591
+Complete all Frenzies on Residential District
+7 comentario(s)
+
+- (2022-12-26) Is there a way to earn this achiev? Some Kill Frenzies seem to be almost impossible on PS1 port, I've been trying to do the "destroy 20 vehicles in 60 seconds using molotovs" and the game just does not spawn enough vehicles... Plus, the PS1 version lacks the parked cars on map - these does not disappear and make Kill Frenzies possible on PC version.
+- (2023-11-17) Destroy 20 vehicles in 60 seconds using molotovs PAIN.This shit won't pass
+- (2024-02-12) Some tips for the 20 cars in 60 seconds KF. 1. mash circle so you can fall off the roof without damage. 2. Have the Z gang in max respect so they take out the cops for you. 3. Going left along the road and then up seems to work best. And finally you really just have to get lucky, if a car drives into the molly and blows up about 3 others along the way you're gonna have an easier time. Probably took me about 50 attempts.
+- (2025-06-30) https://youtu.be/IeglwrVx8Sc
+- (2025-12-14) I did all these pretty easy besides Flamethrower 20 people in 1min. I had to drive down the street and find a good alley. The tank is in a different spot compared to PC version by the way. I’m talking about the tank in Redneck area. Also the Molotov one destroy 20 cars in 1min is probably one of the worse and you will wanna break your controller so be ready to rage. GTA 2 is good game until you do Kill Frenzy’s and Bonus Stages.
+- (2026-01-30) Coincido en que el frenesí de destruir 20 vehículos con Molotov es el más difícil. A mí me ayudó bastante el video de Sajkee; la única diferencia es que yo tomé el camino de abajo. Siento que ahí aparecen más vehículos y es más fácil que se destruyan entre ellos.
+- (2026-08-22) cancer
+
+======================================================================
+Residential Tokens (10 pts) - id 137592
+Collect all GTA Tokens on Residential District
+0 comentario(s)
+
+
+======================================================================
+Flame It! (10 pts) - id 137605
+Complete Zaibatsu Mission 1 on Residential District
+1 comentario(s)
+
+- (2026-07-03) How the hell can this be a green mission?!
+
+======================================================================
+SRS Destruction! (5 pts) - id 137606
+Complete Zaibatsu Mission 2 on Residential District
+1 comentario(s)
+
+- (2021-01-07) For some reason this mission have a trigger delay, so it's recommended to stay on the phone without moving till mission dialogue starts.
+
+======================================================================
+Operation Z (10 pts) - id 137607
+Complete Zaibatsu Mission 3 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Valdez Alert (10 pts) - id 137608
+Complete Zaibatsu Mission 4 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Cop Stealin (10 pts) - id 137609
+Complete Zaibatsu Mission 5 on Residential District
+0 comentario(s)
+
+
+======================================================================
+Mall Murder! (5 pts) - id 137610
+Complete Zaibatsu Mission 6 on Residential District
+1 comentario(s)
+
+- (2025-11-20) tip for this one: stock on molotovs and stay up in the outer walls bombing the scientists
+
+======================================================================
+Decoy Trailer! (10 pts) - id 137611
+Complete Zaibatsu Mission 7 on Residential District after finishing the previous 6 missions.
+0 comentario(s)
+
+
+======================================================================
+Grand Theft Auto! (10 pts) - id 137793
+Complete Zaibatsu Mission 1 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+It was an Accident! (5 pts) - id 137794
+Complete Zaibatsu Mission 2 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Industrial Frenzy (25 pts) - id 137795
+Complete all Frenzies on Industrial District
+9 comentario(s)
+
+- (2024-02-12) In the Industrial Zone you cannot save the game at any point after completing any of the 3 trailer car Kill Frenzies or your save will corrupt. You can still complete these 3 and go end the level if you have enough money, just dont save after finishing the Kill Frenzy.
+
+"If you save the game after attempting any trailer kill frenzy (these are cars on top of trailers that can only be taken down by certain cranes), GTA2 will crash when you load the save since it tries to put a car that no longer exists on top of a trailer."
+
+linked this as a source even though the fix is for PC:
+https://gtamp.com/2008/07/09/gta2-trailer-kill-frenzy-save-game-fix/
+- (2024-10-28) I'm leaving a note here because I was struggling to find 1 kill frenzy in particular which is not in the spot all the maps I've found pointed to, because that area from PC is not in the PS1 version.
+
+The Tank Frenzy I couldn't find was in the Russians territory, in the Lubyanka district; on the walkroad with the garage, right before reaching the area with the Russians Yellow Phones there is a pier (you go there for a couple of missions as well), go over that pier and on the left there will be a ramp you can use to reach another pier and once there use the next ramp on the left as well and you'll find the tank.
+
+I hope this can help those that might struggle like me to find any data showing where that Frenzy was moved.
+- (2025-01-08) Grinded 20/60 rocket launcher frenzy for hours, just to find out the game will freeze on save screen. This is fine
+- (2025-01-08) At least now I know there's nothing to do in the casino today. I'd better go for a walk, touch some grass, you know.
+- (2025-09-26) I only complete one frenzy (trailer on the army base) and the achievement got unlocked. Not sure if this is on purpose because of the save file bug, but I don't think so.
+
+This happened to me using Beetle PSX on retroarch
+- (2026-02-04) Does the truck cab spawn in traffic in the industrial zone? I can't find it since I have to do the 3 frenzies in one take. :P
+- (2026-02-04) HOLY ZAIBATZU RT DETACHES THE CAB
+- (2026-02-06) No encuentro el camión para desmontar los coches ayudaaaaaaa 😭
+- (2026-02-07) ¡Lo logré! Resulta que en la zona sur de los Zaibatsu hay una truck cab que sirve perfectamente para completar los 3 frenesíes de grúas.
+Como dato extra (que me tomó demasiado tiempo descubrir 😅): para desenganchar el remolque se usa el botón R2. Me tardé una eternidad en darme cuenta de que eso se podía hacer 🤣.
+
+======================================================================
+Industrial Tokens (10 pts) - id 137796
+Collect all GTA Tokens on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Payback! (5 pts) - id 138084
+Complete Zaibatsu Mission 3 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Lock Out! (5 pts) - id 138085
+Complete Zaibatsu Mission 4 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Gang War! (10 pts) - id 138086
+Complete Zaibatsu Mission 5 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+I'd Like a Tank Please, Bob! (10 pts) - id 138087
+Complete Zaibatsu Mission 6 on Industrial District
+1 comentario(s)
+
+- (2026-02-01) Como consejo para esta misión: al final te pedirán llevar un tanque, lo cual puede ser complicado. Sin embargo, puedes usar el tanque que pertenece al Frenesí Asesino (el que está junto a la tienda/garaje, al que se llega saltando por la rampa al norte).
+Antes de tomarlo, recomiendo quitar el nivel de búsqueda pintando el carro y luego ingresar el tanque al garaje sin problemas, para así finalizar la misión sin inconvenientes.
+
+======================================================================
+Army Base Alert! (10 pts) - id 138088
+Complete Zaibatsu Mission 7 on Industrial District after finishing the previous 6 missions.
+0 comentario(s)
+
+
+======================================================================
+R.S. L. Bows! (5 pts) - id 153690
+Complete Russian Mission 1 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Russian Sailors! (5 pts) - id 153691
+Complete Russian Mission 2 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Officer Down! (10 pts) - id 153692
+Complete Russian Mission 3 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Karma Assaassins (10 pts) - id 153693
+Complete Russian Mission 4 on Industrial District
+1 comentario(s)
+
+- (2025-07-19) Lil typo in the title? ("Assaassins" instead of "Assassins")
+
+======================================================================
+Tank's a Lot (10 pts) - id 153824
+Complete Russian Mission 5 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Super Grass Rescue! (10 pts) - id 153825
+Complete Russian Mission 7 on Industrial District after finishing the previous 6 missions.
+0 comentario(s)
+
+
+======================================================================
+Vedic Massacre (10 pts) - id 153826
+Complete Russian Mission 6 on Industrial District
+1 comentario(s)
+
+- (2026-02-03) Sin duda, esta es la misión más fácil de todo el juego.
+
+======================================================================
+De-Contruction Yard! (5 pts) - id 153993
+Complete Krishna Mission 1 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Police Car Scrap! (5 pts) - id 153994
+Complete Krishna Mission 2 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Cossack Conversion! (10 pts) - id 153995
+Complete Krishna Mission 3 on Industrial District
+2 comentario(s)
+
+- (2021-05-31) When finish this one trigger this chev and #5 too
+- (2021-06-01) Fixed
+
+======================================================================
+Sunbeam Contract! (10 pts) - id 153996
+Complete Krishna Mission 4 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+De-Con Labs! (10 pts) - id 153997
+Complete Krishna Mission 5 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Rooftop Rescue! (10 pts) - id 154121
+Complete Krishna Mission 6 on Industrial District
+0 comentario(s)
+
+
+======================================================================
+Power Station! (10 pts) - id 154122
+Complete Krishna Mission 7 on Industrial District after finishing the previous 6 missions.
+0 comentario(s)
+
+
+======================================================================
+The Final Job - Industrial (5 pts) - id 154123
+Complete the Final Mission on Industrial District
+18 comentario(s)
+
+- (2021-06-01) Not trigger
+- (2021-06-01) Should work now. I removed the check on mission start.
+- (2021-06-01) Try to reload the game to update the code. If it still dont works it's much likely a softcore issue
+- (2021-06-01) Still not trigger, already some chevs not trigger depend of the order you make them, seems is the same now but whit the gang order
+- (2021-06-01) Press Start before completing the mission and check if you have 21/22 missions completed. That's basically only what is on achievement code besides cheat protection.
+- (2021-06-01) Also if i try to change core i cant because dont read my savegame on other cores, i use swanstation
+- (2021-06-01) When i finish the last russian mission says job finished but when press start dont count until automaticaly pick the phone to the last job
+- (2021-06-01) Also as i said before, some chevs dont trigger unless you make another mission, trigger for that mission and do again the one bugged and now trigger, happens me a lot so have to save aftear each mission if you can
+- (2021-06-01) 5th missions triggering at same time of 3rd missions already was fixed. About the 7th missions they should naturally be done as the last mission. Since the same phone from penultimate mission is used is complicated to find a different trigger.
+- (2021-06-01) I will have to start the last district again but start whit a different gang and finish whit a different one to test if not i have to change the core but dont read my save game
+- (2021-06-01) Also keep in mind this: https://docs.retroachievements.org/Why-you-shouldn%27t-use-the-load-state-feature/
+- (2021-06-01) But look at others users who play how from one mission chev jump to another and some are missing, some dont trigger unless you change the order you make the missions and trigger later when you do it again so need to save at every mission
+- (2021-06-01) Since this game use start mission triggers it's pretty much this case here.
+- (2021-06-01) As mentioned before the only false triggers were the 5th missions triggering earlier than expected and that was fixed already.
+- (2021-08-02) I've done this mission 3 times and the achievement's still not popping damn
+- (2021-08-02) (I started with Russian mob, then krishna and my last mission is Army Base Alert, job #7 from Zaibatsu)
+- (2021-09-18) Not trigger for me too, can do something about it? Already try finishing whit different gangs and never trigger
+- (2021-09-18) I dont want to start again, help!
+
+======================================================================
+S-Uzi Machine Gun (1 pts) - id 154138
+Find a machinegun and fire it
+0 comentario(s)
+
+
+======================================================================
+Pistol (1 pts) - id 154139
+Find a pistol and fire it
+0 comentario(s)
+
+
+======================================================================
+Dual Pistols (3 pts) - id 154140
+Find dual pistols and fire it
+0 comentario(s)
+
+
+======================================================================
+Silenced Machine Gun (3 pts) - id 154433
+Find a silenced machinegun and fire it
+0 comentario(s)
+
+
+======================================================================
+Flame Thrower (4 pts) - id 154434
+Find a flamethrower and fire it
+0 comentario(s)
+
+
+======================================================================
+Shotgun (3 pts) - id 154435
+Find a shotgun and fire it
+0 comentario(s)
+
+
+======================================================================
+Molotov Cocktail (3 pts) - id 154436
+Find a molotov cocktail and fire it
+0 comentario(s)
+
+
+======================================================================
+Grenade (4 pts) - id 154437
+Find a grenade and throw it
+0 comentario(s)
+
+
+======================================================================
+Rocket Launcher (4 pts) - id 154438
+Find a rocket launcher and fire it
+0 comentario(s)
+
+
+======================================================================
+ElectroGun (4 pts) - id 154439
+Find an electrogun and fire it
+1 comentario(s)
+
+- (2021-12-13) Doesn't trigger :(
+
+======================================================================
+Extra Lives (5 pts) - id 154440
+Reach 10 Lives
+0 comentario(s)
+
+
+======================================================================
+Math Teacher (10 pts) - id 154441
+Reach 10x Multiplier
+0 comentario(s)
+
+
+======================================================================
+New City (5 pts) - id 154623
+Unlock Residential District
+0 comentario(s)
+
+
+======================================================================
+Another New City (10 pts) - id 154624
+Unlock Industrial District
+0 comentario(s)
+
+
+======================================================================
+3rd Bonus  (10 pts) - id 154625
+Unlock the third bonus level
+1 comentario(s)
+
+- (2026-10-31) having trouble unlocking this one??? i finished area 1 and made sure to save getting all the tokens for after completing the last mission, but it still wont unlock even though i exit with 25 tokens. Do i need to do kill frenzies too or is there some other wierd bug messing it up
+
+======================================================================
+4th Bonus (10 pts) - id 154761
+Unlock the fourth bonus level
+7 comentario(s)
+
+- (2021-06-01) Didnt notice before but i have unlocked this level but dont trigger
+- (2021-06-01) Fixed and awarded. Logic wasn't expecting more than one bonus level could be unlocked at same time.
+- (2021-06-01) I read you unlock them collecting the gta badges but dont know how many of them so will see in the final disctrict how many they are
+- (2021-06-01) The 9 stages should be unlocked by: 3 for completing each map by reaching the necessary score, 3 for collecting all tokens on each map and 3 for completing all missions on each map.
+- (2021-06-01) Then F bonus map shold be in the second map and i dont unlock it, i make all frenzy, all tokens, all missions and was whit like 88 millon points still not unlock
+- (2021-06-01) Bonus are not attached to maps. You can unlock it even on first or third maps also if you collect all tokens there when you already have 5 bonus unlocked.
+- (2021-06-01) Only bonus A is unlocked by specifically playing the first map, any other bonus can be unlocked by playing different maps.
+
+======================================================================
+5th Bonus (10 pts) - id 154762
+Unlock the fifth bonus level
+0 comentario(s)
+
+
+======================================================================
+6th Bonus (10 pts) - id 154763
+Unlock the sixth bonus level
+2 comentario(s)
+
+- (2026-01-27) I unlocked this achievement but the bonus level doesn't show in the list of unlocked levels. I don't really understand how this game works. Should it be there after I collect all the tokens in area 2?
+- (2026-07-14) How do I unlock this bonus level? I've already collected Tokens and only unlocked levels D and E, but level F hasn't dropped even after replaying the entire level focusing only on tokens and leaving the area.
+Como eu libero esse bônus level? Já fiz a coleta de Tokens e somente liberei os níveis D e E, mas a F não caiu nem mesmo após eu refazer a fase completa somente focando em tokens e saindo da área.
+
+======================================================================
+7th Bonus (25 pts) - id 154764
+Unlock the seventh bonus level
+0 comentario(s)
+
+
+======================================================================
+8th Bonus (25 pts) - id 154765
+Unlock the eighth bonus level
+1 comentario(s)
+
+- (2022-04-14) Eu preciso coletar todos os 25 distintivos e fazer todas as missões da fase ou só preciso coletar os distintivos ?
+
+======================================================================
+9th Bonus (25 pts) - id 154766
+Unlock the ninth bonus level
+7 comentario(s)
+
+- (2021-06-20) Dont trigger, already tired of starting again and again xD made everything, finish the bonus but dont trigger when should this one
+- (2021-06-23) Still dont fixed? :c
+- (2021-06-23) I can't find any problem, do you have a savestate so I can test it?
+- (2021-06-23) yes, how i can send you
+- (2021-06-23) At discord, you can DM me
+- (2024-10-18) Thanks to Sajkee for this info: to unlock this stage, you must complete all jobs - including Final Job - on Industrial while also exiting the stage with all tokens collected.  You cannot die/save after Final Job and then collect the tokens.
+- (2025-10-05) Here's how I unlocked bonus level I (see summary at bottom):
+
+- I already had a save file after finishing all the missions only on industrial zone, including
+the final job also on industrial zone (so yes, you can save after final job and collect all the tokens later. Also forget about all other zones, they're not necessary. I know because I had a different save file for each zone and this save file was industrial zone only).
+
+- I loaded that save file (for convenience, I already had lots of money/weaponry).
+
+- Collected all 25 tokens in industrial zone only (I died and was busted several times while collecting them and had no problem).
+
+- After collecting all 25 and WITHOUT saving, not even entering the "Jesus Saves" building (this is very important, because otherwise your tokens counter will reset to zero) I finished the level (following the pink marker as normally).
+
+- I ASSUME there are only three requirements for unlocking bonus I: get all 25 tokens, reach the money goal and leave the zone.
+
+I DIDN'T VERIFY IF IT WAS ALSO NECESSARY TO FINISH ALL THE MISSIONS. As I said I already had a save with only all industrial missions completed and didn't test without missions because industrial tokens are really hard to get.
+
+What I'm 100% sure it's NOOOT necessary to unlock bonus I:
+- collect tokens on the other zones (downtown/residential)
+- finish jobs on the other zones (downtown/residential)
+- beat in one go downtown -> residential -> industrial
+
+Sorry for the long text but there's little to no info as to how to get this bonus, also take it with a grain of salt because it's what worked for me.
+
+- In summary: I finished all missions only on industrial zone (not sure if this is a requirement), collected all 25 tokens only on industrial and finished the level (NOT pause -> exit). Before finishing I double checked the token counter was at 25.
+
+======================================================================
+Bonus A Cleared (10 pts) - id 154767
+Clear the first bonus level
+0 comentario(s)
+
+
+======================================================================
+Bonus B Cleared (10 pts) - id 154768
+Clear the second bonus level
+0 comentario(s)
+
+
+======================================================================
+Bonus C Cleared (10 pts) - id 154769
+Clear the third bonus level
+3 comentario(s)
+
+- (2025-12-10) Why is my timer moving so quick
+- (2025-12-11) Finally got this by running the game at 30fps with less than a second left. Why is no one complaining about this damn near being broken. I don’t know I’m playing on duck station on my laptop displaying it on my big tv so maybe there’s input delay making it harder?
+- (2026-10-30) This one is insane I had 0 seconds left on the clock when I got it. It has to be a perfect run.
+
+======================================================================
+Bonus D Cleared (10 pts) - id 155139
+Clear the fourth bonus level killing all pedestrians
+0 comentario(s)
+
+
+======================================================================
+Bonus E Cleared (10 pts) - id 155140
+Clear the fifith bonus level killing all pedestrians
+0 comentario(s)
+
+
+======================================================================
+Bonus F Cleared (10 pts) - id 155141
+Clear the sixth bonus level killing all pedestrians
+1 comentario(s)
+
+- (2021-10-04) This one also not trigger
+
+======================================================================
+Bonus G Cleared (10 pts) - id 155143
+Kill at least 90 targets on the seventh bonus level
+0 comentario(s)
+
+
+======================================================================
+Bonus H Cleared (10 pts) - id 155144
+Kill at least 90 targets on the eighth bonus level
+2 comentario(s)
+
+- (2021-11-27) text edit: eigth -> eighth
+- (2025-01-08) This is the most difficult one for PS1. Here is the path I followed, in case anyone else has trouble with it:
+https://imgur.com/a/9UWFpHZ
+
+======================================================================
+Bonus I Cleared (10 pts) - id 155145
+Kill at least 90 targets on the ninth bonus level
+2 comentario(s)
+
+- (2025-06-04) I. Hate. This. Stage.
+- (2025-06-04) Well, okay, got it. So, for anyone dumb enough to struggle with it like me: Don't go after the gunners.
+
+I know, sounds logical, but the runners are dodgy to hit in open space, so I went after the gunners because they were the only reliable source of kills. But if you:
+
+1) Use the very forgiving 30 seconds time frame of the first 15 kills to get an extra machine gun (lower left one, upper right is difficult).
+
+2) Run back to the armor pickup (pass the threshold to gain bonus time if you need it)
+
+3) Run to the outer walls and stick to them
+
+4) Ignore the gunners and kill the runners that, for some reason, also spawn more this way...
+
+For some reason they'll stick to the wall instead of going on crazy and erratic paths like in open space. It's still a little hard, but it will take you 1 to 10 tries (I made it in 2) instead of the 22 HOURS I WASTED TRYING IT THE OTHER WAY.
+
+Hope this helps someone else, bye.
+
+======================================================================
+Back-To-Front Bonus (5 pts) - id 155148
+Drive backwards with wanted level of 4 or more for enough time
+5 comentario(s)
+
+- (2021-05-29) "for enough time" seems a bit vague?
+- (2021-05-29) Game don't register the distance, so even if I said 10 miles that wouldn't help at all. It's an in-game bonus and you may notice when it triggers like any other bonus.
+- (2021-05-30) Is pretty easy actually, find a big space, hide from the police and drive backwards in circles until you get it
+- (2023-10-01) take one of the kill frenzy tanks and drive backwards
+- (2024-08-22) Great tips here. Never even knew of this bonus as a child I think…
+
+======================================================================
+Accuracy Bonus (5 pts) - id 155149
+Shoot pedestrian 25 times with bullets or rockets without missing
+2 comentario(s)
+
+- (2024-08-22) Online I find the following additional information that may be helpful (and hopefully it’s accurate…):
+
+Hit pedestrians 25 times in a row with a bullet or rocket. The counter resets if you hit nothing or a wall, but continuous if you hit a car or get busted or wasted.
+- (2024-11-10) To clarify, this does not mean shoot 25 separate pedestrians. It does mean just shoot them 25 times.
+
+I found the easiest way to get this done was to attract S.W.A.T at wanted level 4. Run away from them until they are lined up behind you, then turn around and walk backwards whilst shooting them with a machine gun at a fairly close range. By the time all 4 of the S.W.A.T members are dead you should have shot them with at least 25 bullets.
+
+======================================================================
+Car Jacka (5 pts) - id 155150
+Steal 75 Cars in one session without saving
+0 comentario(s)
+
+

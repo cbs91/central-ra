@@ -1,0 +1,563 @@
+Grand Theft Auto: San Andreas [Subset - Viva Las Venturas] - comentarios do RetroAchievements - jogo 22085
+
+======================================================================
+Beginner's Luck (1 pts) - id 287031
+In Video Poker, get a pair of Jacks or better
+1 comentario(s)
+
+- (2025-11-13) welcome to the freakin’ gauntlet
+
+======================================================================
+Double Trouble (2 pts) - id 287032
+In Video Poker, get a Two Pair
+0 comentario(s)
+
+
+======================================================================
+Threesome (3 pts) - id 287033
+In Video Poker, get a Three of a Kind
+0 comentario(s)
+
+
+======================================================================
+Like A Plank (3 pts) - id 287034
+In Video Poker, get a Straight
+0 comentario(s)
+
+
+======================================================================
+Down The Drain (3 pts) - id 287035
+In Video Poker, get a Flush
+0 comentario(s)
+
+
+======================================================================
+New Orleans (5 pts) - id 287036
+In Video Poker, get a Full House
+0 comentario(s)
+
+
+======================================================================
+The More The Merrier (5 pts) - id 287037
+In Video Poker, get a Four of a Kind
+1 comentario(s)
+
+- (2026-06-18) Taboo
+
+======================================================================
+Whip It Up (10 pts) - id 287038
+In Video Poker, get a Straight Flush
+9 comentario(s)
+
+- (2025-11-04) 📊 Odds
+
+
+
+The probability of a Straight Flush in standard 5-card poker is 1 in 72,192 hands (about 0.00139%).
+
+So yeah — very rare!
+- (2026-01-19) No saben como odio estos logros que son puro clicker, pero bueno me falta el de la escalera real y adios a este subset, y luego ire por el que sacaron el de hace una semana :v
+- (2026-01-23) Imo this and royal flush should give more points. 10 points for something that's 1/72k chance is kinda too low.
+- (2026-04-22) I hit a Royal Flush manually in about 13 hours with 2x emulation speed. I wonder how many hours it would take to hit a Straight Flush using a macro? I'll give it a try, but I'll probably try it manually a bit later.
+- (2026-04-24) Damn, it was harder than Royal Flush for me, but after 25 hours of manual play I finally got it.
+- (2026-05-24) Finalmente meu Deus consegui!!
+- (2026-08-07) Been days finally got one of these two achievements
+- (2026-10-03) eu desisto
+- (2026-11-13) I got that using macro
+cant wait to unlock the other flush
+and flush this subset down the toilet later
+
+======================================================================
+Counting Cards (25 pts) - id 287039
+In Video Poker, get a Royal Flush
+53 comentario(s)
+
+- (2023-02-20) This really should be worth 50. It's far and away the most difficult achievement in the set.
+- (2023-09-09) For those, like me, who know nothing about cards games, the Royal Flush is: an ace, king, queen, jack and 10, ALL OF THE SAME SUIT (the order doesn't matter).
+
+
+
+After you select "deal", your first set of cards will be presented. At this point, notice you can "hold" as many cards as you want. It is important for you to hold any of the above mentioned cards that appears to increase your chances.
+
+
+
+A personal tip: don't waste time if only one card that contributes to the Royal Flush appears (the chances will be minimal), quickly skip to another attempt.
+
+
+
+I finally got it at the 3rd day and the first set of cards gave me three of the five cards needed.
+
+
+
+Good luck!
+- (2025-01-20) how is this only 25 points??
+- (2025-02-04) Two weeks doing this after work and I still haven't gotten it.
+- (2025-02-12) This really should be 50 points, given how low the odds actually are: https://web.archive.org/web/20221205181119/https://rene.pub/blog/video-poker-royal-flush
+- (2025-05-13) If I had a Dollar for every time I got 4/5 correct cards for this...
+- (2025-06-22) Attempting for months now with an auto clicker running while I do other stuff. Still no luck.
+- (2025-07-24) Finally, got it in a rage fueled session when I couldn't get LCS's Social Dominance :3
+- (2025-08-24) Has someone had success with a macro? I setup a "D-PAD DOWN + X" macro to constantly "Deal". Had no luck over the course of 3 days. Of course, 2x Fast Forward is always active.
+- (2025-08-24) I'm honestly at a loss here. At some point you'll feel utterly defeated by this cheevo. No doubt about that.
+- (2025-08-24) I like to call this one the 'Funky President Torment Nexus'
+- (2025-09-12) I'm starting to think this is impossible. I don't know how many hours I've been at it, how many hours I've left the game running at 2x speed with a d-pad down + x macro. No. Luck. I can't even get a straight flush. My god guys. I've mastered 4 games in-between sessions. 4 games. Can you guys confirm you got it? I can't trust hardcore unlocks anymore after this one. Maybe I'm doing something wrong? Maybe playing on the $1 machine is a no-go? Maybe I should insert 5 coins? Maybe the Royal Flush doesn't exist and it's all a big troll?
+- (2025-09-12) @JohnnyTheHotGuy I finally got it a week ago after months of using the macro. It’ll happen eventually.
+- (2025-09-12) Yeah man after reading your comment from "04 Feb 2025, 03:20" I immediately went to check your hardcore timestamp: "07 Sep, 2025 19:20". This says a lot about society.
+- (2025-11-04) 🎲 Exact Odds
+
+
+
+In standard 5-card poker, the math is:
+
+
+
+Probability=42,598,960
+
+Probability=
+
+2,598,960
+
+4
+
+	​
+
+
+
+
+
+That’s because:
+
+
+
+There are 4 possible royal flushes (one per suit)
+
+
+
+And 2,598,960 total 5-card combinations
+
+
+
+So:
+
+
+
+42,598,960=0.000001539
+
+2,598,960
+
+4
+
+	​
+
+
+
+=0.000001539
+
+
+
+or in plain terms:
+
+
+
+1 in 649,740 hands
+
+(~0.000154% chance)
+
+
+
+That means on average, you’d see one Royal Flush only once in about 650,000 hands — extremely rare.
+- (2025-11-22) i've been running the macro in the background for over a week in total, my GPU probably hates me. my biggest fear is that i've already landed or will land the royal flush, but it'll happen on the hand that gets automatically discarded, and then i just won't get it ever again.
+- (2025-11-24) @rocsfthr the idea of using macro to get royal flush is bad like really bad 
+
+imagine you get 4 cards to get royal and you only need to hold all of them so you can get the last one 
+
+you are risking 1 in half million chance to get it again i don't recommend doing it
+- (2025-11-24) @EEez you were saying?
+- (2025-11-30) Finally got it after playing poker for over 30 hours over 4 months. This achievement is the only reason not to play this subset, lol
+- (2025-12-04) Macro method worked for me. Running for about 40 hours or so until it hit the Royal flush. Total master time 48 hours over 8 days, so not to bad overall.
+- (2025-12-06) @rocsfthr yeah exactly
+- (2025-12-30) Finalllllllllly i got it
+- (2025-12-31) I've learned my lesson Mr. Satan, I'll never gamble again.
+- (2026-01-01) OMG it feels so good to get it.
+- (2026-01-07) Got it in $1 machine, strategy is keep choosing the highest card cuz there's a chance you can make 2/5, 3/5, and 4/5 card on a deck that straight flush or royal
+- (2026-01-12) I ran a macro for like 25 hours, didn't get it. I decide to grind through this for an hour manually so I could hold cards and got it within an hour
+- (2026-01-24) That should be worth 50 or 100 because it's a lot of days, weeks, and months spent for 25.
+- (2026-01-28) This single achievement took me 74 hours to get, most of which was spent manually playing. That's more time than i've spent on 90% of the games i played, and 5 hours below my san andreas savefile playtime after mastering the entire main set. That being said, 25 points for this is a joke, i don't really care for the whole point system, but since it is a thing after all, this should be 50 points at the very minimum, but 100 points would make more sense. Sure, it doesn't take skill to get this and you can get it quick if you're the luckiest person alive, but it's just as easy to get unlucky and have to spend dozens, even hundreads of hours on this. Take some of the pokemon shiny achievements for example, the more time consuming ones give 50 to 100 points and the odds to get them are way lower than this, so i don't get why this is only 25 points and i see that others agree with this.
+- (2026-01-28) Sorry, i meant the odds on shiny pokemons are higher, not lower, lol.
+- (2026-01-29) HA OCURRIDO
+- (2026-01-31) omg finally I can forget about poker forever
+- (2026-02-12) With the macro running nonstop at 90 FPS, I got it in around 127 hours, about a hand every two seconds. Very lucky.
+- (2026-02-19) Not gonna lie, this sounds more like a 50 pointer
+- (2026-03-28) No les voy a mentir, hice una macro y lo he dejado corriendo 6 a 8 horas cada dia. Tuve de periodos, fue antes del 2025 cerca de Noviembre hasta Enero 2026 y lo retome en la ultima semana de Marzo.
+
+Cuando lo obtuve se lo conte a toda mi familia JAJAJA
+
+No volvere a jugar poker nunca mas
+
+Y lo mas importante ahora si hare el ultimo subset de GTA SA MASTER SAVE
+
+Suerte amiguitos, la paciencia es clave en este logro
+- (2026-04-01) 6 hours wasted ,yippie
+- (2026-04-12) 480 hours wasted for 25 points. never again.
+- (2026-04-22) Lol I got two royal flushes in one day even though I was trying to get a straight flush :D
+- (2026-04-23) FUUUUUUUUUUCCCCCCCCKKKK YYYYYYYYYYEEEEEEEEEAAAAAAAAAHHHHHHHH!!!!!!!!
+I FINALLY GOT THE ROYAL FLUSH AFTER 80 HOURS AND OVER 2 MONTHS,I'M NEVER GAMBLING AT THE CASINO IN THIS GAME NEVER A-FUCKING-GAIN.SO GOODBYE FOREVER TO THIS FUCKING SUBSET I CAN FINALLY MOVE ON TO THE NEXT ONE.GOODBYE,SEE YOU NEVER CASINO.
+- (2026-05-31) this is pretty easy if you're pure of heartttt
+- (2026-06-22) One Eternity later and still nothing... 25 points is crazy
+- (2026-06-23) im free as well. passing the luck along. gl everyone
+- (2026-07-13) I'm hating this so much while trying
+- (2026-07-14) It's been 3 days since I'm trying :(
+- (2026-08-06) 48 hours of macro and Manuel trying to get this and a straight flush and nothing to show for it
+- (2026-08-19) The amount of time I’ve spent trying to get this and failing is absurd
+- (2026-08-19) I feel the macro drastically reduces the chances. I followed advice from @ThiagoReis from 2023, with hyper speed. I didn't even see what cards triggered the Royal Flush, I was in such shock.
+- (2026-08-21) Im only one hour in, and the amount of time I've seen 4 out of 5 is infuriating
+- (2026-09-06) Welcome to Purgatory °_°
+- (2026-09-21) Easily by far the worst Achievement in the set and the master set
+- (2026-10-17) Got it by accident while i was doing the debt threat phone call achievement. But it took a lot of tries. GL to everyone else who is trying to get this.
+- (2026-10-18) AI tells me that: Odds: 1 in 649,740 (approx. 0.000154%)
+Hitting the Lotto jackpot is about 21.5 times harder than getting a Royal Flush dealt directly in a 5-card hand.
+- (2026-11-01) I left my game running with uncapped emulation speed for 62 hours straight while I was gone for a weekend and got the royal flush to occur literally the moment I got home, holy shit. I was checking my score while I was gone every now and then and seeing it jump up made me so giddy, thank god I didn't have to actually put in any work myself lmao
+- (2026-11-06) I NEVER WANT TO SEE ANOTHER CARD IN MY LIFE took me about a 14 hours total time
+
+======================================================================
+Some Change (1 pts) - id 287040
+Spin $2 on the Wheel Of Fortune while only betting on $2
+0 comentario(s)
+
+
+======================================================================
+Dizzy (2 pts) - id 287041
+Spin $5 on the Wheel Of Fortune while only betting on $5
+0 comentario(s)
+
+
+======================================================================
+You Spin Me Right Round Baby (3 pts) - id 287042
+Spin $10 on the Wheel Of Fortune while only betting on $10
+0 comentario(s)
+
+
+======================================================================
+Who Wants To Be A Millionaire (5 pts) - id 287043
+Spin $20 on the Wheel Of Fortune while only betting on $20
+0 comentario(s)
+
+
+======================================================================
+Jackpot! (10 pts) - id 287044
+Spin the Jackpot on the Wheel Of Fortune while only betting on $40
+0 comentario(s)
+
+
+======================================================================
+Double Down (3 pts) - id 287065
+In Blackjack, double down and win that hand
+0 comentario(s)
+
+
+======================================================================
+Shortcut (5 pts) - id 287066
+In Blackjack, win with a Blackjack on your opening hand
+0 comentario(s)
+
+
+======================================================================
+Spliced (10 pts) - id 287067
+In Blackjack, split a hand and win both
+2 comentario(s)
+
+- (2026-01-06) How to achieve these?
+- (2026-01-21) To split, you must be dealt two identical cards in your initial hand.
+
+======================================================================
+Eiffel 65 (2 pts) - id 287069
+At Inside Track, place your bet on the Blue horse and win
+0 comentario(s)
+
+
+======================================================================
+Communism (2 pts) - id 287070
+At Inside Track, place your bet on the Red horse and win
+0 comentario(s)
+
+
+======================================================================
+Lightning Speed (2 pts) - id 287071
+At Inside Track, place your bet on the Yellow horse and win
+0 comentario(s)
+
+
+======================================================================
+Diverse Horse (2 pts) - id 287072
+At Inside Track, place your bet on the Purple horse and win
+0 comentario(s)
+
+
+======================================================================
+Horseshoe (2 pts) - id 287073
+At Inside Track, place your bet on the Teal horse and win
+2 comentario(s)
+
+- (2026-08-31) ALL IN ON THE CHOCOLATE STARFISH!!! (and to a lesser extent; the hotdog flavored water)
+- (2026-10-08) First try at 11/1 while doing master save luck is on my side
+
+======================================================================
+Tetris (3 pts) - id 287053
+In Roulette, win by only betting on a single Street Bet
+3 comentario(s)
+
+- (2025-08-29) How to do this?
+- (2025-12-21) Place your bet at the edge of the table (right side) on the edge line, next to the number. Not on the line between numbers that separate the rows the chips have to be placed beside the number on the right edge line.  This will bet the row of numbers you set the chips next to like 1-3, 4-6 etc
+- (2026-08-21) It's exactly what @AliG2112 said above
+
+======================================================================
+Square Up (3 pts) - id 287054
+In Roulette, win by only betting on a single Corner Bet
+2 comentario(s)
+
+- (2026-07-05) how do i do this?
+- (2026-07-17) place one chip in square like this:
+
+10 - 11
+---●---
+13 -  14
+
+======================================================================
+Split The Bill (5 pts) - id 287055
+In Roulette, win by only betting on a single Split Bet
+2 comentario(s)
+
+- (2026-08-15) How do i get this one? XD
+- (2026-08-16) Line between 20 and 23 for example.
+
+======================================================================
+Spread Your Chances (2 pts) - id 287052
+In Roulette, win by only betting on a single Line Bet
+2 comentario(s)
+
+- (2024-09-18) How to bet for this?
+- (2025-01-25) Put the chip on the line between any numbers (like 18 and 21) and make sure it's up agains the right edge.
+
+======================================================================
+Going Down (10 pts) - id 287056
+In Roulette, win by only betting on a single Straight Bet
+2 comentario(s)
+
+- (2026-01-01) For me, for some reason, 23 is the easiest one to bet
+- (2026-03-21) I thought this was a silly joke, but I just saw three 23s in a row.
+
+I guess The Truth wasn't lying..
+
+======================================================================
+I See Red (1 pts) - id 287045
+In Roulette, win by only betting on the Red Colour Bet
+0 comentario(s)
+
+
+======================================================================
+Fifty-Fifty (1 pts) - id 287046
+In Roulette, win by only betting on the Black Colour Bet
+0 comentario(s)
+
+
+======================================================================
+Are You Even Trying (1 pts) - id 287047
+In Roulette, win by only betting on Even
+0 comentario(s)
+
+
+======================================================================
+Odd Fellow (1 pts) - id 287048
+In Roulette, win by only betting on Odd
+0 comentario(s)
+
+
+======================================================================
+Ebb And Flow (1 pts) - id 287049
+In Roulette, win by only betting on a single High Low Bet
+0 comentario(s)
+
+
+======================================================================
+Excel Sheet (1 pts) - id 287050
+In Roulette, win by only betting on a single Column Bet
+0 comentario(s)
+
+
+======================================================================
+Eggy (1 pts) - id 287051
+In Roulette, win by only betting on a single Dozen Bet
+0 comentario(s)
+
+
+======================================================================
+Lucky Strike (25 pts) - id 287057
+In Roulette, win by only betting on Green
+2 comentario(s)
+
+- (2023-02-20) This achievement is bugged. It's not dropping for me.
+- (2026-09-06) for anyone using macros to afk it, just dont....
+
+the macro confirms the result too quickly and RA cant register the value on time, so you will win the bet without unlocking it...
+
+and that goes for all the roulette bets
+
+turbo still works tho
+
+======================================================================
+Play That Funky Music (5 pts) - id 287058
+At the Slot Machine, win by getting 3 Cherries
+1 comentario(s)
+
+- (2026-07-22) got this from 3 grapes
+
+======================================================================
+Wooow! Grape! (5 pts) - id 287059
+At the Slot Machine, win by getting 3 Grapes
+18 comentario(s)
+
+- (2026-01-18) weird this randomly unlocked for me when i started the dancing mini game on the beach. i'm about to reset the achievment.
+- (2026-02-08) Same issue as the other achievement with the dancing minigame
+- (2026-03-06) same here, now i'v noticed. Popped out and without I even touch this minigame, slot machine, idk. This one too. https://retroachievements.org/achievement/287061
+- (2026-03-13) Glad I'm not the only one who had it glitch out and unlock during that og loc mission.
+- (2026-03-17) This popped during the beach for me as well resetting.
+- (2026-04-09) Got this during a dance minigame from San Fierro as well
+- (2026-04-24) Got this achievement randomly from OG Loc mission "Life's a Beach".
+- (2026-05-04) Ganhei isso na missão "Life's a beach" kkk vou reiniciar essa também
+- (2026-05-10) yep, same issue happened to me yesterday.
+- (2026-06-04) Same as others, mistakenly triggered by doing the dancing minigame with Denise.
+- (2026-07-14) I'm dying does the name have something to do with this meme:
+https://youtu.be/V8HhZlu5DrU?si=6GCfbgNtK0E0G73s
+- (2026-07-22) triggered when doing the dancing mini game did'nt get it when getting it on the slots :(
+- (2026-08-15) @martinx2526 Same here. This needs to be seriously looked into by someone.
+- (2026-08-20) Bumping this, same issue as other players.
+- (2026-08-24) I unlocked this during "hey hey hey" dancing minigame with girlfriend.
+- (2026-09-11) It unlocked for me randomly during Life's a beach mission
+- (2026-10-07) achivement has been broken for months and still no fix, great
+- (2026-10-12) got this during life's a beach
+
+======================================================================
+Preferably Upside Down (10 pts) - id 287060
+At the Slot Machine, win by getting 3 69's
+9 comentario(s)
+
+- (2023-03-02) three six nine, damn you fine
+- (2024-02-13) I got 3 69s and achievement didn't trigger. Does increasing emulator speed interfere with triggering this achievement?
+- (2026-02-06) Iv'e got this during the dancing minigame Lmao
+- (2026-02-17) same lol
+- (2026-03-23) This, "Jingle Bells", and "Wooow! Grape!" unlocked while I was doing the dancing minigame in the club
+- (2026-04-01) Same here. This cheevo unlocked during the dancing minigame xD
+- (2026-04-09) Again, unlocked during dancing.
+- (2026-07-22) got this during dancing mini game reset the achievement an did'nt get it when i hit 3 69's
+- (2026-08-30) I got this during dancing minigame in Las Venturas.
+
+======================================================================
+Jingle Bells (10 pts) - id 287061
+At the Slot Machine, win by getting 3 Bells
+18 comentario(s)
+
+- (2023-07-05) I got this, but I didn't unlock this.
+- (2026-01-18) Me too it triggered when i started the dancing mini game on the beach for that mission to steal the sound system about to reset it.
+- (2026-01-18) I got this and the grape slot achievements same time while doing a dance minigame with Helena on a date, there's definitely a bug. I'll reset mine.
+- (2026-01-23) Also got this doing the dancing minigame with Denise, there's a pattern emerging...
+- (2026-01-31) me also get when dancing lmao
+- (2026-02-08) Same thing, on a dancing date with Michelle in SF
+- (2026-02-08) I got this and two more random slot machines achievements while dancing in the Los Santos Club, lmao
+
+I'm resetting this
+- (2026-02-14) same as everyone else, going to reset
+- (2026-03-17) This popped during the beach for me as well resetting.
+- (2026-04-09) Just got it during "hey hey hey" dance minigame.
+- (2026-04-24) Also got this achievement randomly from OG Loc mission "Life's a Beach".
+- (2026-04-24) Same situation, unlocking during the beach dance, I only saw it now.
+I'm going to reset this achievement.
+- (2026-05-04) Eu desbloquear na missão do og loc da praia kkk
+- (2026-07-22) got during dancing mini game reset didn't get it when i got 3 bells on slots
+- (2026-07-23) I got this one and the grapes achievement by entering dancing level 2 (hollywood swinging) in the las venturas club. I see several tickets have already been opened mentioning this, so I feel me opening a ticket is redundant
+- (2026-07-23) Update: the 69 one unlocked as well - i will be resetting these achievements once i win the dancing minigame so it doesnt just keep unlocking over and over until I have the relevant dance achievements
+- (2026-08-24) I unlocked this during "hey hey hey" dancing minigame with girlfriend.
+- (2026-09-11) It unlocked for me randomly during Life's a beach mission
+
+======================================================================
+If I Was A Rich Man (25 pts) - id 287062
+At the Slot Machine, win by getting 3 Gold Bars
+0 comentario(s)
+
+
+======================================================================
+Spitting Bars (25 pts) - id 287063
+At the Slot Machine, win by getting 3 Double Gold Bars
+28 comentario(s)
+
+- (2023-08-19) this pays 2500x so I image the odds of hitting it are similar.
+- (2024-02-14) This is taking me way longer than the amount of time it took me to get the royal flush
+- (2024-02-15) I just put a heavy object on my triangle button, walked away and eventually got it lol
+- (2024-09-04) Man, if only CJ didn't starve to death I could just leave the game running overnight and be done with it :D
+- (2024-09-18) After 3 hours of spinning CJ died because of hunger. I noticed that symbols on any slot are not random, they have theirs order.
+- (2024-09-20) How much time did you spend on this? I have spinned over 20 hours and still nothing. This is the stupiest thing I did in whole my life
+- (2024-09-20) 24 hours of beating it. Thanks to frame skipper allowed and rubber wrapped around the gamepad above the triangle button
+- (2025-03-03) Per this post on GTAForums (https://gtaforums.com/topic/997566-the-slot-machines-in-gta-san-andreas-a-study/), the odds of getting three Double Gold Bars are roughly 0.028% (1 in 35,714.28).
+
+
+
+The OP tested this using the Original Xbox version, but I imagine the odds would be similar on other platforms.
+- (2025-03-04) FWIW I just ended up cheesing this by setting up a macro in PCSX2's controller settings to press triangle every frame; I mapped it to F  (also make sure to check the "press to toggle" box, otherwise the macro will only run if you're holding the key). I booted up the game on my PC and Steam Deck, turned on fast-forward and just left them running while I did other things. After an hour or so, the achievement popped on the Deck.
+
+
+
+You may want to check in every now and then, because peds may try to "push" you off of the slot machine you're on by walking into you. If this happens just push them out of the way until they're not walking in circles around the machine.
+- (2025-08-29) So easy, it took just 2 hours that much faster then getting 5 days for the royal flush
+- (2025-11-02) trying this for 4 hours and still nothing
+- (2025-11-03) finally got it
+- (2025-12-01) Echoing what others have said in the comments. Setting up your device so it holds the triangle button down and leaving it running as fast as possible is the best method.
+
+
+
+Quite easy if using android like I was, nethersx2 has a tap to hold feature so turn that on for triangle button, increase EE frame skip to maximum and I got my phone to run around 360% speed.
+
+
+
+Still this took me about 15 hours of spinning to unlock, it's purely rng so good luck.
+
+
+
+I found a useful app which allowed me to turn off the screen so I could just leave it running overnight or during the day when I wasn't using my phone, AMOLED so technically the screen was on but just had a full screen black overlay which prevented nethersx2 from stopping.
+
+
+
+Onto the dreaded straight and royal flush achievements now, which again I will probably set up a macro to continuously deal me new hands while I just leave the device on charge.
+
+
+
+Is this still gaming/fun?? :D
+- (2026-01-15) Mi sugerencia, pongan el limitador de fotogramas a 0 (tomara el maximo posible) y dejar el triangulo activado, me tomo como 10 horas
+- (2026-01-28) Got this one pretty fast, only issue is CJ died like 4 times from starvation in the process of it lmao
+- (2026-01-30) 6 hours...
+- (2026-02-06) I got both this and the single bar one in less than 5 minutes: I must have been lucky, I don't know.
+- (2026-02-13) Yes, you were lucky. That is how RNG works.
+- (2026-02-13) Had all the horseshoes already, if it matters.
+- (2026-03-09) After 3 weeks of absolute egregious pain of NPCs trying their stupidly hardest to push me off the fucking slot machine,i finally got it and it's the 2nd worst achievement for this fucking subset.
+- (2026-04-20) It took me about 15 hours at 2x speed.
+- (2026-05-14) Use the "Never Get Hungry" cheat code to afk, cheat codes don't block achievements for this subset
+
+(Square, L2, R1, Triangle, Up, Square, L2, Up, X)
+- (2026-07-10) Got this before the other single gold bar one, luck helped me this time lol
+- (2026-08-05) Never get hungry and gameplay moves faster cheats helped a lot. Still took hours
+- (2026-08-09) Still not unlocked after 19 hours
+- (2026-08-21) almost 16 hours with double speed cheat + hunger and a NPC stuck on my side so no other can push me. I didnt even saw when the achievement popped, it was 4 am when i woke up and saw that I had unlocked
+very "fun" set must i say
+- (2026-08-31) Tip for you. Set unlimited speed and turbo triangle.
+- (2026-11-08) not sure
+but it seems that the 1$ slot machines has higher win rate because you win less money
+
+======================================================================
+Casino Classic (2 pts) - id 287064
+In Blackjack, win a game
+0 comentario(s)
+
+
+======================================================================
+Exodia (25 pts) - id 287068
+In Blackjack, win a game while having 5 cards in your primary hand
+0 comentario(s)
+
+

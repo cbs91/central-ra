@@ -1,0 +1,750 @@
+{
+  "id": "gta2",
+  "titulo": "Grand Theft Auto 2",
+  "console": "PlayStation",
+  "sets": [
+    11398
+  ],
+  "nomes_sets": {
+    "11398": "Jogo base"
+  },
+  "wiki": "https://gta.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Downtown",
+    "Progresso",
+    "História · Residential · Rednecks",
+    "História · Residential · Cientistas",
+    "História · Residential · Zaibatsu",
+    "História · Industrial · Zaibatsu",
+    "História · Industrial · Russos",
+    "História · Industrial · Krishna",
+    "História · Industrial · Final",
+    "Kill Frenzies e tokens",
+    "Fases bônus",
+    "Armas",
+    "Extras"
+  ],
+  "truques": "**Salve depois de cada missão.** O set é sensível à ordem: às vezes a conquista de uma missão só dispara depois de outra, ou refazendo. Evite save state.\n**Tokens (PS1):** salvar no meio da coleta pode zerar o contador. Junte os 25 de um distrito numa sessão e saia pelo marcador rosa.\n**Fases bônus:** cada distrito libera 3: pontuação pra sair, 25 tokens e todas as missões.\n**Industrial:** não salve depois das Kill Frenzies de trailer, o save corrompe.\n**Respeito:** manter uma gangue no máximo faz ela brigar com a polícia por você (ajuda nas frenzies).",
+  "alertas": [
+    {
+      "t": "Tokens: junte os 25 de cada distrito sem salvar no meio e saia pelo marcador rosa (libera fase bônus)",
+      "c": [
+        137592,
+        137796,
+        154763,
+        154766
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "t": "⚠ Industrial: cuidado com o save",
+      "d": "Depois de qualquer Kill Frenzy de trailer, não salve mais: o jogo trava ao carregar. Planeje fazer as 3 numa tacada e fechar o distrito.",
+      "some_com": 137795
+    },
+    {
+      "t": "🔫 Alma Mater Return",
+      "d": "A missão 7 dos Rednecks tira todas as suas armas. Não gaste dinheiro em arsenal logo antes dela.",
+      "some_com": 137437
+    }
+  ],
+  "checklists": {
+    "154766": [
+      {
+        "h": "Downtown"
+      },
+      {
+        "l": "Pontuação pra sair",
+        "a": [
+          154623
+        ]
+      },
+      {
+        "l": "25 tokens",
+        "a": [
+          137439
+        ]
+      },
+      {
+        "l": "Todas as missões",
+        "a": [
+          136644
+        ]
+      },
+      {
+        "h": "Residential"
+      },
+      {
+        "l": "Pontuação pra sair",
+        "a": [
+          154624
+        ]
+      },
+      {
+        "l": "25 tokens",
+        "a": [
+          137592
+        ]
+      },
+      {
+        "l": "Todas as missões",
+        "a": []
+      },
+      {
+        "h": "Industrial"
+      },
+      {
+        "l": "Pontuação pra sair",
+        "a": []
+      },
+      {
+        "l": "25 tokens",
+        "a": [
+          137796
+        ]
+      },
+      {
+        "l": "Todas as missões (com o Final Job)",
+        "a": [
+          154123
+        ]
+      }
+    ]
+  },
+  "ligadas": [
+    [
+      154625,
+      154761,
+      154762,
+      154763,
+      154764,
+      154765,
+      154766
+    ],
+    [
+      137438,
+      137591,
+      137795
+    ],
+    [
+      137439,
+      137592,
+      137796
+    ]
+  ],
+  "conquistas": [
+    {
+      "id": 136623,
+      "t": "Get ZitZaki!",
+      "g": 0,
+      "w": "Get ZitZaki"
+    },
+    {
+      "id": 136624,
+      "t": "Bank Robbery!",
+      "g": 0,
+      "w": "Bank Robbery"
+    },
+    {
+      "id": 136625,
+      "t": "Destroy Happy Gas!",
+      "g": 0,
+      "w": "Destroy Happy Gas"
+    },
+    {
+      "id": 136626,
+      "t": "Get Gama Rei!",
+      "g": 0,
+      "w": "Get Gama Rei"
+    },
+    {
+      "id": 136627,
+      "t": "Follow Traitor!",
+      "g": 0,
+      "w": "Follow Traitor"
+    },
+    {
+      "id": 136628,
+      "t": "Steal Swat Van!",
+      "g": 0,
+      "w": "Steal Swat Van"
+    },
+    {
+      "id": 136629,
+      "t": "Stop the Tank!",
+      "g": 0,
+      "w": "Stop the Tank"
+    },
+    {
+      "id": 136630,
+      "t": "Radio Za-Za!",
+      "g": 0,
+      "w": "Radio Za-Za"
+    },
+    {
+      "id": 136631,
+      "t": "Pizza Cake!",
+      "g": 0,
+      "w": "Pizza Cake"
+    },
+    {
+      "id": 136632,
+      "t": "Who's Behind You!",
+      "g": 0,
+      "w": "Who's Behind You"
+    },
+    {
+      "id": 136633,
+      "t": "Destroy J-Lab!",
+      "g": 0,
+      "w": "Destroy J-Lab"
+    },
+    {
+      "id": 136634,
+      "t": "Getta Isetta!",
+      "g": 0,
+      "w": "Getta Isetta"
+    },
+    {
+      "id": 136635,
+      "t": "Taxi Drivers Must Die!",
+      "g": 0,
+      "w": "Taxi Drivers Must Die"
+    },
+    {
+      "id": 136636,
+      "t": "Start a Gang War!",
+      "g": 0,
+      "w": "Start a Gang War"
+    },
+    {
+      "id": 136637,
+      "t": "Cop Car Crush!",
+      "g": 0,
+      "w": "Cop Car Crush"
+    },
+    {
+      "id": 136638,
+      "t": "Drug Dealing!",
+      "g": 0,
+      "w": "Drug Dealing"
+    },
+    {
+      "id": 136639,
+      "t": "Kill Loonies!",
+      "g": 0,
+      "w": "Kill Loonies"
+    },
+    {
+      "id": 136640,
+      "t": "Yutes Must Die!",
+      "g": 0,
+      "w": "Yutes Must Die"
+    },
+    {
+      "id": 136641,
+      "t": "Big Bank Job!",
+      "g": 0,
+      "w": "Big Bank Job"
+    },
+    {
+      "id": 136642,
+      "t": "Armored Cars!",
+      "g": 0,
+      "w": "Armored Cars"
+    },
+    {
+      "id": 136643,
+      "t": "Bank Van Theft!",
+      "g": 0,
+      "w": "Bank Van Theft",
+      "tip": "Bug conhecido: muitos não receberam. O que funcionou pra um jogador: fazer as missões 6 e 7 dos Zaibatsu em sequência (com o emulador em modo replay, se já tiver a 6)."
+    },
+    {
+      "id": 136644,
+      "t": "The Final Job - Downtown",
+      "g": 0,
+      "w": "The Final Job - Downtown"
+    },
+    {
+      "id": 154623,
+      "t": "New City",
+      "g": 1
+    },
+    {
+      "id": 137431,
+      "t": "Gang Car Bang!",
+      "g": 2,
+      "w": "Gang Car Bang"
+    },
+    {
+      "id": 137432,
+      "t": "Blow-Up!",
+      "g": 2,
+      "w": "Blow-Up"
+    },
+    {
+      "id": 137433,
+      "t": "Benson Burner!",
+      "g": 2,
+      "w": "Benson Burner",
+      "tip": "Tinha um bug que disparava a da missão 5; já foi corrigido."
+    },
+    {
+      "id": 137434,
+      "t": "In Too Deep!",
+      "g": 2,
+      "w": "In Too Deep",
+      "tip": "Se não disparar e você já tem a conquista em softcore de outro emulador, resetar a de softcore resolveu pra um jogador."
+    },
+    {
+      "id": 137435,
+      "t": "Second Hand Tank",
+      "g": 2,
+      "w": "Second Hand Tank"
+    },
+    {
+      "id": 137436,
+      "t": "Gang Land Nonsense",
+      "g": 2,
+      "w": "Gang Land Nonsense"
+    },
+    {
+      "id": 137437,
+      "t": "Alma Mater Return!",
+      "g": 2,
+      "w": "Alma Mater Return",
+      "tip": "**Atenção:** você perde todas as armas nessa missão. Gaste antes ou não compre nada caro."
+    },
+    {
+      "id": 137584,
+      "t": "Pickup n' Drown",
+      "g": 3,
+      "w": "Pickup n' Drown"
+    },
+    {
+      "id": 137585,
+      "t": "Fake Truce",
+      "g": 3,
+      "w": "Fake Truce"
+    },
+    {
+      "id": 137586,
+      "t": "Labrat's Plan",
+      "g": 3,
+      "w": "Labrat's Plan"
+    },
+    {
+      "id": 137587,
+      "t": "Race n' Kidnap",
+      "g": 3,
+      "w": "Race n' Kidnap"
+    },
+    {
+      "id": 137588,
+      "t": "Redneck Attack!",
+      "g": 3,
+      "w": "Redneck Attack"
+    },
+    {
+      "id": 137589,
+      "t": "RC Taxi!",
+      "g": 3,
+      "w": "RC Taxi"
+    },
+    {
+      "id": 137590,
+      "t": "The Dam!",
+      "g": 3,
+      "w": "The Dam",
+      "tip": "Bug: no fim, ao fugir, cruzar a seta às vezes não conta. Pular por cima de um carro em cima da seta resolveu."
+    },
+    {
+      "id": 137605,
+      "t": "Flame It!",
+      "g": 4,
+      "w": "Flame It"
+    },
+    {
+      "id": 137606,
+      "t": "SRS Destruction!",
+      "g": 4,
+      "w": "SRS Destruction",
+      "tip": "A missão tem atraso no gatilho: fique parado no telefone até o diálogo começar."
+    },
+    {
+      "id": 137607,
+      "t": "Operation Z",
+      "g": 4,
+      "w": "Operation Z"
+    },
+    {
+      "id": 137608,
+      "t": "Valdez Alert",
+      "g": 4,
+      "w": "Valdez Alert"
+    },
+    {
+      "id": 137609,
+      "t": "Cop Stealin",
+      "g": 4,
+      "w": "Cop Stealin"
+    },
+    {
+      "id": 137610,
+      "t": "Mall Murder!",
+      "g": 4,
+      "w": "Mall Murder",
+      "tip": "Estoque molotovs e fique no alto dos muros de fora jogando nos cientistas."
+    },
+    {
+      "id": 137611,
+      "t": "Decoy Trailer!",
+      "g": 4,
+      "w": "Decoy Trailer"
+    },
+    {
+      "id": 154624,
+      "t": "Another New City",
+      "g": 1
+    },
+    {
+      "id": 137793,
+      "t": "Grand Theft Auto!",
+      "g": 5,
+      "w": "Grand Theft Auto"
+    },
+    {
+      "id": 137794,
+      "t": "It was an Accident!",
+      "g": 5,
+      "w": "It was an Accident"
+    },
+    {
+      "id": 138084,
+      "t": "Payback!",
+      "g": 5,
+      "w": "Payback"
+    },
+    {
+      "id": 138085,
+      "t": "Lock Out!",
+      "g": 5,
+      "w": "Lock Out"
+    },
+    {
+      "id": 138086,
+      "t": "Gang War!",
+      "g": 5,
+      "w": "Gang War"
+    },
+    {
+      "id": 138087,
+      "t": "I'd Like a Tank Please, Bob!",
+      "g": 5,
+      "w": "I'd Like a Tank Please, Bob",
+      "tip": "No fim pedem um tanque: use o da Kill Frenzy perto da garagem (rampa ao norte). Tire as estrelas pintando um carro antes e leve o tanque pra garagem."
+    },
+    {
+      "id": 138088,
+      "t": "Army Base Alert!",
+      "g": 5,
+      "w": "Army Base Alert"
+    },
+    {
+      "id": 153690,
+      "t": "R.S. L. Bows!",
+      "g": 6,
+      "w": "R.S. L. Bows"
+    },
+    {
+      "id": 153691,
+      "t": "Russian Sailors!",
+      "g": 6,
+      "w": "Russian Sailors"
+    },
+    {
+      "id": 153692,
+      "t": "Officer Down!",
+      "g": 6,
+      "w": "Officer Down"
+    },
+    {
+      "id": 153693,
+      "t": "Karma Assaassins",
+      "g": 6,
+      "w": "Karma Assaassins"
+    },
+    {
+      "id": 153824,
+      "t": "Tank's a Lot",
+      "g": 6,
+      "w": "Tank's a Lot"
+    },
+    {
+      "id": 153826,
+      "t": "Vedic Massacre",
+      "g": 6,
+      "w": "Vedic Massacre",
+      "tip": "Segundo os comentários, a missão mais fácil do jogo."
+    },
+    {
+      "id": 153825,
+      "t": "Super Grass Rescue!",
+      "g": 6,
+      "w": "Super Grass Rescue"
+    },
+    {
+      "id": 153993,
+      "t": "De-Contruction Yard!",
+      "g": 7,
+      "w": "De-Contruction Yard"
+    },
+    {
+      "id": 153994,
+      "t": "Police Car Scrap!",
+      "g": 7,
+      "w": "Police Car Scrap"
+    },
+    {
+      "id": 153995,
+      "t": "Cossack Conversion!",
+      "g": 7,
+      "w": "Cossack Conversion",
+      "tip": "Tinha um bug que disparava a da missão 5 junto; já foi corrigido."
+    },
+    {
+      "id": 153996,
+      "t": "Sunbeam Contract!",
+      "g": 7,
+      "w": "Sunbeam Contract"
+    },
+    {
+      "id": 153997,
+      "t": "De-Con Labs!",
+      "g": 7,
+      "w": "De-Con Labs"
+    },
+    {
+      "id": 154121,
+      "t": "Rooftop Rescue!",
+      "g": 7,
+      "w": "Rooftop Rescue"
+    },
+    {
+      "id": 154122,
+      "t": "Power Station!",
+      "g": 7,
+      "w": "Power Station"
+    },
+    {
+      "id": 154123,
+      "t": "The Final Job - Industrial",
+      "g": 8,
+      "w": "The Final Job - Industrial",
+      "tip": "Só aparece com 21/22 missões do distrito feitas (aperte Start e confira). A conquista é sensível à ordem: salve antes do último trabalho de cada gangue e evite save state."
+    },
+    {
+      "id": 137438,
+      "t": "Downtown Frenzy",
+      "g": 9,
+      "tip": "Mapa das frenzies de Downtown (versão PS1):\n[🗺️ Mapa das Kill Frenzies](https://www.gta-growth.com/secciones/gta2/mapas/play_station-frenesis_asesinos-distrito_central.jpg)"
+    },
+    {
+      "id": 137439,
+      "t": "Downtown Tokens",
+      "g": 9,
+      "tip": "Bug do PS1: salvar no meio da coleta pode zerar o contador. Junte os 25 numa sessão só."
+    },
+    {
+      "id": 137591,
+      "t": "Residential Frenzy",
+      "g": 9,
+      "tip": "A pior é **destruir 20 veículos em 60 s com molotov**: muita tentativa (gente cita ~50). Dicas: aperte Bola pra cair do telhado sem dano, tenha respeito máximo com os Zaibatsu (eles cuidam da polícia) e siga pela rua da esquerda e depois pra cima (ou o caminho de baixo, que tem mais carros). O tanque dos Rednecks fica num lugar diferente do PC.\n[▶ Vídeo](https://youtu.be/IeglwrVx8Sc)"
+    },
+    {
+      "id": 137592,
+      "t": "Residential Tokens",
+      "g": 9,
+      "tip": "Mesma regra dos tokens: junte os 25 sem salvar no meio. Saia do distrito com os 25 pra liberar fase bônus."
+    },
+    {
+      "id": 137795,
+      "t": "Industrial Frenzy",
+      "g": 9,
+      "tip": "**⚠ Não salve** depois de fazer qualquer frenzy de **trailer** (carros em cima de reboques): o save corrompe. Faça as 3 numa tacada só e termine o distrito sem salvar, se tiver dinheiro. Use uma cabine de caminhão (tem uma no sul dos Zaibatsu) e desengate o reboque com **R2**. A frenzy de tanque no território russo fica no píer de Lubyanka, subindo pelas rampas à esquerda (não é onde os mapas do PC mostram)."
+    },
+    {
+      "id": 137796,
+      "t": "Industrial Tokens",
+      "g": 9,
+      "tip": "Os mais difíceis. Junte os 25 sem salvar (nem entrar no Jesus Saves, que zera o contador) e termine o distrito pelo marcador rosa: isso também libera a 9ª fase bônus."
+    },
+    {
+      "id": 154625,
+      "t": "3rd Bonus ",
+      "g": 10,
+      "tip": "Cada distrito libera 3 fases bônus: atingir a pontuação pra sair, juntar os 25 tokens e completar todas as missões. Só a fase A é presa ao 1º distrito; as outras saem na ordem em que você cumpre os requisitos, em qualquer distrito."
+    },
+    {
+      "id": 154761,
+      "t": "4th Bonus",
+      "g": 10
+    },
+    {
+      "id": 154762,
+      "t": "5th Bonus",
+      "g": 10
+    },
+    {
+      "id": 154763,
+      "t": "6th Bonus",
+      "g": 10,
+      "tip": "Se juntou os tokens e não liberou, confira se saiu do distrito pelo marcador (não pelo menu) com o contador em 25."
+    },
+    {
+      "id": 154764,
+      "t": "7th Bonus",
+      "g": 10
+    },
+    {
+      "id": 154765,
+      "t": "8th Bonus",
+      "g": 10
+    },
+    {
+      "id": 154766,
+      "t": "9th Bonus",
+      "g": 10,
+      "tip": "Industrial: todas as missões (inclusive o Final Job) e os 25 tokens, depois saia do distrito pelo marcador rosa **sem salvar** e sem entrar no Jesus Saves."
+    },
+    {
+      "id": 154767,
+      "t": "Bonus A Cleared",
+      "g": 10
+    },
+    {
+      "id": 154768,
+      "t": "Bonus B Cleared",
+      "g": 10
+    },
+    {
+      "id": 154769,
+      "t": "Bonus C Cleared",
+      "g": 10,
+      "tip": "O cronômetro corre rápido demais em alguns emuladores: rodar a 30 FPS ajudou."
+    },
+    {
+      "id": 155139,
+      "t": "Bonus D Cleared",
+      "g": 10,
+      "tip": "Precisa matar **todos** os pedestres da fase."
+    },
+    {
+      "id": 155140,
+      "t": "Bonus E Cleared",
+      "g": 10,
+      "tip": "Precisa matar **todos** os pedestres da fase."
+    },
+    {
+      "id": 155141,
+      "t": "Bonus F Cleared",
+      "g": 10,
+      "tip": "Precisa matar **todos** os pedestres da fase."
+    },
+    {
+      "id": 155143,
+      "t": "Bonus G Cleared",
+      "g": 10,
+      "tip": "Pelo menos 90 alvos na fase."
+    },
+    {
+      "id": 155144,
+      "t": "Bonus H Cleared",
+      "g": 10,
+      "tip": "Pelo menos 90 alvos na fase."
+    },
+    {
+      "id": 155145,
+      "t": "Bonus I Cleared",
+      "g": 10,
+      "tip": "Pelo menos 90 alvos na fase."
+    },
+    {
+      "id": 154138,
+      "t": "S-Uzi Machine Gun",
+      "g": 11
+    },
+    {
+      "id": 154139,
+      "t": "Pistol",
+      "g": 11
+    },
+    {
+      "id": 154140,
+      "t": "Dual Pistols",
+      "g": 11
+    },
+    {
+      "id": 154433,
+      "t": "Silenced Machine Gun",
+      "g": 11
+    },
+    {
+      "id": 154434,
+      "t": "Flame Thrower",
+      "g": 11
+    },
+    {
+      "id": 154435,
+      "t": "Shotgun",
+      "g": 11
+    },
+    {
+      "id": 154436,
+      "t": "Molotov Cocktail",
+      "g": 11
+    },
+    {
+      "id": 154437,
+      "t": "Grenade",
+      "g": 11
+    },
+    {
+      "id": 154438,
+      "t": "Rocket Launcher",
+      "g": 11
+    },
+    {
+      "id": 154439,
+      "t": "ElectroGun",
+      "g": 11,
+      "tip": "Teve relato de não disparar; se acontecer, troque de arma e atire de novo."
+    },
+    {
+      "id": 154440,
+      "t": "Extra Lives",
+      "g": 12
+    },
+    {
+      "id": 154441,
+      "t": "Math Teacher",
+      "g": 12
+    },
+    {
+      "id": 155148,
+      "t": "Back-To-Front Bonus",
+      "g": 12
+    },
+    {
+      "id": 155149,
+      "t": "Accuracy Bonus",
+      "g": 12
+    },
+    {
+      "id": 155150,
+      "t": "Car Jacka",
+      "g": 12
+    }
+  ]
+}

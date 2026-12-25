@@ -1,0 +1,4036 @@
+{
+  "id": "gtasa",
+  "titulo": "GTA San Andreas",
+  "console": "PlayStation 2",
+  "sets": [
+    2772,
+    37786,
+    22085,
+    35111
+  ],
+  "nomes_sets": {
+    "2772": "Jogo base",
+    "37786": "Master Save",
+    "22085": "Viva Las Venturas",
+    "35111": "Vehicle Enthusiast"
+  },
+  "mapa": "https://gtaweb.eu/gtasa-map",
+  "wiki": "https://gta.fandom.com/wiki/Special:Search?go=Go&search=",
+  "grupos": [
+    "História · Los Santos",
+    "História · Interior",
+    "História · San Fierro",
+    "História · Deserto",
+    "História · Las Venturas",
+    "História · Volta a Los Santos",
+    "Missões de veículo e Burglary",
+    "Colecionáveis",
+    "Courier",
+    "Atributos",
+    "Desafios e Estádio",
+    "Ativos e trabalhos",
+    "Escolas",
+    "Corridas",
+    "Propriedades",
+    "100% e Stunt Jumps",
+    "Armas (Hitman)",
+    "Namoradas e roupas",
+    "Gangues",
+    "Minigames e extras",
+    "Garagem",
+    "Easter eggs e curiosidades",
+    "Master Save · Antes da 1ª missão",
+    "Viva LV · Video Poker",
+    "Viva LV · Roda da Fortuna",
+    "Viva LV · Roleta",
+    "Viva LV · Caça-níquel",
+    "Viva LV · Blackjack",
+    "Viva LV · Inside Track",
+    "Vehicle Enthusiast · Los Santos · The Johnson House",
+    "Vehicle Enthusiast · Los Santos · Santa Maria Beach House",
+    "Vehicle Enthusiast · Los Santos · El Corona Safe House",
+    "Vehicle Enthusiast · Red County · Palomino Creek Safe House",
+    "Vehicle Enthusiast · Red County · Dillimore Safe House",
+    "Vehicle Enthusiast · San Fierro · Doherty Garage",
+    "Vehicle Enthusiast · San Fierro · Hashbury Safe House",
+    "Vehicle Enthusiast · San Fierro · Paradiso Safe House",
+    "Vehicle Enthusiast · Whetstone · Shady Creeks (barcos)",
+    "Vehicle Enthusiast · Bone County · Abandoned AC Tower (garagem)",
+    "Vehicle Enthusiast · Bone County · Abandoned AC Tower (hangar)",
+    "Vehicle Enthusiast · Bone County · Fort Carson Safe House",
+    "Vehicle Enthusiast · Las Venturas · Redsands West Safe House",
+    "Vehicle Enthusiast · Las Venturas · Prickle Pine Safe House",
+    "Vehicle Enthusiast · Las Venturas · Rockshore West Safe House",
+    "Vehicle Enthusiast · Vários · Helicópteros e especiais"
+  ],
+  "truques": "**Versão:** use a **USA v1.03**. Versões traduzidas quebram algumas conquistas (corte de cabelo, dança).\n**Patch de 60 FPS:** desligue em Supply Lines (quebra o combustível), Freefall e no Hot Coffee. O de **widescreen** bagunça a mira (Ammu-Nation).\n**Turbo e macros** são permitidos pelas regras do RA. O fast forward (F4) também é usado no hardcore pra grind.\n**Colecionável faltando?** Use memory card em pasta no PCSX2, pegue o arquivo **.b** do save e jogue no [gtasnp.com](https://gtasnp.com): o mapa mostra pichações, fotos, ferraduras, ostras e saltos que faltam.\n**Pichações:** faça as 100 durante Tagging Up Turf (spray infinito).\n**Facilitadores:** Bombeiro 12 = imune a fogo. Misappropriation permite guardar um **Buffalo à prova de tudo**. Ouro na escola de voo libera o **Hunter** (Vigilante fácil).\n**Dinheiro:** apostas no Inside Track com save antes (aposte tudo no cavalo de baixo).\n**Escuro demais** (Caligula's, fuga de End of the Line): suba o brilho no menu do jogo ou o Shade Boost do PCSX2.\n**Namoradas (bug do PS2):** visite a casa dela no dia seguinte a cada encontro, senão ela some por uma semana. Salve perto e não mude de região. Ser preso ou morrer ajuda a destravar.\n**⚠ Não salve na mansão do Madd Dogg:** as bolas de basquete somem.\n**Viva LV:** as conquistas de caça-níquel (uvas, 69, sinos) podem desbloquear sozinhas no minigame de dança. É bug; players resetam e refazem.",
+  "checklists": {
+    "264131": [
+      {
+        "h": "História"
+      },
+      {
+        "l": "Todas as missões principais da história",
+        "a": [
+          220067
+        ]
+      },
+      {
+        "l": "Todas as missões opcionais da história",
+        "a": []
+      },
+      {
+        "l": "Zero RC · Air Raid",
+        "a": [
+          220012
+        ]
+      },
+      {
+        "l": "Zero RC · Supply Lines",
+        "a": [
+          220013
+        ]
+      },
+      {
+        "l": "Zero RC · New Model Army",
+        "a": [
+          220014
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Architectural Espionage",
+        "a": [
+          220045
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Key To Her Heart",
+        "a": [
+          220046
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Dam And Blast",
+        "a": [
+          220047
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Cop Wheels",
+        "a": [
+          220048
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Up, Up And Away!",
+        "a": [
+          220049
+        ]
+      },
+      {
+        "l": "Assalto ao Caligula · Breaking The Bank",
+        "a": [
+          220050
+        ]
+      },
+      {
+        "h": "Escolas (bronze ou melhor)"
+      },
+      {
+        "l": "Autoescola",
+        "a": [
+          248927,
+          248928
+        ]
+      },
+      {
+        "l": "Escola de voo",
+        "a": [
+          256928,
+          256927
+        ]
+      },
+      {
+        "l": "Escola de barco",
+        "a": [
+          246311,
+          248969
+        ]
+      },
+      {
+        "l": "Escola de moto",
+        "a": [
+          253672,
+          253673
+        ]
+      },
+      {
+        "h": "Missões de veículo e trabalhos"
+      },
+      {
+        "l": "Paramédico nível 12",
+        "a": [
+          221883,
+          572690
+        ]
+      },
+      {
+        "l": "Táxi · 50 passageiros",
+        "a": [
+          221882,
+          572688
+        ]
+      },
+      {
+        "l": "Vigilante nível 12",
+        "a": [
+          221885,
+          572692
+        ]
+      },
+      {
+        "l": "Bombeiro nível 12",
+        "a": [
+          221884,
+          572689
+        ]
+      },
+      {
+        "l": "Cafetão nível 10",
+        "a": [
+          243576,
+          572691
+        ]
+      },
+      {
+        "l": "Trem de carga nível 2",
+        "a": [
+          254577
+        ]
+      },
+      {
+        "l": "Valet nível 5",
+        "a": [
+          248892
+        ]
+      },
+      {
+        "l": "Pedreira · 7 missões",
+        "a": [
+          262302
+        ]
+      },
+      {
+        "l": "Caminhoneiro · 8 missões",
+        "a": [
+          251320
+        ]
+      },
+      {
+        "l": "Exportação · lista 1",
+        "a": [
+          254912
+        ]
+      },
+      {
+        "l": "Exportação · lista 2",
+        "a": [
+          254913
+        ]
+      },
+      {
+        "l": "Exportação · lista 3",
+        "a": [
+          254914
+        ]
+      },
+      {
+        "l": "Desafios da Ammu-Nation (12)",
+        "a": [
+          222586
+        ]
+      },
+      {
+        "l": "Golpes nas 3 academias",
+        "a": [
+          264130
+        ]
+      },
+      {
+        "l": "Courier · Los Santos (Roboi's)",
+        "a": [
+          243357,
+          572693
+        ]
+      },
+      {
+        "l": "Courier · San Fierro (Hippy Shopper)",
+        "a": [
+          247095,
+          572694
+        ]
+      },
+      {
+        "l": "Courier · Las Venturas (Burger Shot)",
+        "a": [
+          253676,
+          257278,
+          572695
+        ]
+      },
+      {
+        "h": "Desafios e estádio"
+      },
+      {
+        "l": "BMX Challenge",
+        "a": [
+          243364,
+          243366,
+          572696
+        ]
+      },
+      {
+        "l": "NRG-500 Challenge",
+        "a": [
+          247271,
+          247272,
+          572697
+        ]
+      },
+      {
+        "l": "Chiliad · Scotch Bonnet Yellow Route",
+        "a": [
+          246545,
+          572698
+        ]
+      },
+      {
+        "l": "Chiliad · Birdseye Winder",
+        "a": [
+          246546,
+          572698
+        ]
+      },
+      {
+        "l": "Chiliad · Cobra Run",
+        "a": [
+          246547,
+          572698
+        ]
+      },
+      {
+        "l": "8-Track (1º lugar)",
+        "a": [
+          243546,
+          243547,
+          243548,
+          572699
+        ]
+      },
+      {
+        "l": "Dirt Track (1º lugar)",
+        "a": [
+          254576,
+          572702
+        ]
+      },
+      {
+        "l": "Kickstart (pontuação mínima)",
+        "a": [
+          254564,
+          254565,
+          572701
+        ]
+      },
+      {
+        "l": "Blood Bowl (60 s)",
+        "a": [
+          247286,
+          247287,
+          572700
+        ]
+      },
+      {
+        "h": "Corridas"
+      },
+      {
+        "l": "Corridas de Los Santos",
+        "a": [
+          258447
+        ]
+      },
+      {
+        "l": "Corridas de San Fierro",
+        "a": [
+          261108
+        ]
+      },
+      {
+        "l": "Corridas do Freight Depot (LV)",
+        "a": [
+          261325
+        ]
+      },
+      {
+        "l": "Checkpoints do aeroporto de LV (6)",
+        "a": [
+          261330
+        ]
+      },
+      {
+        "l": "World War Ace",
+        "a": [
+          274668
+        ]
+      },
+      {
+        "l": "Barnstorming",
+        "a": [
+          274669
+        ]
+      },
+      {
+        "l": "Military Service",
+        "a": [
+          274671
+        ]
+      },
+      {
+        "l": "Chopper Checkpoint",
+        "a": [
+          274672
+        ]
+      },
+      {
+        "l": "Whirly Bird Waypoint",
+        "a": [
+          274673
+        ]
+      },
+      {
+        "l": "Heli Hell",
+        "a": [
+          274674
+        ]
+      },
+      {
+        "h": "Colecionáveis"
+      },
+      {
+        "l": "100 pichações",
+        "a": [
+          243356,
+          572703
+        ],
+        "n": 100
+      },
+      {
+        "l": "50 fotos",
+        "a": [
+          247073,
+          572704
+        ],
+        "n": 50
+      },
+      {
+        "l": "50 ferraduras",
+        "a": [
+          251558,
+          572705
+        ],
+        "n": 50
+      },
+      {
+        "l": "50 ostras",
+        "a": [
+          242599,
+          572706
+        ],
+        "n": 50
+      },
+      {
+        "h": "Propriedades (27 safehouses)"
+      },
+      {
+        "l": "Propriedades do início",
+        "a": [
+          261615,
+          572722
+        ]
+      },
+      {
+        "l": "Após The Green Sabre",
+        "a": [
+          261616
+        ]
+      },
+      {
+        "l": "Após Are You Going To San Fierro?",
+        "a": [
+          261617
+        ]
+      },
+      {
+        "l": "Após Yay Ka-Boom-Boom",
+        "a": [
+          261618
+        ]
+      },
+      {
+        "l": "Após Learning to Fly",
+        "a": [
+          261619
+        ]
+      }
+    ],
+    "280849": [
+      {
+        "l": "Habilidade de direção no máximo",
+        "a": [
+          572718
+        ]
+      },
+      {
+        "l": "Habilidade de voo no máximo",
+        "a": [
+          572719
+        ]
+      },
+      {
+        "l": "Habilidade de moto no máximo",
+        "a": [
+          572717
+        ]
+      }
+    ],
+    "273734": [
+      {
+        "l": "Binco",
+        "a": [
+          271997
+        ]
+      },
+      {
+        "l": "Sub Urban",
+        "a": [
+          271998
+        ]
+      },
+      {
+        "l": "Pro-Laps",
+        "a": [
+          271999
+        ]
+      },
+      {
+        "l": "Zip",
+        "a": [
+          273326
+        ]
+      },
+      {
+        "l": "Victim",
+        "a": [
+          273327
+        ]
+      },
+      {
+        "l": "Didier Sachs",
+        "a": [
+          273328
+        ]
+      },
+      {
+        "h": "Roupas de namorada"
+      },
+      {
+        "l": "Rural Clothes (Helena)",
+        "a": [
+          273772
+        ]
+      },
+      {
+        "l": "Racing Suit (Michelle)",
+        "a": [
+          273773
+        ]
+      },
+      {
+        "l": "Medic Uniform (Katie)",
+        "a": [
+          273774
+        ]
+      },
+      {
+        "l": "Cop Outfit (Barbara)",
+        "a": [
+          273775
+        ]
+      },
+      {
+        "l": "Outras roupas especiais (confira no jogo)",
+        "a": []
+      }
+    ]
+  },
+  "ligadas": [
+    [
+      221882,
+      572688
+    ],
+    [
+      221884,
+      572689
+    ],
+    [
+      221883,
+      572690
+    ],
+    [
+      243576,
+      572691
+    ],
+    [
+      221885,
+      572692
+    ],
+    [
+      243357,
+      572693
+    ],
+    [
+      243364,
+      243366,
+      572696
+    ],
+    [
+      243546,
+      243547,
+      243548,
+      572699,
+      551841
+    ],
+    [
+      247286,
+      247287,
+      572700
+    ],
+    [
+      254564,
+      254565,
+      572701
+    ],
+    [
+      242699,
+      242992,
+      243019,
+      243356,
+      572703
+    ],
+    [
+      257005,
+      572712
+    ],
+    [
+      281947,
+      572713
+    ],
+    [
+      243359,
+      572716
+    ],
+    [
+      260419,
+      572720
+    ],
+    [
+      221886,
+      572721
+    ],
+    [
+      261615,
+      572722
+    ],
+    [
+      572724,
+      287069,
+      287070,
+      287071,
+      287072,
+      287073
+    ],
+    [
+      572725,
+      287064
+    ],
+    [
+      572726,
+      551679
+    ],
+    [
+      247095,
+      572694
+    ],
+    [
+      253676,
+      257278,
+      572695
+    ],
+    [
+      247271,
+      247272,
+      572697
+    ],
+    [
+      246545,
+      246546,
+      246547,
+      572698
+    ],
+    [
+      254576,
+      572702
+    ],
+    [
+      247072,
+      247073,
+      572704
+    ],
+    [
+      251557,
+      251558,
+      572705
+    ],
+    [
+      242599,
+      572706
+    ],
+    [
+      572707,
+      264131
+    ],
+    [
+      273774,
+      572708
+    ],
+    [
+      273775,
+      572709
+    ],
+    [
+      257004,
+      572711
+    ],
+    [
+      256993,
+      256994,
+      256995,
+      256996,
+      256997,
+      256998,
+      256999,
+      257000,
+      257001,
+      257002,
+      572715
+    ],
+    [
+      280849,
+      572717,
+      572718,
+      572719
+    ],
+    [
+      280764,
+      280765,
+      572723
+    ],
+    [
+      572727,
+      550980
+    ],
+    [
+      248927,
+      248928
+    ],
+    [
+      246311,
+      248969
+    ],
+    [
+      253672,
+      253673
+    ],
+    [
+      256928,
+      256927
+    ],
+    [
+      254912,
+      254913,
+      254914
+    ],
+    [
+      281168,
+      281169
+    ],
+    [
+      271119,
+      271120
+    ],
+    [
+      271121,
+      271122
+    ],
+    [
+      221887,
+      221888
+    ],
+    [
+      222273,
+      222275
+    ],
+    [
+      276403,
+      551671
+    ],
+    [
+      276404,
+      551276,
+      551682
+    ],
+    [
+      276470,
+      551683
+    ],
+    [
+      276540,
+      550974
+    ],
+    [
+      276541,
+      551822
+    ],
+    [
+      278667,
+      553288
+    ],
+    [
+      281704,
+      552541
+    ],
+    [
+      220005,
+      551837
+    ],
+    [
+      220059,
+      551298
+    ],
+    [
+      287031,
+      287032,
+      287033,
+      287034,
+      287035,
+      287036,
+      287037,
+      287038,
+      287039
+    ]
+  ],
+  "checklist_principal": 264131,
+  "conquistas": [
+    {
+      "id": 219973,
+      "t": "The Gang's All Here",
+      "g": 0,
+      "w": "Sweet & Kendl"
+    },
+    {
+      "id": 277512,
+      "t": "Respect Plus",
+      "g": 0,
+      "w": "Ryder",
+      "wm": 1,
+      "ms": "Só durante a missão Ryder",
+      "tip": "Corte o cabelo durante a missão (qualquer corte vale; cornrows saem por $500). Players relatam que **só funciona na versão original USA v1.03**; em versões traduzidas não dispara."
+    },
+    {
+      "id": 260536,
+      "t": "Sick Snatch",
+      "g": 0,
+      "w": "Ryder",
+      "wm": 1,
+      "ms": "Só durante a missão Ryder",
+      "tip": "Coma no Well Stacked Pizza até vomitar **durante** a missão. Um player só conseguiu com o combo barato de $2 (a salada não contou); outro gastou uns $100 só no Full Rack."
+    },
+    {
+      "id": 219974,
+      "t": "Ryder, Censored!",
+      "g": 0,
+      "w": "Ryder",
+      "wm": 1
+    },
+    {
+      "id": 219975,
+      "t": "Leaving A Mark",
+      "g": 0,
+      "w": "Tagging Up Turf"
+    },
+    {
+      "id": 219976,
+      "t": "Cleanup Crew",
+      "g": 0,
+      "w": "Cleaning The Hood"
+    },
+    {
+      "id": 219977,
+      "t": "I'll Have Two Number Nine's",
+      "g": 0,
+      "w": "Drive-Thru"
+    },
+    {
+      "id": 219978,
+      "t": "Tampa's Demise",
+      "g": 0,
+      "w": "Nines and AK's"
+    },
+    {
+      "id": 219979,
+      "t": "Gotta Go Fast",
+      "g": 0,
+      "w": "Drive-By"
+    },
+    {
+      "id": 219980,
+      "t": "Bros Before Hoes",
+      "g": 0,
+      "w": "Sweet's Girl"
+    },
+    {
+      "id": 221881,
+      "t": "Hydraulic Hustle",
+      "g": 0,
+      "w": "Cesar Vialpando",
+      "wm": 1,
+      "ms": "Só durante a missão Cesar Vialpando",
+      "tip": "Precisa de uns 5 acertos 'perfect' seguidos, que dobram a pontuação. No PCSX2 ajudou ativar **Optimal Frame Pacing**, 'Scale to host refresh rate' e VSync, e mapear o direcional no analógico direito/teclado. Mute o som: a batida da música não bate com o timing."
+    },
+    {
+      "id": 219981,
+      "t": "Latin America",
+      "g": 0,
+      "w": "Cesar Vialpando",
+      "wm": 1
+    },
+    {
+      "id": 277474,
+      "t": "Keep Up, Holmes!",
+      "g": 0,
+      "w": "High Stakes, Low Rider",
+      "ms": "Só durante a missão High Stakes, Low Rider",
+      "tip": "Pegue o **Voodoo** na casa em frente ao início (ou o Tahoma, que faz curva melhor). Use o nitro na reta que vai pro túnel grande, use as calçadas pra passar no começo e freie de leve nas curvas. Tempos de 1:14–1:18 relatados sem turbo."
+    },
+    {
+      "id": 219982,
+      "t": "Pink Slip",
+      "g": 0,
+      "w": "High Stakes, Low Rider"
+    },
+    {
+      "id": 260473,
+      "t": "House Cleaning",
+      "g": 0,
+      "w": "Home Invasion",
+      "ms": "Só durante a missão Home Invasion",
+      "tip": "Se o velho grita (mesmo o aviso de 'sonâmbulo'), já falhou: reinicie na hora. Faça save state antes, pois essa missão tem duas conquistas que se excluem."
+    },
+    {
+      "id": 260474,
+      "t": "Guerrilla Warfare",
+      "g": 0,
+      "w": "Home Invasion",
+      "ms": "Só durante a missão Home Invasion",
+      "tip": "Mate o Fuhrberger com **rifle sniper** (qualquer outra arma falha a missão). Leva 1–2 min: entre, mate, depois recarregue o save pra fazer a dos 6 caixotes."
+    },
+    {
+      "id": 219983,
+      "t": "Crate Carrier",
+      "g": 0,
+      "w": "Home Invasion"
+    },
+    {
+      "id": 219984,
+      "t": "Railroad Riot",
+      "g": 0,
+      "w": "Catalyst"
+    },
+    {
+      "id": 219985,
+      "t": "Military Mockery",
+      "g": 0,
+      "w": "Robbing Uncle Sam"
+    },
+    {
+      "id": 277304,
+      "t": "Locked-Up Romance",
+      "g": 0,
+      "w": "OG Loc",
+      "wm": 1,
+      "ms": "Só durante a missão OG Loc",
+      "tip": "A rota do Freddy faz um 'U' no começo: corte caminho e espere ele passar. O mais fácil é travar a mira com AK quando ele chegar perto."
+    },
+    {
+      "id": 219986,
+      "t": "Chase Me, Chase Me!",
+      "g": 0,
+      "w": "OG Loc",
+      "wm": 1
+    },
+    {
+      "id": 269161,
+      "t": "Big Boned But Still an Athlete",
+      "g": 0,
+      "ms": "Diálogo de missão do Big Smoke (depois de Running Dog)",
+      "tip": "Não é o telefonema da academia trocado (que aparece se você engordar cedo). É um encontro separado, **depois de Running Dog**, com o CJ gordo. Tem gente que só conseguiu falhando de propósito a missão com o carro do Smoke e voltando."
+    },
+    {
+      "id": 219987,
+      "t": "Distant Cousin",
+      "g": 0,
+      "w": "Running Dog"
+    },
+    {
+      "id": 277303,
+      "t": "Turbulent Train Heist",
+      "g": 0,
+      "w": "Wrong Side Of The Tracks",
+      "ms": "Só durante a missão Wrong Side Of The Tracks",
+      "tip": "Leve arma de calibre alto (os inimigos aguentam mais que o normal) e seja rápido. Dá pra fazer sem depender da mira do Big Smoke; há um vídeo curto nos comentários do RA mostrando a rota."
+    },
+    {
+      "id": 219988,
+      "t": "All You Had To Do, Was Follow The Damn Train CJ!",
+      "g": 0,
+      "w": "Wrong Side Of The Tracks",
+      "tip": "Basta concluir. A fala famosa do Smoke só aparece se você falhar uma vez."
+    },
+    {
+      "id": 219989,
+      "t": "Reaching The Holy Gate",
+      "g": 0,
+      "w": "Just Business",
+      "tip": "Se usa DualShock 2 físico, um player recomendou sensibilidade do cursor em 88%."
+    },
+    {
+      "id": 219990,
+      "t": "Dancing Queen",
+      "g": 0,
+      "w": "Life's A Beach",
+      "tip": "Não precisa dançar: recrute um membro da GSF (o de boné virado e colete), vá até a van e fique spammando o botão de entrar até **ele** sentar no banco. Pichar o graffiti perto ajuda a spawnar membros."
+    },
+    {
+      "id": 281767,
+      "t": "Into The Shadows",
+      "g": 0,
+      "w": "Madd Dogg's Rhymes",
+      "ms": "Só durante a missão Madd Dogg's Rhymes",
+      "tip": "O que importa é **não ser visto** (players mataram mais de 4 e ainda ganharam). Mate o primeiro guarda, passe pelo da piscina, corredor e bartender sem matar; o cara do videogame é o mais chato. Faca na ida e silenciador na cabeça na volta. Aumentar o brilho ajuda."
+    },
+    {
+      "id": 219991,
+      "t": "Sneaky Gangster",
+      "g": 0,
+      "w": "Madd Dogg's Rhymes"
+    },
+    {
+      "id": 219992,
+      "t": "Aquaphobia",
+      "g": 0,
+      "w": "Management Issues"
+    },
+    {
+      "id": 219993,
+      "t": "Hold The Line",
+      "g": 0,
+      "w": "House Party"
+    },
+    {
+      "id": 281707,
+      "t": "Perfect Aim",
+      "g": 0,
+      "w": "Burning Desire",
+      "ms": "Só durante a missão Burning Desire",
+      "tip": "Mate os Vagos em volta da casa primeiro e jogue 1 molotov por janela, um pouco afastado pra não pegar fogo. Fica trivial se você já tiver feito Bombeiro 12 (imune a fogo)."
+    },
+    {
+      "id": 219994,
+      "t": "Molotov Master",
+      "g": 0,
+      "w": "Burning Desire"
+    },
+    {
+      "id": 281706,
+      "t": "Tax Evasion",
+      "g": 0,
+      "w": "Gray Imports",
+      "ms": "Só durante a missão Gray Imports",
+      "tip": "Truque: jogue um molotov da escada na sala dele; pegando fogo ele sai da rota. Outro método: bloqueie com um carro a saída entre os contêineres nos fundos; ele trava ali."
+    },
+    {
+      "id": 219995,
+      "t": "Russian Mob",
+      "g": 0,
+      "w": "Gray Imports"
+    },
+    {
+      "id": 219996,
+      "t": "Extended Tutorial",
+      "g": 0,
+      "w": "Doberman",
+      "wm": 1
+    },
+    {
+      "id": 219997,
+      "t": "Funeral Free-For-All",
+      "g": 0,
+      "w": "Los Sepulcros",
+      "tip": "Se os membros da gangue não entrarem no carro no começo, recarregue o save."
+    },
+    {
+      "id": 219998,
+      "t": "A Taste of (Things to) Come",
+      "g": 0,
+      "w": "Reuniting The Families"
+    },
+    {
+      "id": 257279,
+      "t": "Entrepreneur",
+      "g": 0,
+      "w": "The Green Sabre",
+      "ms": "Só antes de concluir The Green Sabre",
+      "tip": "Pegue uma moto da polícia, acelere tudo pelo lado direito da ponte pra pular a água e vá pelo interior/trilhos até Doherty. Desbloqueia na chegada; depois morra ou volte dirigindo. Missões que travam o spawn do mundo também ajudam."
+    },
+    {
+      "id": 219999,
+      "t": "Backstab",
+      "g": 0,
+      "w": "The Green Sabre"
+    },
+    {
+      "id": 278315,
+      "t": "Sucker Punch The Snitch",
+      "g": 1,
+      "w": "Badlands",
+      "wm": 1,
+      "ms": "Só durante a missão Badlands",
+      "tip": "Compre granadas na Ammu-Nation da cidade, corra direto pro carro do dedo-duro depois da cutscene e exploda antes dele fugir. Tem uma Micro-Uzi atrás de um trailer perto do safehouse."
+    },
+    {
+      "id": 220000,
+      "t": "FBI, Open Up!",
+      "g": 1,
+      "w": "Badlands",
+      "wm": 1
+    },
+    {
+      "id": 220001,
+      "t": "Suicide Squad",
+      "g": 1,
+      "w": "Tanker Commander"
+    },
+    {
+      "id": 220002,
+      "t": "Bet On Green",
+      "g": 1,
+      "w": "Against All Odds"
+    },
+    {
+      "id": 220003,
+      "t": "Moonshine",
+      "g": 1,
+      "w": "Local Liquor Store"
+    },
+    {
+      "id": 220004,
+      "t": "Alley Shooting",
+      "g": 1,
+      "w": "Small Town Bank"
+    },
+    {
+      "id": 220005,
+      "t": "N64 Cameo",
+      "g": 1,
+      "w": "Body Harvest"
+    },
+    {
+      "id": 220006,
+      "t": "Buffalo Wings",
+      "g": 1,
+      "w": "Wu Zi Mu",
+      "wm": 1
+    },
+    {
+      "id": 220007,
+      "t": "Mirror Mode",
+      "g": 1,
+      "w": "Farewell, My Love..."
+    },
+    {
+      "id": 281704,
+      "t": "Because I Got High",
+      "g": 1,
+      "w": "Are You Going To San Fierro?",
+      "ms": "Só durante a missão Are You Going To San Fierro?",
+      "tip": "Considerada a pior do set. **Bombas adesivas (satchel)** foram o que funcionou pra vários: compre muitas (aposte nos cavalos pra grana). O truque do Combine/Betsy NÃO funciona (some ao começar a missão)."
+    },
+    {
+      "id": 220008,
+      "t": "High As A Kite",
+      "g": 1,
+      "w": "Are You Going To San Fierro?"
+    },
+    {
+      "id": 220009,
+      "t": "Gang Gathering",
+      "g": 2,
+      "w": "Wear Flowers In Your Hair"
+    },
+    {
+      "id": 279564,
+      "t": "Spotless",
+      "g": 2,
+      "w": "555 WE TIP",
+      "ms": "Só durante a missão 555 WE TIP"
+    },
+    {
+      "id": 220010,
+      "t": "White As A Snowflake",
+      "g": 2,
+      "w": "555 WE TIP"
+    },
+    {
+      "id": 220011,
+      "t": "A Concrete Brown Mess",
+      "g": 2,
+      "w": "Deconstruction"
+    },
+    {
+      "id": 220012,
+      "t": "Up And Above",
+      "g": 2,
+      "w": "Air Raid",
+      "tip": "Sensibilidade do analógico em ~90% ajuda. Avião danificado costuma cair sozinho depois; não perca tempo terminando cada um. Os spawns mudam a cada tentativa."
+    },
+    {
+      "id": 220013,
+      "t": "Infamous",
+      "g": 2,
+      "w": "Supply Lines",
+      "tip": "A mais difícil da história. O combustível **cai o tempo todo** nessa versão: segure X (não toque) e nunca persiga. 1ª van, 2ª van e bicicleta sempre nascem no mesmo lugar; moto e van final são RNG. Se a última nascer longe, exploda e recomece. Mate os primeiros de longe planando e o resto **bem de perto**. **Desative o patch de 60 FPS**: ele quebra o medidor."
+    },
+    {
+      "id": 220014,
+      "t": "Berkley's Demise",
+      "g": 2,
+      "w": "New Model Army",
+      "tip": "Destrua os tanques primeiro e ignore o Zero. Pegue a prancha da ponte mais recente pra ganhar tempo. Soltar a bomba no Goblin do Berkley bem quando ele vai largar um barril faz ele parar de soltar."
+    },
+    {
+      "id": 220015,
+      "t": "Look Who It Is",
+      "g": 2,
+      "w": "Photo Opportunity"
+    },
+    {
+      "id": 220016,
+      "t": "In My Pants",
+      "g": 2,
+      "w": "Jizzy",
+      "wm": 1
+    },
+    {
+      "id": 220017,
+      "t": "Special Delivery",
+      "g": 2,
+      "w": "T-Bone Mendez",
+      "wm": 1
+    },
+    {
+      "id": 220018,
+      "t": "Kidnapped!",
+      "g": 2,
+      "w": "Mike Toreno",
+      "wm": 1,
+      "tip": "Se estiver no softcore usando cheat de nível de procurado, essa missão quebra: desligue e recarregue."
+    },
+    {
+      "id": 220019,
+      "t": "Roadwork Ahead? I Sure Hope It Does",
+      "g": 2,
+      "w": "Outrider"
+    },
+    {
+      "id": 220020,
+      "t": "All You Had To Do... Part II",
+      "g": 2,
+      "w": "Snail Trail"
+    },
+    {
+      "id": 220021,
+      "t": "Snowball Cocktail",
+      "g": 2,
+      "w": "Ice Cold Killa"
+    },
+    {
+      "id": 220022,
+      "t": "Sweet Revenge",
+      "g": 2,
+      "w": "Pier 69",
+      "wm": 1
+    },
+    {
+      "id": 220023,
+      "t": "Another One",
+      "g": 2,
+      "w": "Toreno's Last Flight",
+      "tip": "Se o helicóptero estiver difícil, pegue o RPG teleguiado no aeroporto de SF antes de começar."
+    },
+    {
+      "id": 220024,
+      "t": "Something Is Off",
+      "g": 2,
+      "w": "Mountain Cloud Boys",
+      "wm": 1,
+      "tip": "Vá de **moto**; players dizem que é o único jeito confortável."
+    },
+    {
+      "id": 220025,
+      "t": "Mana Mana, Tudu Dududu",
+      "g": 2,
+      "w": "Ran Fa Li",
+      "wm": 1
+    },
+    {
+      "id": 220026,
+      "t": "Baited & Outsmarted",
+      "g": 2,
+      "w": "Lure"
+    },
+    {
+      "id": 220027,
+      "t": "Air For Days",
+      "g": 2,
+      "w": "Amphibious Assault"
+    },
+    {
+      "id": 220028,
+      "t": "Snakehead",
+      "g": 2,
+      "w": "The Da Nang Thang"
+    },
+    {
+      "id": 281763,
+      "t": "Coughio Up El Weedo",
+      "g": 2,
+      "tip": "Salve na casa do CJ e espere a ligação do Cesar (segunda ou sexta ~5h); o Patriot nasce bem ali. Bata nele antes de sair, depois mantenha distância fora da mira, aproxime, bata, pegue o caixote e repita. Se a ligação não vem, avance até San Fierro (pós Wear Flowers in Your Hair). Bug conhecido: o Patriot pode ficar batendo no muro na rodovia de Flint."
+    },
+    {
+      "id": 282236,
+      "t": "Powdered Sugar",
+      "g": 2,
+      "tip": "Mate com **metralhadora em drive-by**: matar com escopeta, explosivos ou explodindo a moto dá $0. Spawns comuns: Angel Pine ou oeste de LS, após ligação do Cesar (qua/sáb). Se chegar cedo, persiga um pouco pra ele acumular; HPV1000 + SMG funciona bem. Precisa ter recebido a ligação que apresenta esses couriers."
+    },
+    {
+      "id": 257278,
+      "t": "Hunted Down",
+      "g": 2,
+      "w": "Yay Ka-Boom-Boom",
+      "ms": "Só antes de concluir Yay Ka-Boom-Boom",
+      "tip": "Leve colete, faça antes o Paramédico (mais vida) e suba a habilidade de moto. Não dá pra trocar de Faggio. Freie quando ouvir sirene colada (o carro passa reto), corte esquinas e **segure a buzina (L3) parado** pra não ser preso ao entregar. Pacote caído pode ser recolhido; tem Pay 'n' Spray logo ali."
+    },
+    {
+      "id": 220029,
+      "t": "End Of An Era",
+      "g": 2,
+      "w": "Yay Ka-Boom-Boom",
+      "tip": "Salve antes: se morrer na missão pode ficar um 'blip fantasma', principalmente na parte de sair do galpão de carro."
+    },
+    {
+      "id": 220030,
+      "t": "Uranus",
+      "g": 2,
+      "w": "Zeroing In"
+    },
+    {
+      "id": 220031,
+      "t": "Windy Street",
+      "g": 2,
+      "w": "Test Drive"
+    },
+    {
+      "id": 220032,
+      "t": "Joking Around",
+      "g": 2,
+      "w": "Customs Fast Track"
+    },
+    {
+      "id": 220033,
+      "t": "Poppin' Tires",
+      "g": 2,
+      "w": "Puncture Wounds"
+    },
+    {
+      "id": 281766,
+      "t": "Blaze It",
+      "g": 3,
+      "w": "Monster",
+      "wm": 1,
+      "ms": "Só durante a missão Monster",
+      "tip": "Precisa de 4:19 ou menos (4:20 não conta). Decore onde ficam as pedras, use a tração 4x4, solte o acelerador quando o caminhão pular e acelere ao tocar o chão. Quadrado+R1 ajuda a controlar."
+    },
+    {
+      "id": 220034,
+      "t": "Uphill Battle",
+      "g": 3,
+      "w": "Monster",
+      "wm": 1
+    },
+    {
+      "id": 220035,
+      "t": "With A Little Help From My Friend",
+      "g": 3,
+      "w": "Highjack"
+    },
+    {
+      "id": 220036,
+      "t": "Fire Signal",
+      "g": 3,
+      "w": "Interdiction",
+      "tip": "Atire nos inimigos do helicóptero pra eles largarem AK-47. Ou leve o RPG teleguiado com ~10 mísseis e destrua os lança-mísseis direto no checkpoint."
+    },
+    {
+      "id": 270079,
+      "t": "Sweet's Wedding Present",
+      "g": 3,
+      "ms": "Diálogo durante as missões do Toreno",
+      "tip": "Compre o aeródromo, entre no círculo vermelho da escola de voo e saia. Espere (ou salve pra passar tempo) até receber as **3 ligações** do Toreno; ele liga a cada 1–2h de jogo. **Ouça cada ligação inteira**: desligar no meio quebrou pra um player."
+    },
+    {
+      "id": 256928,
+      "t": "Foo Fighters ©",
+      "g": 3,
+      "w": "Learning to Fly"
+    },
+    {
+      "id": 220037,
+      "t": "Learn To Fly",
+      "g": 3,
+      "w": "N.O.E.",
+      "tip": "Contorne pela direita por cima da água até o lado da cidade, passe pelo halo e volte pelo mesmo caminho, fugindo da floresta de árvores gigantes."
+    },
+    {
+      "id": 220038,
+      "t": "Andromada Demolished",
+      "g": 3,
+      "w": "Stowaway",
+      "tip": "Não entre no avião atirando em tudo."
+    },
+    {
+      "id": 281580,
+      "t": "Non Consensual 69",
+      "g": 3,
+      "w": "Black Project",
+      "ms": "Só durante a missão Black Project",
+      "tip": "Atire só em 2 luzes e mate os soldados com a pistola com silenciador (fácil com skill máximo). Depois de abrir as portas, corra direto pra elas. Cuidado com os mísseis ao sair de jetpack."
+    },
+    {
+      "id": 220039,
+      "t": "Area 69",
+      "g": 3,
+      "w": "Black Project"
+    },
+    {
+      "id": 220040,
+      "t": "Slimey",
+      "g": 3,
+      "w": "Green Goo"
+    },
+    {
+      "id": 220041,
+      "t": "Fear Is The Greatest Weakness",
+      "g": 4,
+      "w": "Fender Ketchup"
+    },
+    {
+      "id": 220042,
+      "t": "Demolition",
+      "g": 4,
+      "w": "Explosive Situation"
+    },
+    {
+      "id": 220043,
+      "t": "Factory Disturbance",
+      "g": 4,
+      "w": "You've Had Your Chips"
+    },
+    {
+      "id": 220044,
+      "t": "Arco Del Oeste",
+      "g": 4,
+      "w": "Don Peyote"
+    },
+    {
+      "id": 220045,
+      "t": "Blueprints",
+      "g": 4,
+      "w": "Architectural Espionage"
+    },
+    {
+      "id": 273524,
+      "t": "Communicating the Bad News",
+      "g": 4,
+      "ms": "Depende de matar a Millie antes do assalto ao Caligula",
+      "tip": "Faça Key to Her Heart, salve perto e vá à casa da Millie entre 12h e 22h. Mate-a **durante** o encontro. Se ela disser que você 'não está em forma', comece o encontro dentro de um carro esportivo caro (tem vários em LV). **Salve antes**: Kinky Stuff exige ela viva."
+    },
+    {
+      "id": 220046,
+      "t": "Dildo Dominance",
+      "g": 4,
+      "w": "Key To Her Heart",
+      "tip": "Se sua versão tiver o Hot Coffee ativo, o minigame é cruel: desligue o 60 FPS, aperte X um frame antes da barra encher e treine com save state. Se o CJ travar depois, deixe a polícia te prender."
+    },
+    {
+      "id": 220047,
+      "t": "Dam Quay Destruction",
+      "g": 4,
+      "w": "Dam And Blast"
+    },
+    {
+      "id": 220048,
+      "t": "Tax Collection",
+      "g": 4,
+      "w": "Cop Wheels"
+    },
+    {
+      "id": 220049,
+      "t": "Securicar Secured",
+      "g": 4,
+      "w": "Up, Up And Away!"
+    },
+    {
+      "id": 286219,
+      "t": "They Changed The Layout!",
+      "g": 4,
+      "w": "Breaking The Bank At Caligula's",
+      "ms": "Só durante a missão Breaking The Bank At Caligula's",
+      "tip": "Óculos de visão noturna também anulam, não só o térmico. Truque: aumente o brilho (no menu do jogo ou no PCSX2: Post Processing → Shade Boost com brilho 100 e contraste 25)."
+    },
+    {
+      "id": 220050,
+      "t": "It Was All Worth It",
+      "g": 4,
+      "w": "Breaking The Bank At Caligula's"
+    },
+    {
+      "id": 220051,
+      "t": "Johnny Sindacco",
+      "g": 4,
+      "w": "Intensive Care"
+    },
+    {
+      "id": 286220,
+      "t": "Slow Work",
+      "g": 4,
+      "w": "Misappropriation",
+      "ms": "Só durante a missão Misappropriation",
+      "tip": "Não mate no deserto: deixe ele ir de helicóptero até o topo do estacionamento do Emerald Isle, entrar no Buffalo e descer pro subsolo. Mate lá (muitos inimigos com SMG). Bônus: essa missão permite guardar um **Buffalo à prova de tudo** (vídeo nos comentários do RA); faça em tentativas separadas."
+    },
+    {
+      "id": 220052,
+      "t": "DEA Chasedown",
+      "g": 4,
+      "w": "Misappropriation"
+    },
+    {
+      "id": 220053,
+      "t": "Veganism",
+      "g": 4,
+      "w": "The Meat Business"
+    },
+    {
+      "id": 220054,
+      "t": "Tom Petty",
+      "g": 4,
+      "w": "Freefall",
+      "tip": "Comportamento estranho aqui é quase sempre o patch de 60 FPS."
+    },
+    {
+      "id": 286221,
+      "t": "Punk Motherfucker!",
+      "g": 4,
+      "w": "High Noon",
+      "ms": "Só durante a missão High Noon",
+      "tip": "Leve **minigun ou M4** e fure os pneus do carro do Pulaski no começo; ele perde o controle e roda em círculos. O jetpack não conta como veículo. Alternativa: suba no teto do carro; ele bate numa placa na Pulaski St."
+    },
+    {
+      "id": 220055,
+      "t": "Another Bastard Hits The Dust",
+      "g": 4,
+      "w": "High Noon"
+    },
+    {
+      "id": 286059,
+      "t": "I Said No, No, No!",
+      "g": 5,
+      "w": "Madd Dogg",
+      "wm": 1,
+      "ms": "Só durante a missão Madd Dogg"
+    },
+    {
+      "id": 220056,
+      "t": "Rehab",
+      "g": 5,
+      "w": "Madd Dogg",
+      "wm": 1
+    },
+    {
+      "id": 220057,
+      "t": "Taking A Little Vacation",
+      "g": 5,
+      "w": "Saint Mark's Bistro"
+    },
+    {
+      "id": 220058,
+      "t": "Notorious B.I.G.",
+      "g": 5,
+      "w": "A Home In The Hills"
+    },
+    {
+      "id": 285312,
+      "t": "Clipped Wings",
+      "g": 5,
+      "w": "Vertical Bird",
+      "ms": "Só durante a missão Vertical Bird",
+      "tip": "Nade até o navio depois da cutscene, avance agachado e mate um por um com silenciador, sem deixar ninguém chegar ao alarme da parede. Basta limpar o andar de baixo e o de cima. Se o Hydra decolar, pule pro Hydra estacionado na lateral do navio."
+    },
+    {
+      "id": 220059,
+      "t": "Hyper Hydra",
+      "g": 5,
+      "w": "Vertical Bird",
+      "tip": "Se não quiser voar, tem um método bem fácil em vídeo nos comentários do RA."
+    },
+    {
+      "id": 220060,
+      "t": "Reunited",
+      "g": 5,
+      "w": "Home Coming"
+    },
+    {
+      "id": 220061,
+      "t": "Climbing The Charts",
+      "g": 5,
+      "w": "Cut Throat Business"
+    },
+    {
+      "id": 220062,
+      "t": "Saviors",
+      "g": 5,
+      "w": "Beat Down On B Dup"
+    },
+    {
+      "id": 220063,
+      "t": "Guess Who's Back",
+      "g": 5,
+      "w": "Grove 4 Life",
+      "tip": "O Sweet é atropelado do nada. Um Buffalo à prova de balas ajuda a limpar os territórios."
+    },
+    {
+      "id": 220064,
+      "t": "Back To The Hood",
+      "g": 5,
+      "w": "Riot",
+      "wm": 1,
+      "tip": "Se faz o Vehicle Enthusiast: **última chance** de pegar a Mothership do The Truth. Largue o carro no início, pegue a kombi e leve pra garagem da Grove Street."
+    },
+    {
+      "id": 220065,
+      "t": "Preparing The Ring",
+      "g": 5,
+      "w": "Los Desperados"
+    },
+    {
+      "id": 278248,
+      "t": "A Crack Fortress in Return for a Slightly Better Fire Truck",
+      "g": 5,
+      "w": "End of the Line",
+      "ms": "Só durante a missão End of the Line",
+      "tip": "Marque a casa do Johnson, roube o tanque S.W.A.T., **entre na garagem** e destrua lá dentro com C4/granadas (cargas na frente, você bem afastado). A missão falha; abra a garagem de novo e o tanque volta consertado."
+    },
+    {
+      "id": 220066,
+      "t": "Remember The Name",
+      "g": 5,
+      "w": "End of the Line"
+    },
+    {
+      "id": 285305,
+      "t": "Photographic Memory",
+      "g": 5,
+      "w": "End of the Line",
+      "ms": "Só durante a missão End of the Line",
+      "tip": "Aumente o brilho no menu do jogo (ou Shade Boost no PCSX2) e faça antes o Bombeiro 12 pra ficar imune ao fogo; sobra tempo."
+    },
+    {
+      "id": 220067,
+      "t": "Grove Street, Home",
+      "g": 5,
+      "w": "End Of The Line",
+      "tip": "Missão de quase meia hora. Atenção à perseguição do Tenpenny (chuva deixa o carro péssimo)."
+    },
+    {
+      "id": 221882,
+      "t": "El Sonidito",
+      "g": 6,
+      "tip": "Não precisa ser seguido: o contador soma entre vários táxis. Se a fome bater, pode sair e voltar."
+    },
+    {
+      "id": 221883,
+      "t": "Doppler Effect",
+      "g": 6,
+      "tip": "Melhor lugar: **Angel Pine** (Montgomery se ainda não liberou). Do nível 7 em diante, vá primeiro nos pacientes longe da cidade (+45 s). Arrancar as portas da ambulância a socos acelera o embarque."
+    },
+    {
+      "id": 221884,
+      "t": "Indestructible",
+      "g": 6,
+      "tip": "Cidades menores (SF ou uma cidadezinha) são mais fáceis. Diminua a sensibilidade do analógico, desmapeie o Triângulo e freie com R1."
+    },
+    {
+      "id": 221885,
+      "t": "Good Cop, Bad Cop",
+      "g": 6,
+      "tip": "Mais fácil com **Hunter** (ouro em todas as aulas de voo) usando só as metralhadoras, ou com o Rhino de Area 69 guardado. Glitch: em Angel Pine, entre no Cluckin' Bell e espere os alvos se destruírem."
+    },
+    {
+      "id": 243576,
+      "t": "Sperm Bank Diploma",
+      "g": 6,
+      "tip": "Se não desbloquear, desative patches (sobretudo o Silentpatch Lite) e faça os 10 níveis de uma vez. San Fierro norte é o lugar mais fácil."
+    },
+    {
+      "id": 221886,
+      "t": "Usain Bolt",
+      "g": 6,
+      "tip": "O jogo conta a quantidade de itens: 25 de uma vez dá ~$12.500. Estacione entre 2 casas e alterne; a anterior reseta, inclusive os moradores. Willowfield é o bairro recomendado; entre agachado; barulho no máximo dá 10 s pra sair. Às vezes a TV reaparece infinitamente."
+    },
+    {
+      "id": 242699,
+      "t": "Upcoming Graffiti Artist",
+      "g": 7,
+      "map": 1,
+      "tip": "Veja a dica do Banksy: tudo de uma vez em Tagging Up Turf (spray infinito)."
+    },
+    {
+      "id": 242992,
+      "t": "Subsidised Graffiti Artist",
+      "g": 7,
+      "map": 1,
+      "tip": "Veja a dica do Banksy. No guia em foto do gta-sanandreas.com, a nº 40 está marcada errada (fica rua acima)."
+    },
+    {
+      "id": 243019,
+      "t": "Professional Graffiti Artist",
+      "g": 7,
+      "map": 1,
+      "tip": "Veja a dica do Banksy. No guia em foto do gta-sanandreas.com, a nº 40 está marcada errada."
+    },
+    {
+      "id": 243356,
+      "t": "Banksy",
+      "g": 7,
+      "map": 1,
+      "tip": "Dica de ouro: faça **durante Tagging Up Turf**, quando o spray é infinito (deixe o Sweet esperando). Ou deixe pro fim e use jetpack. Mapa com checklist: mapgenie. Use o gtasnp.com pra achar a que falta."
+    },
+    {
+      "id": 243357,
+      "t": "Early Uber Build",
+      "g": 8,
+      "tip": "Use o turbo do emulador ou do controle pra pedalar mais rápido."
+    },
+    {
+      "id": 243359,
+      "t": "Lance Armstrong",
+      "g": 9
+    },
+    {
+      "id": 243364,
+      "t": "Quads For Days",
+      "g": 10
+    },
+    {
+      "id": 243366,
+      "t": "Bunny Hop King",
+      "g": 10,
+      "tip": "Glitch do pulo: com uma submetralhadora equipada, aperte Bola na hora que sai do chão e o bunny hop vai muito mais alto. No anel da half-pipe, pare embaixo da sombra dele de lado e dê o pulo turbinado. 100% de Cycling ajuda. Tempos de 1:13–1:14 relatados."
+    },
+    {
+      "id": 243546,
+      "t": "Hotring Racer",
+      "g": 10,
+      "tip": "Tome a frente no começo enquanto os carros se embolam. Nas curvas, solte o acelerador em vez de frear; **nunca use freio de mão**."
+    },
+    {
+      "id": 243547,
+      "t": "Stereo 8",
+      "g": 10,
+      "tip": "Fica muito mais fácil depois dos 100% (carro com o dobro de vida), mas dá antes. Assuma a 1ª posição nas 2 primeiras voltas e aproveite a pista livre pra marcar tempo. Rodou, pode reiniciar. Habilidade de direção não muda nada."
+    },
+    {
+      "id": 243548,
+      "t": "Speed Devil",
+      "g": 10
+    },
+    {
+      "id": 246545,
+      "t": "Mount Chiliad Climber",
+      "g": 10
+    },
+    {
+      "id": 246546,
+      "t": "As Free As A Bird",
+      "g": 10,
+      "tip": "No método do sniper, não fique muito pra trás ou os NPCs somem e você precisa subir o monte de novo."
+    },
+    {
+      "id": 246547,
+      "t": "Snake's Tongue",
+      "g": 10
+    },
+    {
+      "id": 247072,
+      "t": "Local Tourist",
+      "g": 7,
+      "map": 1
+    },
+    {
+      "id": 247073,
+      "t": "World Traveler",
+      "g": 7,
+      "map": 1,
+      "tip": "Pro navio, pegue um barco na doca próxima e fotografe ao lado. A foto da ponte pra LV antes de liberar: vá de Maverick do aeroporto (não dá estrela ali)."
+    },
+    {
+      "id": 247095,
+      "t": "Mystery Shopper Courier",
+      "g": 8
+    },
+    {
+      "id": 247271,
+      "t": "Dry Dry Dock",
+      "g": 10
+    },
+    {
+      "id": 247272,
+      "t": "Dry Dry Dock On Steroids",
+      "g": 10,
+      "tip": "Empurre o analógico pra frente repetidamente pra acelerar mais e pegue as rampas na diagonal, não de frente. A sombra dos anéis mostra onde pular. A maioria fez sem o Packer."
+    },
+    {
+      "id": 247286,
+      "t": "Motor Massacre",
+      "g": 10
+    },
+    {
+      "id": 247287,
+      "t": "Bat Out Of Hell",
+      "g": 10,
+      "tip": "Não é sobreviver 2 min: é juntar 2 min em marcadores vermelhos. Mantenha velocidade, evite dar ré e pegue reparos sempre. Bem mais fácil depois dos 100% (carro com o dobro de vida)."
+    },
+    {
+      "id": 248892,
+      "t": "Red Collar Job",
+      "g": 11,
+      "tip": "Mate os outros manobristas: cada um tira 20 s, mas cada carro estacionado dá +45 a +60 s."
+    },
+    {
+      "id": 248927,
+      "t": "Go Kart License",
+      "g": 12
+    },
+    {
+      "id": 248928,
+      "t": "Vintage Car Collector",
+      "g": 12,
+      "tip": "Analógico com pressão quase obrigatório. **360/180**: freio de mão, atenção ao alinhamento final. **Truque do pause** (pausa + X repetido, dá pra pôr em macro) ajuda em City Slicking e até no Wheelie Weave. Comece o teste do táxi de ré."
+    },
+    {
+      "id": 246311,
+      "t": "Majestic Marquis",
+      "g": 12
+    },
+    {
+      "id": 248969,
+      "t": "Jetmax Pistol!",
+      "g": 12,
+      "tip": "A mais fácil das escolas: só correr bem. O patch de 60 FPS não atrapalha aqui."
+    },
+    {
+      "id": 251320,
+      "t": "Mother Trucker",
+      "g": 11,
+      "tip": "Missão 8 (helicóptero 4 estrelas): repita até o destino nascer no canto inferior direito de LV e vá **pelos trilhos do trem** (passe pela direita da torre de metal)."
+    },
+    {
+      "id": 251557,
+      "t": "Big Enough",
+      "g": 7,
+      "map": 1
+    },
+    {
+      "id": 251558,
+      "t": "Lucky Luke",
+      "g": 7,
+      "map": 1
+    },
+    {
+      "id": 253672,
+      "t": "Freeway Driver",
+      "g": 12
+    },
+    {
+      "id": 253673,
+      "t": "NRG-500 Specialist",
+      "g": 12,
+      "tip": "Jump & Stoppie: método do pea4157689. Spamme pra frente no analógico pra acelerar, pule bem reto e pare exatamente no meio dos cones (de lado vira 99%). Não precisa fazer o stoppie."
+    },
+    {
+      "id": 253676,
+      "t": "Paying Off The Faggio",
+      "g": 8
+    },
+    {
+      "id": 254564,
+      "t": "We're Going Off-Road!",
+      "g": 10
+    },
+    {
+      "id": 254565,
+      "t": "Acrobatic Expertise",
+      "g": 10,
+      "tip": "A mais difícil do set (50 pts). Siga uma rota em vídeo (há várias nos comentários do RA), pare antes de cada obstáculo pra quebrar o embalo e aceite que pode levar horas."
+    },
+    {
+      "id": 254576,
+      "t": "Dirty Sanchez",
+      "g": 10,
+      "tip": "Dá pra matar todo mundo: leve uns 20 molotovs e jogue onde todos caem (imune a fogo ajuda). O indicador de posição fica bugado mas se corrige."
+    },
+    {
+      "id": 254577,
+      "t": "Crazy Train",
+      "g": 11,
+      "tip": "Mantenha ~40–45 km/h e comece a frear ~350 m antes de cada estação (entre Unity e Market, acelere até 200 m). Truque: em End of the Line dá pra pegar uma locomotiva sozinha, bem mais fácil."
+    },
+    {
+      "id": 222586,
+      "t": "M.U.R.I.C.A",
+      "g": 11,
+      "tip": "Desative o patch de widescreen (bagunça a mira). No PCSX2, mapeie os analógicos pro **mouse** e o tiro no botão esquerdo, com sensibilidade alta. Faça depois de Yay Ka-Boom-Boom ou vai ter que refazer."
+    },
+    {
+      "id": 242599,
+      "t": "The Holy Pearl",
+      "g": 7,
+      "map": 1,
+      "tip": "Comece cedo: com todas as ostras as namoradas te convidam pro café desde o 1º encontro. O Sea Sparrow pousa na água."
+    },
+    {
+      "id": 254912,
+      "t": "Crane Operator",
+      "g": 11,
+      "map": 1,
+      "tip": "Sempre tem uma NRG-500 perto do ponto de entrega. Se o carro não aparecer no spawn, dê a volta no quarteirão."
+    },
+    {
+      "id": 254913,
+      "t": "Basin Docks Scout",
+      "g": 11,
+      "map": 1
+    },
+    {
+      "id": 254914,
+      "t": "Car Dealer",
+      "g": 11,
+      "map": 1,
+      "tip": "Huntley não aparece? Afaste-se e volte até o spawn trocar (se o Jackknife estiver no lugar, tire ele dali sem explodir)."
+    },
+    {
+      "id": 256927,
+      "t": "Jet Fuel Can't Melt Steel Beams",
+      "g": 12,
+      "tip": "**Circle & Land**: o jogo quer o avião **alinhado reto**, não exatamente no meio do círculo; faça em até ~80 s. Paraquedas: incline pra frente e abra quando o timer marcar 21 s. Helicóptero final: mísseis nos caminhões."
+    },
+    {
+      "id": 258447,
+      "t": "Los Santos Pink Slip Conqueror",
+      "g": 13,
+      "tip": "Matar os corredores não adianta (respawnam), mas atirar no 1º colocado com SMG ajuda."
+    },
+    {
+      "id": 261108,
+      "t": "San Fierro Pink Slip Conqueror",
+      "g": 13
+    },
+    {
+      "id": 261325,
+      "t": "Las Venturas Pink Slip Conqueror",
+      "g": 13,
+      "tip": "Desert Tricks é o pesadelo: NRG colado em você e estrada cheia de ondulações."
+    },
+    {
+      "id": 261330,
+      "t": "Strutter!",
+      "g": 13,
+      "tip": "Se for explodir, pule fora ou jogue na água: morrer manda pro hospital."
+    },
+    {
+      "id": 262302,
+      "t": "It Ain't Much, But It's Honest Work",
+      "g": 11,
+      "tip": "Na última missão, use freio de mão (não ré) ao dar ré perto da água e não mexa no analógico direito com a caçamba cheia. Dá pra ajustar o caminhão antes de largar o corpo e a moto."
+    },
+    {
+      "id": 264130,
+      "t": "MMA Fighter",
+      "g": 11,
+      "tip": "Trave a mira (R1) e spamme Triângulo; com o cara no chão, pise quando ele começar a levantar."
+    },
+    {
+      "id": 261615,
+      "t": "Beginning Investor",
+      "g": 14,
+      "map": 1,
+      "tip": "Sorte nas apostas de cavalo (sempre o de baixo, com tudo) resolve rápido. Senão, faça Paramédico/Vigilante/Táxi/Bombeiro/Cafetão pra juntar ~$180k."
+    },
+    {
+      "id": 261616,
+      "t": "Los Santos Magnate",
+      "g": 14,
+      "map": 1
+    },
+    {
+      "id": 261617,
+      "t": "San Fierro Magnate",
+      "g": 14,
+      "map": 1
+    },
+    {
+      "id": 261618,
+      "t": "Preparing A Pension",
+      "g": 14,
+      "map": 1
+    },
+    {
+      "id": 261619,
+      "t": "Aero-Investment",
+      "g": 14,
+      "map": 1
+    },
+    {
+      "id": 264131,
+      "t": "King Of San Andreas Jr.",
+      "g": 15,
+      "tip": "Siga o checklist do GTA Wiki ou do gta-sanandreas.com. Refaça o Burger Shot se fez o Hunted Down e recarregou depois. Use o gtasnp.com pra ver o que falta."
+    },
+    {
+      "id": 280764,
+      "t": "Stunt Double",
+      "g": 15,
+      "map": 1,
+      "tip": "Veja a dica do Urban Legend (gtasnp.com mostra quais faltam)."
+    },
+    {
+      "id": 280765,
+      "t": "Urban Legend",
+      "g": 15,
+      "map": 1,
+      "tip": "Pra descobrir os saltos que faltam: use um memory card em pasta no PCSX2, pegue o arquivo **.b** do save e jogue no **gtasnp.com** → Collectible Map → Stunt Jumps. Use NRG-500 e cuidado com postes invisíveis; em alguns, vá mais devagar."
+    },
+    {
+      "id": 256993,
+      "t": "Glock Glock 9000",
+      "g": 16,
+      "tip": "Munição estimada: **1.200–1.400** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 256994,
+      "t": "Silence, I Kill You!",
+      "g": 16,
+      "tip": "Munição estimada: **200–230** tiros (não compre 800!). Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 256995,
+      "t": "Juan Deag",
+      "g": 16,
+      "tip": "Munição estimada: **220–240** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 256996,
+      "t": "Preparing The Hostage Situation",
+      "g": 16,
+      "tip": "Munição estimada: **105–110** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 256997,
+      "t": "Brutal Massacre",
+      "g": 16,
+      "tip": "Munição estimada: **140–150** tiros. O truque de atirar em pneu quase não conta com essa arma."
+    },
+    {
+      "id": 256998,
+      "t": "Left 4 Dead",
+      "g": 16,
+      "tip": "Munição estimada: **200–250** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 256999,
+      "t": "Pistol Round",
+      "g": 16,
+      "tip": "Munição estimada: **2.400–2.600** tiros. Dá pra fazer com a Micro SMG, que também vale."
+    },
+    {
+      "id": 257000,
+      "t": "Micro Compensation",
+      "g": 16,
+      "tip": "Munição estimada: **600–700** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 257001,
+      "t": "Al Capone",
+      "g": 16,
+      "tip": "Munição estimada: **350–450** tiros, conforme a precisão. Guerras de gangue são o melhor lugar pra treinar."
+    },
+    {
+      "id": 257002,
+      "t": "Counter Strike",
+      "g": 16,
+      "tip": "Munição estimada: **500–600** tiros. A M4 aparece cedo no fim da pista do aeroporto; ótima pra guerras de gangue."
+    },
+    {
+      "id": 281947,
+      "t": "Come To Daddy",
+      "g": 9,
+      "tip": "Roupas/tatuagens/cabelo só levam até 50%; o resto vem do **carro**. Truque: faça e troque tatuagem no peito direito várias vezes até 50%, depois entre num carro esportivo (o Blade perto do safehouse de El Corona funciona)."
+    },
+    {
+      "id": 257003,
+      "t": "Number Nine Eating Contest",
+      "g": 9,
+      "tip": "Coma 11 refeições (12 faz vomitar), salve pra passar 6h, repita. Ou macro no Triângulo na frente da máquina de Sprunk."
+    },
+    {
+      "id": 257004,
+      "t": "Bulkin' Up",
+      "g": 9,
+      "tip": "Macro de frames no X e no Bola resolve rápido."
+    },
+    {
+      "id": 257005,
+      "t": "Running Man",
+      "g": 9
+    },
+    {
+      "id": 257006,
+      "t": "Pack Leader",
+      "g": 9,
+      "tip": "Sai naturalmente com as guerras de gangue."
+    },
+    {
+      "id": 280849,
+      "t": "Natural Gasoline Talent",
+      "g": 9,
+      "tip": "Sai naturalmente indo pro 100%."
+    },
+    {
+      "id": 289854,
+      "t": "That's Real Interesting",
+      "g": 17,
+      "tip": "Pegue o vibrador pequeno e dê pra Barbara."
+    },
+    {
+      "id": 282283,
+      "t": "A Tour Around Town",
+      "g": 17,
+      "tip": "Com a Michelle em ~30–40%, há um encontro em que ela dirige: aperte Triângulo pra sair e ela rouba o carro."
+    },
+    {
+      "id": 282284,
+      "t": "Kinky Stuff",
+      "g": 17,
+      "tip": "Vista a **Gimp Suit** e vá encontrar a Millie, mas **só depois de ter recebido o cartão-chave** dela. Antes disso não acontece nada."
+    },
+    {
+      "id": 273771,
+      "t": "Passive Income",
+      "g": 17,
+      "tip": "Leve flores sempre, beije e aceite o café. Visite a casa no dia seguinte a cada encontro, senão ela some por uma semana (bug da versão PS2). Horário da Denise: 16h–6h."
+    },
+    {
+      "id": 273772,
+      "t": "Livin' Off The Grid",
+      "g": 17,
+      "tip": "Bug do PS2: se você não passa na área dela no dia seguinte ao encontro, ela some por uma semana. Salve perto, não mude de região. A Helena pode demorar a aparecer na Ammu-Nation."
+    },
+    {
+      "id": 273773,
+      "t": "Formula 1 Driver",
+      "g": 17,
+      "tip": "Michelle (12h–0h) gosta de bar e de dirigir rápido; prefere CJ gordo. Se ela não aparece, ser preso ou morrer 1–2 vezes resolveu pra vários. Na autoescola, fique num canto girando a câmera."
+    },
+    {
+      "id": 273774,
+      "t": "Call A Medic!",
+      "g": 17,
+      "tip": "Katie (12h–0h) gosta de lanchonete e de dirigir em velocidade média; prefere CJ musculoso. Leve-a pra praia atrás da casa dela. Se sumir, faça outras coisas por uma semana de jogo."
+    },
+    {
+      "id": 273775,
+      "t": "Cop Cosplay",
+      "g": 17,
+      "tip": "Barbara (16h–6h) gosta de lanchonete e de dirigir em velocidade média. Se cair no encontro de dança (muito longe), recarregue. Se ela sumir, complete alguma missão longe e volte."
+    },
+    {
+      "id": 271997,
+      "t": "Take It From El Binco",
+      "g": 17,
+      "tip": "Desligue o frame limiter (F4) pra acelerar; vale até no hardcore."
+    },
+    {
+      "id": 271998,
+      "t": "Sub Urban Dictionary",
+      "g": 17
+    },
+    {
+      "id": 271999,
+      "t": "Pro-Laps Around Uranus",
+      "g": 17
+    },
+    {
+      "id": 273326,
+      "t": "Zipper Up",
+      "g": 17
+    },
+    {
+      "id": 273327,
+      "t": "Fashion Fictim",
+      "g": 17
+    },
+    {
+      "id": 273328,
+      "t": "Empty The Sach",
+      "g": 17
+    },
+    {
+      "id": 273734,
+      "t": "Fashionista CJ",
+      "g": 17,
+      "tip": "Ficou travado em 252/252? Deixe a roupa de crupiê (do assalto ao cassino) pra pegar por último."
+    },
+    {
+      "id": 281168,
+      "t": "Asserting Dominance",
+      "g": 18,
+      "map": 1,
+      "tip": "Veja a dica do Alpha Male."
+    },
+    {
+      "id": 281169,
+      "t": "Alpha Male",
+      "g": 18,
+      "map": 1,
+      "tip": "Trave territórios rápido: com uma moto de polícia, inicie a guerra, avance pro próximo e, na 3ª onda, comece e cancele o Vigilante pra encerrar. Faça antes de Riot (essa missão devolve alguns territórios). Buffalo blindado e imunidade a fogo ajudam."
+    },
+    {
+      "id": 281578,
+      "t": "From Fat To Thin Cock",
+      "g": 19,
+      "tip": "Se não desbloquear: salve até passar uma semana, desative widescreen/fast boot e ative optimal frame pacing. Macro de X a cada 2 frames ajuda; não vire à direita na contagem pra sair da bike."
+    },
+    {
+      "id": 281579,
+      "t": "Beat Up The Cock",
+      "g": 19,
+      "tip": "Veja a dica do From Fat To Thin Cock."
+    },
+    {
+      "id": 260419,
+      "t": "The Legal Crime Circuit",
+      "g": 19,
+      "tip": "Video poker também sobe a habilidade."
+    },
+    {
+      "id": 281797,
+      "t": "A Good Sailor Sails The Red Sea",
+      "g": 19,
+      "tip": "Em LV, maxe a habilidade de jogo e perca até ficar negativo em mais de $1k (sem passar de -1 milhão). Saia do cassino: são duas ligações e precisa estar em LV. Faça depois de Yay Ka-Boom-Boom; salve antes pra recuperar o dinheiro."
+    },
+    {
+      "id": 282513,
+      "t": "Beerrrkkkleeeeeyyy!!!!!",
+      "g": 19,
+      "tip": "Fique na rua ao lado do canteiro de obras perto da loja do Zero: as vans fazem fila de 5. Use as destruídas pra bloquear a rodovia."
+    },
+    {
+      "id": 280848,
+      "t": "Oh Baby, A Triple!",
+      "g": 19,
+      "tip": "Do topo do Chiliad (ou do arranha-céu de LS) desça de bike, segurando pra frente."
+    },
+    {
+      "id": 279096,
+      "t": "One Wheel Wonder",
+      "g": 19,
+      "tip": "BMX no aeroporto de LS/SF dá conta; ou NRG parando e tocando X quando ela for descer. Piso plano faz muita diferença."
+    },
+    {
+      "id": 279097,
+      "t": "Vertical Velocity",
+      "g": 19,
+      "tip": "Mais fácil: ambulância nas rampas do aeroporto de LS. Alternativas: Wheelie Weave da autoescola, ou um forklift preso no ímã do guindaste nas docas de SF."
+    },
+    {
+      "id": 271119,
+      "t": "It's Like This And Like That",
+      "g": 19,
+      "tip": "Players sugerem: patch 60 FPS + EE Cycle Rate 130% + VSync off + Optimal Frame Pacing, olhar só o visual (som atrasa) e apertar **com força total** (o jogo lê botão analógico; teclado ajuda). Aperte um pouco antes do círculo, por causa do input lag do PCSX2. Versão traduzida? Tente a USA v1.03."
+    },
+    {
+      "id": 271120,
+      "t": "And Like This And Uh",
+      "g": 19,
+      "tip": "Players sugerem: patch 60 FPS + EE Cycle Rate 130% + VSync off + Optimal Frame Pacing, olhar só o visual (som atrasa) e apertar **com força total** (o jogo lê botão analógico; teclado ajuda). Aperte um pouco antes do círculo, por causa do input lag do PCSX2. Versão traduzida? Tente a USA v1.03."
+    },
+    {
+      "id": 271121,
+      "t": "Say Hey Hey Hey",
+      "g": 19,
+      "tip": "Players sugerem: patch 60 FPS + EE Cycle Rate 130% + VSync off + Optimal Frame Pacing, olhar só o visual (som atrasa) e apertar **com força total** (o jogo lê botão analógico; teclado ajuda). Aperte um pouco antes do círculo, por causa do input lag do PCSX2. Versão traduzida? Tente a USA v1.03."
+    },
+    {
+      "id": 271122,
+      "t": "What You Got To Say?",
+      "g": 19,
+      "tip": "Players sugerem: patch 60 FPS + EE Cycle Rate 130% + VSync off + Optimal Frame Pacing, olhar só o visual (som atrasa) e apertar **com força total** (o jogo lê botão analógico; teclado ajuda). Aperte um pouco antes do círculo, por causa do input lag do PCSX2. Versão traduzida? Tente a USA v1.03."
+    },
+    {
+      "id": 271123,
+      "t": "We Gotta Get Over Before We Go Under",
+      "g": 19,
+      "tip": "Players sugerem: patch 60 FPS + EE Cycle Rate 130% + VSync off + Optimal Frame Pacing, olhar só o visual (som atrasa) e apertar **com força total** (o jogo lê botão analógico; teclado ajuda). Aperte um pouco antes do círculo, por causa do input lag do PCSX2. Versão traduzida? Tente a USA v1.03."
+    },
+    {
+      "id": 274668,
+      "t": "P-40E Warhawk",
+      "g": 13,
+      "tip": "Recolha o trem de pouso: fica bem mais rápido."
+    },
+    {
+      "id": 274669,
+      "t": "Pitts Special S-1",
+      "g": 13,
+      "tip": "Use **L2/R2** 90% do tempo e só toques no analógico; sensibilidade em 80% ajuda muito. Faça de noite com tempo limpo."
+    },
+    {
+      "id": 274671,
+      "t": "Harrier II",
+      "g": 13,
+      "tip": "Decole, aperte R3 pra recolher as rodas e empurre o analógico direito pra frente uns 3 s pra virar jato. Decore o começo (curvas fechadas) e use L2/R2. Neblina estraga runs."
+    },
+    {
+      "id": 274672,
+      "t": "Bell 206",
+      "g": 13,
+      "tip": "Sensibilidade do analógico **alta** (130%+). 2:40 exato conta."
+    },
+    {
+      "id": 274673,
+      "t": "Urban Bell 206",
+      "g": 13,
+      "tip": "Opiniões dividem: 80% de sensibilidade pra uns, padrão (133%) pra outros."
+    },
+    {
+      "id": 274674,
+      "t": "Boeing AH-64 Apache",
+      "g": 13,
+      "tip": "Decore a rota, passe por cima dos prédios e desça, e use L2/R2 junto com o analógico."
+    },
+    {
+      "id": 276403,
+      "t": "Chevrolet Camaro",
+      "g": 20
+    },
+    {
+      "id": 276404,
+      "t": "Glen What??",
+      "g": 20,
+      "tip": "Aparecem direto nas formações de ferradura em Back o' Beyond, perto da ponte de madeira."
+    },
+    {
+      "id": 276470,
+      "t": "Mitsubishi Pajero",
+      "g": 20,
+      "tip": "Se não aparecer, salve perto e tente de novo."
+    },
+    {
+      "id": 276540,
+      "t": "Chevrolet Suburban",
+      "g": 20,
+      "tip": "Tome 5 estrelas perto da Garagem de Doherty (ou no deserto), espere o FBI Rancher chegar, mate os 4 agentes e guarde."
+    },
+    {
+      "id": 276541,
+      "t": "Beefy RC Van",
+      "g": 20,
+      "tip": "Beefy Baron: pare o avião RC no meio da rua em frente à loja do Zero, espere uma van chegar perto e exploda o avião; corra pra fora e pegue a van."
+    },
+    {
+      "id": 278667,
+      "t": "CH-47 Chinook",
+      "g": 20,
+      "tip": "Faça em End of the Line (sem nível de procurado) ou use o tanque de Area 69 pra destruir as SAMs. Empurre o Cargobob pela traseira."
+    },
+    {
+      "id": 278676,
+      "t": "Too Big To Fit!",
+      "g": 20,
+      "tip": "Mais fácil: Stuntplane na garagem ao lado do safehouse do aeródromo; entre na diagonal e empurre a pé. Ou Rustler/Dodo em Doherty."
+    },
+    {
+      "id": 279095,
+      "t": "Mecha-Plastic Surgery",
+      "g": 20,
+      "tip": "Só Bravura, Buccaneer, Club e Vincent aceitam 11 peças. O Vincent nasce no Burger Shot de Marina."
+    },
+    {
+      "id": 221887,
+      "t": "Hoopin' It Up",
+      "g": 19,
+      "tip": "Atenção: **não salve na mansão do Madd Dogg** ou as bolas de basquete somem pra sempre (dá pra corrigir pelo gtasnp.com). Corpo malhado ajuda."
+    },
+    {
+      "id": 221888,
+      "t": "Small Forward Jordy",
+      "g": 19,
+      "tip": "Músculo no máximo. Solte X quando a bola estiver na cabeça do CJ e solte o analógico antes de arremessar (evita tropeço). Players acharam a quadra de LV mais fácil."
+    },
+    {
+      "id": 221889,
+      "t": "DoDonPachi II: Bee Storm",
+      "g": 19,
+      "tip": "Suba pelos cantos da tela, onde não há espinhos. Cuidado com o impulso aleatório ao decolar das folhas. Muito RNG: só repetir."
+    },
+    {
+      "id": 221892,
+      "t": "The Sizzle Special",
+      "g": 19,
+      "tip": "Macro no tiro e pegue só o 1º upgrade (mais upgrades aceleram os aliens)."
+    },
+    {
+      "id": 222272,
+      "t": "The Big Probe",
+      "g": 19,
+      "tip": "Macro de tiro e girar sempre no mesmo sentido. Desmapeie o Triângulo pra não sair sem querer. Método AFK no PCSX2 nos comentários."
+    },
+    {
+      "id": 222273,
+      "t": "Colorblind",
+      "g": 19,
+      "tip": "Esferas brancas grandes curam; aproxime-se delas pelo lado oposto a uma preta. Cada tiro custa 1 ponto."
+    },
+    {
+      "id": 222275,
+      "t": "Top Score",
+      "g": 19,
+      "tip": "Mesmo jogo, mais lento. Desmapeie o Triângulo."
+    },
+    {
+      "id": 222583,
+      "t": "Master Balls",
+      "g": 19,
+      "tip": "Encaçape todas as suas, inclusive a 8. A IA adora acertar a 8 antes da hora."
+    },
+    {
+      "id": 257280,
+      "t": "From Zero To Hero",
+      "g": 21,
+      "tip": "Só com LV liberado. Na estação de trem em frente à garagem de SF, pule em cima do guichê e atire nos policiais até 6 estrelas (sem helicóptero). Depois pegue um carro no 2º andar da Wang Cars e vá ao Pay 'n' Spray."
+    },
+    {
+      "id": 282624,
+      "t": "There are no Easter Eggs up here. Go away",
+      "g": 21,
+      "map": 1,
+      "tip": "No topo da Gant Bridge, nos arcos do lado sul. Use o jetpack."
+    },
+    {
+      "id": 282699,
+      "t": "The Biggest Rock Formation in San Andreas",
+      "g": 21,
+      "map": 1
+    },
+    {
+      "id": 282700,
+      "t": "Lunar Eclipse",
+      "g": 21
+    },
+    {
+      "id": 286446,
+      "t": "Grove Street, Home",
+      "g": 21,
+      "tip": "Recrute um homie, chegue perto com a câmera e aperte L1 pra dar a câmera, L1 de novo pra ele fotografar, e X pra salvar."
+    },
+    {
+      "id": 572688,
+      "t": "All's Fare",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Não precisa ser seguido: pode sair do táxi e voltar."
+    },
+    {
+      "id": 572689,
+      "t": "Out of the Fire",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572690,
+      "t": "Medical Prodigy",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Montgomery é o melhor lugar: vá primeiro nos pacientes mais longe e coma antes de começar. Arranque as portas da ambulância."
+    },
+    {
+      "id": 572691,
+      "t": "Same Old Job",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Players relataram o mesmo bug do jogo base: se não desbloquear, desative patches."
+    },
+    {
+      "id": 572692,
+      "t": "Police Protection",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Truque: moto de polícia, vá ao safehouse de El Corona, inicie a missão, entre na casa, saia e entre de novo, repetindo. Com o Ranger blindado da Barbara fica mais fácil; ter a Katie de namorada evita perder as armas."
+    },
+    {
+      "id": 572693,
+      "t": "Neighborhood Courier",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572696,
+      "t": "Easy Rider",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572699,
+      "t": "Stock Car Driver",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572700,
+      "t": "Murder on Wheels",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572701,
+      "t": "Stunt Rider",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572703,
+      "t": "Getting Up",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "Sem o spray infinito de Tagging Up Turf aqui. Use o gtasnp.com pra achar a que falta."
+    },
+    {
+      "id": 572710,
+      "t": "Early Millionaire",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "O Bombeiro é mais garantido que as apostas de cavalo."
+    },
+    {
+      "id": 572712,
+      "t": "Keeping up Appearances",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572713,
+      "t": "Off and on Again",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Roupas e tatuagens levam até 50%; o resto vem do carro (todo esportivo exceto o Phoenix dá 50%)."
+    },
+    {
+      "id": 572716,
+      "t": "Performance Enhancer",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572720,
+      "t": "House Regular",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "No Caligula's, vá direto à primeira mesa de $100 sem atirar e a polícia para. Depois Blackjack no máximo com o emulador em fast forward."
+    },
+    {
+      "id": 572721,
+      "t": "Snatch and Run",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Alterne entre 2 casas perto da garagem de entrega (a anterior reseta). 23 itens bastam."
+    },
+    {
+      "id": 572722,
+      "t": "Real Estate Trust Fund",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572724,
+      "t": "Long Shot",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Truque: quando seu cavalo estiver em 1º, spamme o pause."
+    },
+    {
+      "id": 572725,
+      "t": "What Happens in Venturas...",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Pouse um avião na frente do Caligula's e entre correndo."
+    },
+    {
+      "id": 572726,
+      "t": "Preparing for the Future",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Faça Bombeiro: comece, veja o carro pegando fogo, se não for Patriot cancele e reinicie (East Beach é bom). Ou o Patriot de Easter Basin."
+    },
+    {
+      "id": 572694,
+      "t": "Seismic Delivery",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Vá devagar, respeite os sinais e pare de vez quando um carro de polícia colar. Pay 'n' Spray sempre que passar perto."
+    },
+    {
+      "id": 572695,
+      "t": "Running from the Heat",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572697,
+      "t": "Dry Diving",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572698,
+      "t": "The Hardest Climb",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Freie com R1, não com Quadrado. Corridas só das 7h às 18h. Cuidado: pode bugar o timer."
+    },
+    {
+      "id": 572702,
+      "t": "Taking the Gold Medal Home",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572704,
+      "t": "War Zone Photographer",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "Ter a Katie de namorada te faz renascer em SF, economizando a volta."
+    },
+    {
+      "id": 572705,
+      "t": "Feeling Lucky Yet?",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "Uns 43 dá pra pegar a pé; use BMX (com o super pulo de SMG). Sem jetpack nessa fase."
+    },
+    {
+      "id": 572706,
+      "t": "Contents Under Water",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "Nadando sem encostar no chão você não ganha estrela: quase todas sem procurado."
+    },
+    {
+      "id": 572707,
+      "t": "1337 H4x0r",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572708,
+      "t": "On-Call Nursing",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Precisa de 50 de atratividade (sex appeal + músculo/gordura). Bônus: renasce na casa dela em SF."
+    },
+    {
+      "id": 572709,
+      "t": "Get Out of Jail Free Card",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Precisa de 45 de atratividade."
+    },
+    {
+      "id": 572711,
+      "t": "Training Montage",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Halteres de 20 lbs, 40 reps, saia correndo até os halteres sumirem e volte: zera o cansaço."
+    },
+    {
+      "id": 572714,
+      "t": "Beating the Trauma",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Pegar as 100 ostras (ou nadar muito) maxa sozinho."
+    },
+    {
+      "id": 572715,
+      "t": "Armory Specialist",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Atirar em pneus é o grind mais rápido; LS tem spawns de quase tudo (menos a escopeta de combate). O AP Ranger não serve: precisa causar dano."
+    },
+    {
+      "id": 572717,
+      "t": "Reliable Rider",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)"
+    },
+    {
+      "id": 572718,
+      "t": "Well Travelled",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Faça no aeroporto de LS em círculos, com fast forward ou macro de X + direção. Demora muito."
+    },
+    {
+      "id": 572719,
+      "t": "Amateur Ace",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "tip": "Voe **sobre Los Santos** abaixo das nuvens: sobe bem mais rápido que sobre o oceano. Macro de X ajuda."
+    },
+    {
+      "id": 572723,
+      "t": "Nice Run",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "O salto da Gant Bridge é impossível (parede invisível). O #69 (Camel's Toe) exige NRG-500 ou Infernus."
+    },
+    {
+      "id": 572727,
+      "t": "The Ultimate Law Enforcer",
+      "g": 22,
+      "ms": "Só antes de concluir a 1ª missão (Big Smoke)",
+      "map": 1,
+      "tip": "Siga a estratégia do Joshimuz (True 100%, ep. 18) com muita sorte de spawn. Guarde em SF e use pras fotos e Vigilante depois."
+    },
+    {
+      "id": 287031,
+      "t": "Beginner's Luck",
+      "g": 23
+    },
+    {
+      "id": 287032,
+      "t": "Double Trouble",
+      "g": 23
+    },
+    {
+      "id": 287033,
+      "t": "Threesome",
+      "g": 23
+    },
+    {
+      "id": 287034,
+      "t": "Like A Plank",
+      "g": 23
+    },
+    {
+      "id": 287035,
+      "t": "Down The Drain",
+      "g": 23
+    },
+    {
+      "id": 287036,
+      "t": "New Orleans",
+      "g": 23
+    },
+    {
+      "id": 287037,
+      "t": "The More The Merrier",
+      "g": 23
+    },
+    {
+      "id": 287038,
+      "t": "Whip It Up",
+      "g": 23,
+      "tip": "Pura sorte (players citam ~1 em 72 mil). Um player levou 25 h manuais; macro de Deal + fast forward ajuda."
+    },
+    {
+      "id": 287039,
+      "t": "Counting Cards",
+      "g": 23,
+      "tip": "Royal Flush = A, K, Q, J e 10 do **mesmo naipe**. Pura sorte: macro de Deal + fast forward e paciência (semanas pra alguns)."
+    },
+    {
+      "id": 287040,
+      "t": "Some Change",
+      "g": 24
+    },
+    {
+      "id": 287041,
+      "t": "Dizzy",
+      "g": 24
+    },
+    {
+      "id": 287042,
+      "t": "You Spin Me Right Round Baby",
+      "g": 24
+    },
+    {
+      "id": 287043,
+      "t": "Who Wants To Be A Millionaire",
+      "g": 24
+    },
+    {
+      "id": 287044,
+      "t": "Jackpot!",
+      "g": 24
+    },
+    {
+      "id": 287045,
+      "t": "I See Red",
+      "g": 25
+    },
+    {
+      "id": 287046,
+      "t": "Fifty-Fifty",
+      "g": 25
+    },
+    {
+      "id": 287047,
+      "t": "Are You Even Trying",
+      "g": 25
+    },
+    {
+      "id": 287048,
+      "t": "Odd Fellow",
+      "g": 25
+    },
+    {
+      "id": 287049,
+      "t": "Ebb And Flow",
+      "g": 25
+    },
+    {
+      "id": 287050,
+      "t": "Excel Sheet",
+      "g": 25
+    },
+    {
+      "id": 287051,
+      "t": "Eggy",
+      "g": 25
+    },
+    {
+      "id": 287052,
+      "t": "Spread Your Chances",
+      "g": 25,
+      "tip": "Ficha na linha entre números (ex.: 18 e 21), encostada na borda direita."
+    },
+    {
+      "id": 287053,
+      "t": "Tetris",
+      "g": 25,
+      "tip": "Ficha na borda direita da mesa, ao lado do número (não entre as linhas)."
+    },
+    {
+      "id": 287054,
+      "t": "Square Up",
+      "g": 25
+    },
+    {
+      "id": 287055,
+      "t": "Split The Bill",
+      "g": 25,
+      "tip": "Ficha na linha entre dois números, ex.: 20 e 23."
+    },
+    {
+      "id": 287056,
+      "t": "Going Down",
+      "g": 25,
+      "tip": "Players juram que o 23 sai mais."
+    },
+    {
+      "id": 287057,
+      "t": "Lucky Strike",
+      "g": 25,
+      "tip": "Pura sorte; não confie em macro AFK."
+    },
+    {
+      "id": 287058,
+      "t": "Play That Funky Music",
+      "g": 26
+    },
+    {
+      "id": 287059,
+      "t": "Wooow! Grape!",
+      "g": 26,
+      "tip": "**Bug conhecido**: costuma desbloquear sozinho durante o **minigame de dança** (Life's a Beach, encontros, clubes). Vários players resetaram e pegaram de novo nas máquinas."
+    },
+    {
+      "id": 287060,
+      "t": "Preferably Upside Down",
+      "g": 26,
+      "tip": "**Bug conhecido**: costuma desbloquear sozinho durante o **minigame de dança** (Life's a Beach, encontros, clubes). Vários players resetaram e pegaram de novo nas máquinas."
+    },
+    {
+      "id": 287061,
+      "t": "Jingle Bells",
+      "g": 26,
+      "tip": "**Bug conhecido**: costuma desbloquear sozinho durante o **minigame de dança** (Life's a Beach, encontros, clubes). Vários players resetaram e pegaram de novo nas máquinas."
+    },
+    {
+      "id": 287062,
+      "t": "If I Was A Rich Man",
+      "g": 26
+    },
+    {
+      "id": 287063,
+      "t": "Spitting Bars",
+      "g": 26,
+      "tip": "Chance de ~0,028% (1 em 35 mil). Peso no Triângulo + fast forward, mas o CJ morre de fome em ~3h."
+    },
+    {
+      "id": 287064,
+      "t": "Casino Classic",
+      "g": 27
+    },
+    {
+      "id": 287065,
+      "t": "Double Down",
+      "g": 27
+    },
+    {
+      "id": 287066,
+      "t": "Shortcut",
+      "g": 27
+    },
+    {
+      "id": 287067,
+      "t": "Spliced",
+      "g": 27,
+      "tip": "Pra dividir, as 2 primeiras cartas precisam ser iguais."
+    },
+    {
+      "id": 287068,
+      "t": "Exodia",
+      "g": 27
+    },
+    {
+      "id": 287069,
+      "t": "Eiffel 65",
+      "g": 28
+    },
+    {
+      "id": 287070,
+      "t": "Communism",
+      "g": 28
+    },
+    {
+      "id": 287071,
+      "t": "Lightning Speed",
+      "g": 28
+    },
+    {
+      "id": 287072,
+      "t": "Diverse Horse",
+      "g": 28
+    },
+    {
+      "id": 287073,
+      "t": "Horseshoe",
+      "g": 28
+    },
+    {
+      "id": 552541,
+      "t": "Mothership",
+      "tip": "Só em 'Are You Going to San Fierro?' e 'Riot'. Precisa estar com a pintura original; se não desbloquear, entre em casa e abra/feche a garagem.",
+      "g": 29
+    },
+    {
+      "id": 552542,
+      "t": "S.W.A.T.",
+      "tip": "Se fez o jogo base completo você já deve ter um na garagem da casa do Johnson.",
+      "g": 29
+    },
+    {
+      "id": 551663,
+      "t": "Alpha",
+      "tip": "Corrida San Fierro Fastlane: guarde e deixe o timer acabar.",
+      "g": 30
+    },
+    {
+      "id": 551664,
+      "t": "Banshee",
+      "g": 30
+    },
+    {
+      "id": 551665,
+      "t": "Buffalo",
+      "g": 30
+    },
+    {
+      "id": 551666,
+      "t": "Bullet",
+      "g": 30
+    },
+    {
+      "id": 551667,
+      "t": "Cheetah",
+      "g": 30
+    },
+    {
+      "id": 551668,
+      "t": "Comet",
+      "g": 30
+    },
+    {
+      "id": 551669,
+      "t": "Euros",
+      "g": 30
+    },
+    {
+      "id": 551670,
+      "t": "Infernus",
+      "g": 30
+    },
+    {
+      "id": 551671,
+      "t": "Phoenix",
+      "tip": "Corrida de SF: guarde o Phoenix numa garagem de SF e depois leve.",
+      "g": 30
+    },
+    {
+      "id": 551672,
+      "t": "Super GT",
+      "g": 30
+    },
+    {
+      "id": 551673,
+      "t": "Turismo",
+      "g": 30
+    },
+    {
+      "id": 551674,
+      "t": "Windsor",
+      "tip": "Use o carro de 'A Home in the Hills'.",
+      "g": 30
+    },
+    {
+      "id": 551675,
+      "t": "ZR-350",
+      "g": 30
+    },
+    {
+      "id": 551676,
+      "t": "Huntley",
+      "g": 31
+    },
+    {
+      "id": 551677,
+      "t": "Landstalker",
+      "g": 31
+    },
+    {
+      "id": 551678,
+      "t": "Mesa",
+      "g": 31
+    },
+    {
+      "id": 551679,
+      "t": "Patriot",
+      "tip": "Easter Basin, à esquerda após o checkpoint.",
+      "g": 31
+    },
+    {
+      "id": 551680,
+      "t": "Rancher",
+      "g": 31
+    },
+    {
+      "id": 551681,
+      "t": "Sadler",
+      "g": 31
+    },
+    {
+      "id": 551682,
+      "t": "Sadler (Junk)",
+      "tip": "Atrás do posto em Montgomery ou em Hampton Barns.",
+      "g": 31
+    },
+    {
+      "id": 551683,
+      "t": "Sandking",
+      "g": 31
+    },
+    {
+      "id": 551839,
+      "t": "Bloodring Banger",
+      "g": 29
+    },
+    {
+      "id": 551840,
+      "t": "Hotknife",
+      "tip": "Aparece raramente nos níveis 1 e 2 do Vigilante.",
+      "g": 29
+    },
+    {
+      "id": 551841,
+      "t": "Hotring Racer",
+      "g": 29
+    },
+    {
+      "id": 551842,
+      "t": "Kart",
+      "tip": "Sob a ponte entre a casa do Johnson e o 8-Track.",
+      "g": 29
+    },
+    {
+      "id": 551843,
+      "t": "Vortex",
+      "g": 29
+    },
+    {
+      "id": 551354,
+      "t": "Blista Compact",
+      "g": 32
+    },
+    {
+      "id": 551355,
+      "t": "Bravura",
+      "tip": "Às vezes nasce no estacionamento do hospital de SF.",
+      "g": 32
+    },
+    {
+      "id": 551356,
+      "t": "Buccaneer",
+      "g": 32
+    },
+    {
+      "id": 551357,
+      "t": "Cadrona",
+      "g": 32
+    },
+    {
+      "id": 551358,
+      "t": "Clover",
+      "g": 32
+    },
+    {
+      "id": 551359,
+      "t": "Club",
+      "tip": "Entrar e sair do Four Dragons em LV fez spawnar. Também dá pra comprar na lista de exportação.",
+      "g": 32
+    },
+    {
+      "id": 551360,
+      "t": "Esperanto",
+      "g": 32
+    },
+    {
+      "id": 551361,
+      "t": "Feltzer",
+      "g": 32
+    },
+    {
+      "id": 551362,
+      "t": "Fortune",
+      "g": 32
+    },
+    {
+      "id": 551363,
+      "t": "Hermes",
+      "g": 32
+    },
+    {
+      "id": 551364,
+      "t": "Hustler",
+      "g": 32
+    },
+    {
+      "id": 551365,
+      "t": "Majestic",
+      "tip": "Estacionamento sob o viaduto Mulholland (Green Sabre).",
+      "g": 32
+    },
+    {
+      "id": 551366,
+      "t": "Manana",
+      "g": 32
+    },
+    {
+      "id": 551367,
+      "t": "Picador",
+      "g": 32
+    },
+    {
+      "id": 551368,
+      "t": "Previon",
+      "tip": "Faça a missão de manobrista: às vezes aparece.",
+      "g": 32
+    },
+    {
+      "id": 551369,
+      "t": "Sabre",
+      "g": 32
+    },
+    {
+      "id": 551370,
+      "t": "Stallion",
+      "g": 32
+    },
+    {
+      "id": 551371,
+      "t": "Tampa",
+      "g": 32
+    },
+    {
+      "id": 551372,
+      "t": "Virgo",
+      "g": 32
+    },
+    {
+      "id": 551684,
+      "t": "Elegy",
+      "g": 33
+    },
+    {
+      "id": 551685,
+      "t": "Flash",
+      "g": 33
+    },
+    {
+      "id": 551686,
+      "t": "Jester",
+      "g": 33
+    },
+    {
+      "id": 551687,
+      "t": "Stratum",
+      "g": 33
+    },
+    {
+      "id": 551688,
+      "t": "Sultan",
+      "g": 33
+    },
+    {
+      "id": 551689,
+      "t": "Uranus",
+      "g": 33
+    },
+    {
+      "id": 550971,
+      "t": "Ambulance",
+      "g": 34
+    },
+    {
+      "id": 550972,
+      "t": "Barracks",
+      "tip": "Easter Basin, cuidado com as 5 estrelas.",
+      "g": 34
+    },
+    {
+      "id": 550973,
+      "t": "Enforcer",
+      "g": 34
+    },
+    {
+      "id": 550974,
+      "t": "FBI Rancher",
+      "g": 34
+    },
+    {
+      "id": 550975,
+      "t": "Fire Truck",
+      "g": 34
+    },
+    {
+      "id": 550976,
+      "t": "Fire Truck (Ladder)",
+      "tip": "Nasce na rua ao sul da Garagem de Doherty; vá e volte até trocar pelo de escada.",
+      "g": 34
+    },
+    {
+      "id": 550977,
+      "t": "Police (Los Santos)",
+      "g": 34
+    },
+    {
+      "id": 550978,
+      "t": "Police (Las Venturas)",
+      "g": 34
+    },
+    {
+      "id": 550979,
+      "t": "Police (San Fierro)",
+      "g": 34
+    },
+    {
+      "id": 550980,
+      "t": "Ranger",
+      "g": 34
+    },
+    {
+      "id": 550981,
+      "t": "Rhino",
+      "g": 34
+    },
+    {
+      "id": 551329,
+      "t": "Baggage",
+      "g": 35
+    },
+    {
+      "id": 551330,
+      "t": "Bus",
+      "g": 35
+    },
+    {
+      "id": 551331,
+      "t": "Cabbie",
+      "g": 35
+    },
+    {
+      "id": 551332,
+      "t": "Caddy",
+      "g": 35
+    },
+    {
+      "id": 551333,
+      "t": "Cement Truck",
+      "g": 35
+    },
+    {
+      "id": 551334,
+      "t": "Coach",
+      "g": 35
+    },
+    {
+      "id": 551335,
+      "t": "DFT-30",
+      "g": 35
+    },
+    {
+      "id": 551336,
+      "t": "Dozer",
+      "g": 35
+    },
+    {
+      "id": 551337,
+      "t": "Flatbed",
+      "g": 35
+    },
+    {
+      "id": 551338,
+      "t": "Forklift",
+      "tip": "Perto do hangar de Easter Basin.",
+      "g": 35
+    },
+    {
+      "id": 551339,
+      "t": "Linerunner",
+      "g": 35
+    },
+    {
+      "id": 551340,
+      "t": "Mower",
+      "g": 35
+    },
+    {
+      "id": 553304,
+      "t": "Mule",
+      "g": 35
+    },
+    {
+      "id": 551341,
+      "t": "Packer",
+      "tip": "Empurre a traseira correndo e entre na diagonal.",
+      "g": 35
+    },
+    {
+      "id": 551342,
+      "t": "Roadtrain",
+      "g": 35
+    },
+    {
+      "id": 551343,
+      "t": "Securicar",
+      "g": 35
+    },
+    {
+      "id": 551344,
+      "t": "Stretch",
+      "g": 35
+    },
+    {
+      "id": 551345,
+      "t": "Sweeper",
+      "g": 35
+    },
+    {
+      "id": 551346,
+      "t": "Tanker",
+      "g": 35
+    },
+    {
+      "id": 551347,
+      "t": "Taxi",
+      "g": 35
+    },
+    {
+      "id": 551348,
+      "t": "Tow Truck",
+      "g": 35
+    },
+    {
+      "id": 551349,
+      "t": "Tractor",
+      "g": 35
+    },
+    {
+      "id": 551350,
+      "t": "Trashmaster",
+      "g": 35
+    },
+    {
+      "id": 551351,
+      "t": "Tug",
+      "g": 35
+    },
+    {
+      "id": 551352,
+      "t": "Utility Van",
+      "g": 35
+    },
+    {
+      "id": 551353,
+      "t": "Yankee",
+      "g": 35
+    },
+    {
+      "id": 551272,
+      "t": "Admiral",
+      "g": 36
+    },
+    {
+      "id": 551273,
+      "t": "Elegant",
+      "g": 36
+    },
+    {
+      "id": 551274,
+      "t": "Emperor",
+      "g": 36
+    },
+    {
+      "id": 551275,
+      "t": "Glendale",
+      "g": 36
+    },
+    {
+      "id": 551276,
+      "t": "Glendale (Junk)",
+      "g": 36
+    },
+    {
+      "id": 551277,
+      "t": "Greenwood",
+      "g": 36
+    },
+    {
+      "id": 551278,
+      "t": "Intruder",
+      "tip": "Motel em forma de C no sudeste de Flint County.",
+      "g": 36
+    },
+    {
+      "id": 551279,
+      "t": "Merit",
+      "g": 36
+    },
+    {
+      "id": 551280,
+      "t": "Nebula",
+      "tip": "Perto do clube do Jizzy.",
+      "g": 36
+    },
+    {
+      "id": 551281,
+      "t": "Oceanic",
+      "tip": "Com Vagos ativos, circule o 8-Track em East Beach.",
+      "g": 36
+    },
+    {
+      "id": 551282,
+      "t": "Perennial",
+      "tip": "Olhe a rua em frente à garagem.",
+      "g": 36
+    },
+    {
+      "id": 551283,
+      "t": "Premier",
+      "g": 36
+    },
+    {
+      "id": 551284,
+      "t": "Primo",
+      "g": 36
+    },
+    {
+      "id": 551285,
+      "t": "Regina",
+      "tip": "Angel Pine.",
+      "g": 36
+    },
+    {
+      "id": 551286,
+      "t": "Romero",
+      "g": 36
+    },
+    {
+      "id": 551287,
+      "t": "Sentinel",
+      "g": 36
+    },
+    {
+      "id": 551288,
+      "t": "Solair",
+      "g": 36
+    },
+    {
+      "id": 551289,
+      "t": "Stafford",
+      "g": 36
+    },
+    {
+      "id": 551290,
+      "t": "Sunrise",
+      "g": 36
+    },
+    {
+      "id": 551291,
+      "t": "Vincent",
+      "g": 36
+    },
+    {
+      "id": 551292,
+      "t": "Washington",
+      "g": 36
+    },
+    {
+      "id": 551293,
+      "t": "Willard",
+      "g": 36
+    },
+    {
+      "id": 553308,
+      "t": "Coastguard",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553309,
+      "t": "Dinghy",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553310,
+      "t": "Jetmax",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553311,
+      "t": "Launch",
+      "map": 1,
+      "tip": "Pegue na base militar de SF e salve em Tierra Robada, perto da água. Vá devagar pros barcos da polícia não surgirem na frente.",
+      "g": 37
+    },
+    {
+      "id": 553312,
+      "t": "Marquis",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553313,
+      "t": "Predator",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553314,
+      "t": "Reefer",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553315,
+      "t": "Speeder",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553316,
+      "t": "Squalo",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 553317,
+      "t": "Tropic",
+      "map": 1,
+      "g": 37
+    },
+    {
+      "id": 551304,
+      "t": "Bandito",
+      "g": 38
+    },
+    {
+      "id": 551305,
+      "t": "BF Injection",
+      "g": 38
+    },
+    {
+      "id": 551306,
+      "t": "Dune",
+      "g": 38
+    },
+    {
+      "id": 551307,
+      "t": "Monster",
+      "g": 38
+    },
+    {
+      "id": 551308,
+      "t": "Monster (Yellow Checkered)",
+      "tip": "Estacionamento do LS Forum, depois do 8-Track.",
+      "g": 38
+    },
+    {
+      "id": 551309,
+      "t": "Monster (White Checkered)",
+      "g": 38
+    },
+    {
+      "id": 551310,
+      "t": "Quad",
+      "g": 38
+    },
+    {
+      "id": 551295,
+      "t": "Beagle",
+      "g": 39
+    },
+    {
+      "id": 551296,
+      "t": "Cropduster",
+      "g": 39
+    },
+    {
+      "id": 551297,
+      "t": "Dodo",
+      "g": 39
+    },
+    {
+      "id": 551298,
+      "t": "Hydra",
+      "tip": "Corrida Military Service, ou o Hydra fixo do aeródromo depois de Vertical Bird.",
+      "g": 39
+    },
+    {
+      "id": 551299,
+      "t": "Nevada",
+      "tip": "Posicione na diagonal e empurre a pé.",
+      "g": 39
+    },
+    {
+      "id": 551300,
+      "t": "Rustler",
+      "g": 39
+    },
+    {
+      "id": 551301,
+      "t": "Shamal",
+      "g": 39
+    },
+    {
+      "id": 551302,
+      "t": "Skimmer",
+      "tip": "O patch de 60 FPS pode impedir a decolagem.",
+      "g": 39
+    },
+    {
+      "id": 551303,
+      "t": "Stuntplane",
+      "tip": "Corrida Barnstorming e voe com o avião até o hangar.",
+      "g": 39
+    },
+    {
+      "id": 551821,
+      "t": "Benson",
+      "g": 40
+    },
+    {
+      "id": 551822,
+      "t": "Berkley's RC Van",
+      "g": 40
+    },
+    {
+      "id": 551823,
+      "t": "Bobcat",
+      "g": 40
+    },
+    {
+      "id": 551824,
+      "t": "Boxville",
+      "g": 40
+    },
+    {
+      "id": 551825,
+      "t": "Boxville (Burglary)",
+      "g": 40
+    },
+    {
+      "id": 551826,
+      "t": "Burrito",
+      "g": 40
+    },
+    {
+      "id": 551827,
+      "t": "Camper",
+      "g": 40
+    },
+    {
+      "id": 551829,
+      "t": "Journey",
+      "g": 40
+    },
+    {
+      "id": 551830,
+      "t": "Moonbeam",
+      "g": 40
+    },
+    {
+      "id": 551831,
+      "t": "Mr. Whoopee",
+      "tip": "Entre em Las Payasadas pelo oeste.",
+      "g": 40
+    },
+    {
+      "id": 551832,
+      "t": "Newsvan",
+      "g": 40
+    },
+    {
+      "id": 551833,
+      "t": "Pony",
+      "g": 40
+    },
+    {
+      "id": 551834,
+      "t": "Rumpo",
+      "tip": "Na Hunter Quarry.",
+      "g": 40
+    },
+    {
+      "id": 551836,
+      "t": "Walton",
+      "g": 40
+    },
+    {
+      "id": 551835,
+      "t": "Yosemite",
+      "g": 40
+    },
+    {
+      "id": 551837,
+      "t": "Combine Harvester",
+      "tip": "Se travado com o motorista, atire na cabeça.",
+      "g": 39
+    },
+    {
+      "id": 551838,
+      "t": "Dumper",
+      "tip": "Aparece fixo na pedreira de LV depois do ativo.",
+      "g": 39
+    },
+    {
+      "id": 551828,
+      "t": "Hotdog",
+      "g": 39
+    },
+    {
+      "id": 553297,
+      "t": "Articulated Trailer",
+      "g": 39
+    },
+    {
+      "id": 553298,
+      "t": "Articulated Trailer (Hopper)",
+      "tip": "Perto do guindaste de contêiner em Easter Basin.",
+      "g": 39
+    },
+    {
+      "id": 553299,
+      "t": "Articulated Trailer (Short)",
+      "g": 39
+    },
+    {
+      "id": 553300,
+      "t": "Baggage Box",
+      "g": 39
+    },
+    {
+      "id": 553301,
+      "t": "Baggage Box (Open)",
+      "g": 39
+    },
+    {
+      "id": 553302,
+      "t": "Farm Plow",
+      "tip": "Leve um trator à fazenda a noroeste do Cluckin' Bell de Tierra Robada e desengate antes.",
+      "g": 39
+    },
+    {
+      "id": 551820,
+      "t": "Petrol Tanker",
+      "g": 39
+    },
+    {
+      "id": 553303,
+      "t": "Tug Stairs",
+      "tip": "Use os trilhos do trem e vá devagar.",
+      "g": 39
+    },
+    {
+      "id": 550968,
+      "t": "Bike",
+      "g": 41
+    },
+    {
+      "id": 550969,
+      "t": "BMX",
+      "tip": "Tem uma BMX no Burger Shot mais ao norte de LV.",
+      "g": 41
+    },
+    {
+      "id": 550970,
+      "t": "Mountain Bike",
+      "g": 41
+    },
+    {
+      "id": 551321,
+      "t": "Blade",
+      "g": 42
+    },
+    {
+      "id": 551322,
+      "t": "Broadway",
+      "g": 42
+    },
+    {
+      "id": 551323,
+      "t": "Remington",
+      "g": 42
+    },
+    {
+      "id": 551324,
+      "t": "Savanna",
+      "g": 42
+    },
+    {
+      "id": 551325,
+      "t": "Slamvan",
+      "g": 42
+    },
+    {
+      "id": 551326,
+      "t": "Tahoma",
+      "tip": "Pegue antes de dominar todos os territórios dos Ballas.",
+      "g": 42
+    },
+    {
+      "id": 551327,
+      "t": "Tornado",
+      "tip": "Nasce em território de gangue rival; reinicie o Vigilante até o alvo ser um Tornado.",
+      "g": 42
+    },
+    {
+      "id": 551328,
+      "t": "Voodoo",
+      "g": 42
+    },
+    {
+      "id": 551311,
+      "t": "BF-400",
+      "g": 43
+    },
+    {
+      "id": 551312,
+      "t": "Faggio",
+      "g": 43
+    },
+    {
+      "id": 551313,
+      "t": "FCR-900",
+      "g": 43
+    },
+    {
+      "id": 551314,
+      "t": "Freeway",
+      "g": 43
+    },
+    {
+      "id": 551315,
+      "t": "HPV-1000",
+      "g": 43
+    },
+    {
+      "id": 551316,
+      "t": "NRG-500",
+      "g": 43
+    },
+    {
+      "id": 551317,
+      "t": "PCJ-600",
+      "g": 43
+    },
+    {
+      "id": 551318,
+      "t": "Pizzaboy",
+      "tip": "Estacionamento ao sudeste do hangar do AC Tower ou Ocean Docks.",
+      "g": 43
+    },
+    {
+      "id": 551319,
+      "t": "Sanchez",
+      "g": 43
+    },
+    {
+      "id": 551320,
+      "t": "Wayfarer",
+      "g": 43
+    },
+    {
+      "id": 553288,
+      "t": "Cargobob",
+      "map": 1,
+      "g": 44
+    },
+    {
+      "id": 553289,
+      "t": "Hunter",
+      "map": 1,
+      "tip": "Comece Heli Hell no aeroporto de LV e voe com o Hunter até o Emerald Isle. Gire pro sudeste se não desbloquear.",
+      "g": 44
+    },
+    {
+      "id": 553290,
+      "t": "Leviathan",
+      "map": 1,
+      "tip": "Hunter e Leviathan não aparecem juntos: chegue pela base pelo leste pra Leviathan.",
+      "g": 44
+    },
+    {
+      "id": 553291,
+      "t": "Maverick",
+      "map": 1,
+      "g": 44
+    },
+    {
+      "id": 553292,
+      "t": "News Chopper",
+      "map": 1,
+      "tip": "Pegue o helicóptero da corrida Whirly Bird de LV e pouse na parte reta do triângulo sob as antenas.",
+      "g": 44
+    },
+    {
+      "id": 553293,
+      "t": "Police Maverick",
+      "map": 1,
+      "tip": "Se não desbloquear, gire com L2/R2.",
+      "g": 44
+    },
+    {
+      "id": 553294,
+      "t": "Raindance",
+      "map": 1,
+      "g": 44
+    },
+    {
+      "id": 553295,
+      "t": "Sea Sparrow",
+      "map": 1,
+      "tip": "Pouse bem em cima do paraquedas, no 2º degrau da Gant Bridge.",
+      "g": 44
+    },
+    {
+      "id": 553296,
+      "t": "Sparrow",
+      "map": 1,
+      "tip": "Flutue sobre a ponta do prato e, se não desbloquear, pause e despause.",
+      "g": 44
+    },
+    {
+      "id": 551294,
+      "t": "AT-400",
+      "map": 1,
+      "tip": "Não precisa guardar: só entrar nele em Verdant Meadows (pouse perto e entre).",
+      "g": 44
+    }
+  ]
+}

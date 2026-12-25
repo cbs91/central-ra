@@ -1,0 +1,1582 @@
+Grand Theft Auto: Vice City Stories - comentarios do RetroAchievements - jogo 2762
+
+======================================================================
+Oh Mary, Quite Contrary (5 pts) - id 336202
+Finish Conduct Unbecoming
+0 comentario(s)
+
+
+======================================================================
+A Brother in Arms (10 pts) - id 336203
+Finish Marked Men
+0 comentario(s)
+
+
+======================================================================
+Loud and Clear, Boss (10 pts) - id 336204
+Finish Got Protection?
+0 comentario(s)
+
+
+======================================================================
+I'm your gang boss now, Honey (10 pts) - id 336205
+Finish To Victor, the Spoils
+0 comentario(s)
+
+
+======================================================================
+How was I to Know Better? (5 pts) - id 336206
+Finish Robbing the Cradle
+1 comentario(s)
+
+- (2026-07-23) meoooow escribire Ñ para identificar que hay españoles aca
+
+======================================================================
+Lance T. Vance, T For Trust (5 pts) - id 336207
+Finish The Audition
+0 comentario(s)
+
+
+======================================================================
+The Manila Billa (10 pts) - id 336208
+Finish Blitzkrieg
+0 comentario(s)
+
+
+======================================================================
+You Stupid Gorilla (3 pts) - id 336209
+Finish Turn on, Tune in, Bug out
+0 comentario(s)
+
+
+======================================================================
+You passed stupid and kept on going (10 pts) - id 336210
+Finish Where it Hurts Most
+0 comentario(s)
+
+
+======================================================================
+Family Is What Matters (10 pts) - id 336211
+Finish Light My Pyre
+1 comentario(s)
+
+- (2026-09-20) i won , but at what cost ...
+
+======================================================================
+I Love You Man, Like a Son, or a Dog (10 pts) - id 336212
+Finish Havana Good Time
+0 comentario(s)
+
+
+======================================================================
+What's Popping, Partner? (10 pts) - id 336213
+Finish The Bum Deal
+0 comentario(s)
+
+
+======================================================================
+Too Much Love in the Air (10 pts) - id 336214
+Finish Kill Phil: Part 2
+1 comentario(s)
+
+- (2025-11-19) If someone is having trouble with the time, once you arrive in the stadium there is a bike. Just use it and drive by the hitmen.
+
+======================================================================
+Once You've Been With Reni, Nothing Compares (5 pts) - id 336215
+Finish In the Air Tonight
+0 comentario(s)
+
+
+======================================================================
+Gracias, Señor! (10 pts) - id 336216
+Finish High Wire
+0 comentario(s)
+
+
+======================================================================
+You're Done, You're Obsolete (5 pts) - id 336217
+Finish Burning Bridges
+0 comentario(s)
+
+
+======================================================================
+Si, Si...No problem (10 pts) - id 336218
+Finish Farewell To Arms
+0 comentario(s)
+
+
+======================================================================
+That's Why I Killed My Brother (10 pts) - id 336219
+Finish Domo Arigato Domestoboto
+1 comentario(s)
+
+- (2025-05-14) If you're using the VCS WidescreenFixes plugin for ThirteenAG's forked version of PCSX2, make sure that the modern controls setting is disabled (set it to 0) before starting this mission. The Domestobot seems to be treated as a "vehicle" by the game. The modern controls weren't designed with this mission in mind, so accelerating with R2 and braking with L2 will also rapidly switch between the Domestobot's attachments; this makes the mission (almost?) impossible to complete. IIRC, this issue also exists with the PPSSPP version of the plugin.
+
+The rest of the game was perfectly playable with the modern controls, so you only need to disable it here (and possibly during the boating section of the Beach Patrol side mission, where R2 was accidentally mapped to throw the lifebuoys in addition to accelerating, but I was still able to complete 10 consecutive levels once I realized what was happening)
+
+======================================================================
+I'm Doing It for Me! (25 pts) - id 336220
+Finish Last Stand
+0 comentario(s)
+
+
+======================================================================
+AssHole in One (3 pts) - id 336278
+Finish Home's on the Range in one shot
+0 comentario(s)
+
+
+======================================================================
+Joe le Taxi (10 pts) - id 336221
+Get the Taxi Jump skill (50 Taxi fares or $5000 as a taxi driver)
+3 comentario(s)
+
+- (2026-09-21) Got it after 30 trips in a row
+- (2026-09-21) I recommend doing this on the first island, while the second island is still locked (I think it's faster that way). Otherwise, you will have longer trips.
+- (2026-09-24) I think it's a fun cheevo. Wish I had taken a look sooner, though. My Big Man Vince will have to get back to his humble beginnings now :(
+
+======================================================================
+Police and Thieves in the Street (Oh Yeah) (10 pts) - id 336222
+Complete Vigilante Level 15
+3 comentario(s)
+
+- (2025-12-25) Any advice for this? Cause of the condition to do it at the beginning of the game as a soldier Im failing constantly. I get stars for killing criminals and the stars wont go away and I get busted.
+- (2025-12-25) Ironic that I did it after asking for advice. Whenever I got stars, I drove to the nearest Pay 'n Spray and quickly grabbed a car on the street and got rid of them. But be careful to park your police vehicle not too far away, since you just got 30 sec to get back to it.
+- (2026-11-08) Do yourselves a favor and don’t attempt this right after starting the game; level 11–15 are insanely, unbelievably difficult without good equipment or the appropriate vehicles.
+
+======================================================================
+Fighting the Nation Without Their Guns and Ammunition (10 pts) - id 337481
+Complete 5 Vigilante missions without firing a single bullet
+9 comentario(s)
+
+- (2023-07-20) Any tips on completing this
+- (2023-07-20) I'd say use the Rhino or the Hunter helicopter, I don't think firing them count as Bullets
+- (2023-07-20) Completed it but thx for the tip, it will help people in future
+- (2023-09-03) it says "without firing a single bullet"
+there's nothing saying you can't use bombs, molotovs or rocket launchers :P
+and yes I unlocked by using molotovs
+- (2023-09-04) Ayy you guys are smart
+- (2024-04-09) You can shoot at the criminals' cars, just not the criminals themselves, run over them instead, that's how I got it.
+- (2025-06-21) i did it with grenades.
+- (2025-10-02) A tip for this is to make sure your 1 star wanted levels vanish before continuing with the killing, this way you avoid letting it increase beyond that, making this much easier
+- (2025-10-29) This achievement is poorly worded, this must be done in a row not simply 5 vigilante missions total.
+
+======================================================================
+Hot Child in Vice City (10 pts) - id 336223
+Complete Firefighter Level 15
+2 comentario(s)
+
+- (2023-08-13) You can complete this very quickly by starting Firefighter, getting out of the vehicle, going into the interior (for example Ammu-Nation) will extinguish the fire, so just go back outside and get into the truck (new level will start) - and repeat, EASY
+- (2025-10-27) I thought the above tip would also be good for making a lot of money easy, but unfortunately it's capped at $260 per level...
+
+======================================================================
+You Say It's Urgent, so Urgent! (10 pts) - id 336224
+Complete Paramedic Level 15
+8 comentario(s)
+
+- (2023-08-13) To pick up a patient without taking up a seat, wait for them to start getting in from the back side, then get out and get back in the Ambulance (they should get out before you're back in.). Do this multiple times to pick up every patient in a level in one trip.
+- (2024-05-15) Thank you so much for that tip! I can't believe I've been playing these games for 25 years and didn't know this. I wonder if it works in any of the other 3D era games? Would be amazing.
+- (2024-05-15) No they don't, if i remember correctly, the mission instantly fails if you exit the vehicle
+- (2024-05-15) Ah, that's too bad. Any good speed tips for the vigilante missions by chance? I usually use a hunter in the other games but wondering if there's some insane trick like this.
+- (2025-07-29) @qoznyyy your trick is a lifesaver. My game is bugged, every time I finished level 9 I always get "Mission failed, patient died". With this trick the patients didn't even entered the vehicle and I completed the cheevo. Thanks man.
+- (2025-08-27) @CurseKakashi Mine's glitched so the third person in level four doesn't provide extra time.
+- (2026-11-03) Getting out of the vehicle and back in doesn't work. The patient just gets back in
+- (2026-11-26) Thank you, @qoznyyy, for sharing the glitch. Worked like a charm!
+
+For those having trouble with it, here's the video I used as a guide on how to perform it: https://youtu.be/Im1qEp65Vjw
+
+======================================================================
+Baby Hold On to Me (10 pts) - id 336227
+Complete Air Ambulance Level 15
+1 comentario(s)
+
+- (2025-09-18) I recommend saving after getting the level 10 checkpoint, my game froze completing level 14
+
+======================================================================
+We Didn't Start the Fire (5 pts) - id 336228
+Complete Fire Copter level 5
+0 comentario(s)
+
+
+======================================================================
+Fun Is in the Air (5 pts) - id 336229
+Complete Vice Sights level 5
+0 comentario(s)
+
+
+======================================================================
+Vice City! Vice Beaches! (10 pts) - id 336225
+Complete Beach Patrol Level 15
+1 comentario(s)
+
+- (2025-10-17) I feel like there should also be an achievement for the version of this that has the player ramming bikers. Kinda odd that we have to play 10 levels of each of the other 2 versions, but may not even find out about the biker version.
+
+======================================================================
+I'll Be Ready, Never You Fear (5 pts) - id 336226
+Complete 10 consecutive levels of Beach Patrol - Lifeguard
+0 comentario(s)
+
+
+======================================================================
+Cause I'm Always Ready (10 pts) - id 336281
+Complete 10 consecutive levels of Beach Patrol - Paramedic
+1 comentario(s)
+
+- (2026-10-14) Why are there so many people lying in pools of blood on the beach? And how does CPR help them when they're bleeding out? There's a bigger psycho than me in this city.
+
+======================================================================
+You Give Guns a Bad Name (5 pts) - id 336230
+Complete Phil's Shooting Range
+1 comentario(s)
+
+- (2026-11-19) If you're having trouble aiming because of the game's high sensitivity and no ingame option to adjust it, you can turn down "Analog Sensitivity" in PCSX2 controller settings to about 50%. That helped me a lot.
+
+======================================================================
+Oh, You're a Loaded Gun (10 pts) - id 336282
+Get a score of 3000 in Phil's Shooting Range Round 1
+1 comentario(s)
+
+- (2026-11-19) If you're having trouble aiming because of the game's high sensitivity and no ingame option to adjust it, you can turn down "Analog Sensitivity" in PCSX2 controller settings to about 50%. That helped me a lot.
+
+======================================================================
+Oh, There's Nowhere to Run (10 pts) - id 336283
+Get a score of 3000 in Phil's Shooting Range Round 2
+6 comentario(s)
+
+- (2023-08-15) getting a perfect score on round 2 was some bs I'm glad it's over with now
+- (2025-01-24) This one was brutal, honestly. Asking for PS on this one is overkill it feels like, at least for me, since i'm kinda meh in aiming with controller.
+
+However, the answer was setting up stick sensitivity way down (like 50%) and simply learning the whole pattern of targets. Took lots of tries, but got it.
+
+PCSX2 also supports binding analog to a mouse movement, which makes challenge trivial (If you're good with mouse), checked it after getting with contoller - it really is.
+- (2026-05-07) Mouse Input somehow didn't do it for me, had to use the sensitivity of the sticks to 55%, so much better. I used GTASeriesVideos Guide for the pattern and it was easy from there.
+- (2026-09-14) i FUCKING HATE perfection
+- (2026-09-18) This one was the hardest to get for me personally. What made it easier is to set the sensitivity to 75%. Also pre-aiming targets before they appear.
+- (2026-10-03) Can confirm the solution from @Karoll made it infinitely easier for me, it's worth a shot if you haven't already.
+
+======================================================================
+No One Can Save Them (10 pts) - id 336284
+Get a score of 2800 or more in Phil's Shooting Range Round 3
+2 comentario(s)
+
+- (2023-08-15) nerfed to 2800 by request because of the spread
+- (2023-08-16) For me this was the easiest one as every try I had on this one was just 3000
+
+======================================================================
+The Damage Is Done (10 pts) - id 336285
+Get a score of 2500 or more in Phil's Shooting Range Round 4
+0 comentario(s)
+
+
+======================================================================
+Shot Through the Heart and You're to Blame (10 pts) - id 336286
+Get a score of 3000 in Phil's Shooting Range Round 5
+0 comentario(s)
+
+
+======================================================================
+Hello, You Fool, I'll Crush You (5 pts) - id 336251
+Complete Crash! and Rush!
+0 comentario(s)
+
+
+======================================================================
+C'Mon Join the Joyride (5 pts) - id 336324
+Cause $3000 worth of damage during Crash!
+6 comentario(s)
+
+- (2023-08-17) i can barely get past 1k without my bus exploding .the guy in that video is flinging those cars around like nothing while I'M the guy getting flinged around when i try lol
+- (2025-10-21) Just like with the other destruction mission, get the cops to chase you before starting. I got a 3 star wanted level and that made things goe relatively smoothly. There were still some failed attempts due to the bus exploding, but it didn't take long
+- (2025-12-09) when i hit a car and the bus decide to fly makes me mad 
+anyway it's great idea to have 3 stars while doing this mission because the bus is so weak and police gonna help you farm more 
+i got it first try when i know this trick before i had really hard time trying to get it
+- (2026-08-11) Just confirming what others said, getting 3 (or even 4) stars helps tremendously. I went north to downtown then starting driving towards the port area. Had it done by the time I reached the port.
+- (2026-09-30) i just got lucky and got it on my first attempt
+- (2026-11-06) Getting 3 stars helped a lot, first try with it where as I was struggling before. The bus caught on fire as I got to the $3,000 mark lol but the cheevo still popped up, had to retry the mission for passing it though
+
+======================================================================
+Be a Joyrider (5 pts) - id 336325
+Cause $3000 worth of damage during Rush!
+6 comentario(s)
+
+- (2024-05-29) This one was tough, at least for me.
+Albeit most of the work is done by you, it still requires a bit of luck for good traffic. (bikes and "easy-to-flip" vehicles)
+Here's a couple of cars that i found to be pretty easy to flip: 
+- Stallion
+- Idaho
+- Taxi 
+- Police Cruiser
+- Cuban Hermes
+- (2024-08-31) Tbh, just get 3 stars and hop in. Simple as that.
+- (2025-09-03) @Tizaa That worked perfectly.
+- (2026-09-10) 3 Star method didn't work for me the police keap blowing up my vehicle and poping my tires. I jumped on a bike before starting the mission to get it spawned into memory just the video does.
+- (2026-09-30) i just got on second attempt by just being lucky there is a traffic i guess
+- (2026-11-06) I tried to get 3 stars but accidentally ended up with 4 stars and got my tires popped, still made it though, the police definitely helps.
+
+======================================================================
+Beat Them (3 pts) - id 336231
+Unlock the Hired Muscle outfit
+0 comentario(s)
+
+
+======================================================================
+Shady Business (3 pts) - id 336232
+Unlock the Repo-Man outfit
+0 comentario(s)
+
+
+======================================================================
+Pimp My Vic (3 pts) - id 336233
+Unlock the Leisure outfit
+0 comentario(s)
+
+
+======================================================================
+Running Wild (3 pts) - id 336234
+Unlock the Tracksuit outfit
+0 comentario(s)
+
+
+======================================================================
+So Many Pockets (3 pts) - id 336235
+Unlock the Smuggler outfit
+2 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+- (2025-06-15) why are this and hood outfit missable?
+
+======================================================================
+Going Dark (3 pts) - id 336236
+Unlock the Hood outfit
+1 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+
+======================================================================
+We Built This City (25 pts) - id 336237
+Own all 30 empire sites
+2 comentario(s)
+
+- (2026-02-20) You can't get this until Hostile Takeover, as there will be one empire site that is unobtainable until then.
+- (2026-11-21) If you want to get it done fast:
+
+Fire immunity from Firefighter missions + Farm Molotovs from Red Balloons at your hideout 
+
+As soon as empire site takeover begins, spam molotovs all over and you clear the enemies within less than 30 secs or so. Once you go inside, spam molotovs all over again. You dont even need to go upstairs in most cases as the fire destroys everything in the building within seconds. 
+
+Cleared all sites in no time this way
+
+======================================================================
+Ultimate Badass (5 pts) - id 336238
+Complete 15 jobs on the Protection Racket business
+0 comentario(s)
+
+
+======================================================================
+Crim Reaper (5 pts) - id 336239
+Complete 15 jobs on the Loan Shark business
+0 comentario(s)
+
+
+======================================================================
+Mack Daddy (5 pts) - id 336240
+Complete 15 jobs on the Prostitution business
+0 comentario(s)
+
+
+======================================================================
+Smack Daddy (5 pts) - id 336241
+Complete 6 jobs on the Drugs business
+0 comentario(s)
+
+
+======================================================================
+Pirate Captain (5 pts) - id 336242
+Complete 6 jobs on the Smuggling business
+1 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+
+======================================================================
+Heist Meister (5 pts) - id 336243
+Complete 6 jobs on the Robbery business
+1 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+
+======================================================================
+And Through It All They Offer Me Protection (10 pts) - id 336287
+Complete 30 jobs on the Protection Racket business
+2 comentario(s)
+
+- (2025-01-11) Do I just keep doing the jobs after I reached 15/15 to unlock this or how does this work? Same question for drugs and robbery, as the counter stops at 6/6.
+- (2025-01-25) Late, but for future: Yes, you just continue doing those types of work afterwards. To see how much you've completed you can check stats.
+
+======================================================================
+Chicks for Free (10 pts) - id 336288
+Complete 30 jobs on the Loan Shark business
+0 comentario(s)
+
+
+======================================================================
+You Do Have to Wear That Dress Tonight (10 pts) - id 336289
+Complete 30 jobs on the Prostitution business
+1 comentario(s)
+
+- (2026-06-15) Lame achievement, 15 is enough man.
+
+======================================================================
+I Wanna Be Sedated (10 pts) - id 336290
+Complete 15 jobs on the Drugs business
+0 comentario(s)
+
+
+======================================================================
+Smooth Operator (10 pts) - id 336291
+Complete 15 jobs on the Smuggling business
+9 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+- (2025-09-28) Repeatedly driving down to the pier, competing with other boats for the crates, avoiding other boats shooting at you, and getting to the pay'n'spray with a four star wanted level gets very old very quickly.
+- (2026-01-27) Again.. why... such an unnecessary waste of time
+- (2026-02-19) Anything beyond 6 jobs is indeed unnecessary. This was a pain.
+- (2026-02-19) For anyone looking for a way to cheese it, I found the easiest job to be Under the Gun. Show up to the choppers with the M249, use the first dropped crates as bait for the two competing boats, shred em (be careful not to shoot your boat), and then proceed as normal. Either I was extremely lucky or this job never puts 4 stars or rival gang boats onto you after collecting all crates.
+- (2026-09-12) I thought @olhomy might have been on to something about destroying the two boats and collecting all the crates to prevent getting any wanted stars but on my last attempt before getting this I did that and still got it so I must of just been lucky still probably the best way to do this achievement.
+- (2026-09-29) i like how the decent achievements got removed but these ones somehow stayed despite actually being unwelcome concepts lule
+- (2026-11-06) The most effective way to complete the 15 Smuggling jobs is set a Smuggling Empire business near Viceport, that area where Colonel Cortez's yacht is located in GTA: Vice City (1986). Once you leave the jetty near Viceport, you can quickly drive back to your business, making the jobs much easier and faster to complete.
+- (2026-11-24) Seems the difficulty really ramps up if you try and do all 15 at the same buisness.  Maybe I just got lucky, but it seemed the difficulty reset when I started a new smuggling buisness and did jobs there. So id recommend doing 6 at one buisness, starting a new one and doing 6, then 1 last time.
+
+======================================================================
+Big Money Make a Million Dreams (10 pts) - id 336292
+Complete 15 jobs on the Robbery business
+11 comentario(s)
+
+- (2023-09-16) If you go to the 2nd island after you unlock the Empire missions and before finishing From Zero to Hero, try not to mess around with the Smuggling and Robbery businesses, as you might not be able to unlock them
+- (2024-08-29) Can someone please explain why these are missible?
+- (2024-09-12) Pelo motivo que o @lordpsico escreveu acima. Mexendo nos impérios da 2° ilha antes de "from zero to hero" você pode não conseguir adquirir eles mais.
+- (2025-06-07) Worst GTA side missions ever, good thing you can cheese this by doing the same boat mission after level 6.
+- (2025-08-17) These missions really suck, drive bys are so OP in this game that you can get obliterated in seconds. This achievement is 2+ hours of work for no reward, given in-game rewards stop at level 6
+- (2026-01-25) What's the point of making one play past level 6? There's no more rewards or surprises left with these missions afterwards. This adds nothing of value to the set, a cheevo literally just designed to waste your time
+- (2026-08-26) My god, this absolutely sucked. Feels really RNG heavy, especially with the enemies and the cops gunning at you like there's no tomorrow. Easily the worst of the business related achievements, bar none.
+- (2026-09-12) The most efficient way of doing this for me was set up robbery business directly right to the bridge that leads to leaf link golf course this gives you the quickest access to a pier. I'd then start a robbery mission looking out for 'The briefcase carrier' (Boat) mission and if your lucky you'll get one that spawn's directly at leaf links letting you to finish the mission relatively quickly however you could get one that spawn's at the lighthouse south of the map if that happens I'd just cancel with R3 and restart. Obviously, you need to get lucky with the rotation but still the quickest way I think.
+- (2026-10-01) i would probably just skip this and the smuggling one cause they'll likely be removed eventually, the respect maxes at 6 jobs, doing more than double that for no reward is eh
+- (2026-11-21) I don't know exactly how it works but i think i found a cheesy strat to do the 15 missions "kinda easily".
+First, u need to finish the 6 first missions to "unlock" all types of this Robbery mission.
+Now go to your business and save your game there.
+Reload your game just after and launch the next mission.
+This mission gonna have a big chance to setup a stationnary vehicule (car or Money Truck) or a boat mission BUT with no cops in the beginning or during the mission and with no one shooting your car !!!! (or boat :p)
+After complete the mission, repeat the process : Save/Reload/Launch
+If you got a bad RNG and a bad mission just reload your save and launch another mission.
+You can easily do your 9 others missions like that to get the achievements (sure it's still bad and grindy but now it's kinda easy ^^)
+And another tip, go to the ammunation store and buy a M4 with some ammo for the stationnary vehicle, aim the car at a good distance to not trigger the "escape" and shoot until u can steal the money Truck or kill the driver (but not too much or u gonna blow the vehicule..)
+Just in case, i setup my Robbery business just behind the Malibu Club but i don't think it's have an impact on this Strat.
+Good luck guys ! <3
+- (2026-11-24) Just save after each mission and reset if you get anything other than the boat courier as thats the easiest one, also make sure you have infinite swim stamina. Gonna have a bad time going after that money truck.
+
+======================================================================
+Bicycle Race (10 pts) - id 336247
+Beat every 'BMX Time Trials' course
+1 comentario(s)
+
+- (2026-09-27) refreshing after those checkpoint challenges
+
+======================================================================
+All I Wanna Do Is (5 pts) - id 336351
+Get a new best time on BMX Time Trials Course 1 of 1 min 10 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+Bicycle, Bicycle, Bicycle (5 pts) - id 336352
+Get a new best time on BMX Time Trials Course 2 of 1 min 15 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+I Want to Ride My Bicycle, Bicycle, Bicycle (5 pts) - id 336353
+Get a new best time on BMX Time Trials Course 3 of 1 min 10 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+I Want to Ride My Bicycle (5 pts) - id 336354
+Get a new best time on BMX Time Trials Course 4 of 1 min 20 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+I Want to Ride My Bike (5 pts) - id 336355
+Get a new best time on BMX Time Trials Course 5 of 1 min 30 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+I Want to Ride It Where I Like (5 pts) - id 336356
+Get a new best time on BMX Time Trials Course 6 of 1 min 25 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+Bicycle Race, Bicycle Race, Bicycle Race (5 pts) - id 336357
+Get a new best time on BMX Time Trials Course 7 of 1 min 20 secs or less using a BMX.
+0 comentario(s)
+
+
+======================================================================
+(I Want A) Bicycle Race (5 pts) - id 336358
+Get a new best time on BMX Time Trials Course 8 of 2 mins 10 secs or less using a BMX.
+1 comentario(s)
+
+- (2026-10-30) Was stuck on this for a while, turns out you can accelerate faster if you keep tapping X instead of holding it, somehow I still beat all the previous courses without that.
+
+======================================================================
+Defying the Laws of Gravity (10 pts) - id 336248
+Beat every 'Sanchez Time Trials' course
+0 comentario(s)
+
+
+======================================================================
+She's Got a Chain That It Seems to Me (5 pts) - id 336339
+Get a new best time on Sanchez Time Trials Course 1 of 1 min 35 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Reminds Me of Childhood Memories (5 pts) - id 336340
+Get a new best time on Sanchez Time Trials Course 2 of 1 min 25 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Where Everything Was as Fresh as the Bright Blue Sky (5 pts) - id 336341
+Get a new best time on Sanchez Time Trials Course 3 of 1 min 45 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Now and Then When I See Her Seat (5 pts) - id 336342
+Get a new best time on Sanchez Time Trials Course 4 of 1 min 5 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+She Takes Me Away to That Special Place (5 pts) - id 336343
+Get a new best time on Sanchez Time Trials Course 5 of 1 min 20 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+And if I Ride Too Long, I'd Probably Break Down and Cry (5 pts) - id 336344
+Get a new best time on Sanchez Time Trials Course 6 of 1 min 55 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Where Do We Go? (5 pts) - id 336345
+Get a new best time on Sanchez Time Trials Course 7 of 1 min 55 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Oh, Where Do We Go Now? (5 pts) - id 336346
+Get a new best time on Sanchez Time Trials Course 8 of 1 min 55 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Oh, Where Do We Go? (5 pts) - id 336347
+Get a new best time on Sanchez Time Trials Course 9 of 1 min 50 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Now, Now, Now, Now, Now, Now, Now (5 pts) - id 336348
+Get a new best time on Sanchez Time Trials Course 10 of 2 mins 40 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Sweet Bike o' Mine (5 pts) - id 336349
+Get a new best time on Sanchez Time Trials Course 11 of 2 mins 40 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+Sweet Dirty Bike (5 pts) - id 336350
+Get a new best time on Sanchez Time Trials Course 12 of 2 mins 35 secs or less using a Sanchez.
+0 comentario(s)
+
+
+======================================================================
+I'm a Racing Quad Passing By (5 pts) - id 336249
+Beat every 'Quad Time Trials' course
+0 comentario(s)
+
+
+======================================================================
+Revvin' up Your Engine (5 pts) - id 336359
+Get a new best time on Quad Time Trials Course 1 of 1 min 5 secs or less using a Quad.
+0 comentario(s)
+
+
+======================================================================
+Listen to Her Howlin' Roar (5 pts) - id 336360
+Get a new best time on Quad Time Trials Course 2 of 1 min 2 secs or less using a Quad.
+12 comentario(s)
+
+- (2023-08-17) eternal torment
+- (2024-05-25) i swear this game achievements are really gonna wake you up at night
+- (2025-08-10) Every achievement in this set is designed to make me despise the game
+- (2026-01-09) These quadbike achievements make me wanna eat a grenade.
+- (2026-01-23) Love it when the quad just loses all steering power because its front wheels happen to lift off the ground by like an inch
+- (2026-08-21) i went from 2mil to 4mil from empires while doing this time trial. this is torture
+- (2026-09-28) the controls def suck but it was not that bad , just know when to break and when to turn
+- (2026-10-31) this is so bad
+- (2026-10-31) ok does anyone have a video for this, the media one is gone it seems. I genuinely can't do this shit, I got the cheevos for Sanchez and BMX but fuck the quad man
+- (2026-11-14) OMG i finally got it
+- (2026-11-19) Take shortcuts through the grass instead of using the outer dirt paths in corners. It might look faster because your exit speed is higher, but going straight through the grass saves more time
+- (2026-11-25) Just keep trying til the RNG of the shitty quad mechanics in this game dont fuck you. Super lame.
+
+======================================================================
+Metal Under Tension (5 pts) - id 336361
+Get a new best time on Quad Time Trials Course 3 of 1 min 5 secs or less using a Quad.
+1 comentario(s)
+
+- (2026-09-28) using the level design to speed up the quad is Genius
+
+======================================================================
+Beggin' You to Touch and Go (5 pts) - id 336362
+Get a new best time on Quad Time Trials Course 4 of 1 min 10 secs or less using a Quad.
+2 comentario(s)
+
+- (2026-09-25) Man, that was HARD!
+- (2026-11-14) that was hard, it helped me to avoid the ramp near the end of the lap and take the checkpoint from the side
+
+======================================================================
+Way Down in Kokomo (10 pts) - id 336246
+Complete all 8 courses for Watersports.
+5 comentario(s)
+
+- (2025-08-07) You can finish this easily by playing in first person camera.
+- (2025-10-23) These courses can get very frustrating when suddenly the waves start getting big and they screw over your handling. Very fun when that happens at the final lap. Otherwise they're fun. A trick I used to make the waves stop when they got big was to fail the course on purpose repeatedly by going away from the course areas or leaving the vehicle and waiting (fast forward saved a lot of time). It seems to me that restarting these courses makes the game change the climate faster
+- (2026-06-24) You Have to Bypass The Ramps to Beat This Time
+- (2026-09-29) those waves were a special addition , kinda liked it even tho it messes your handling anyway thank god those time trials are over
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+Aruba, Jamaica, Ooh, I Wanna Take You (5 pts) - id 336363
+Get a new best time on Watersports Course 1 of 1 min 55 secs or less using a Jet Ski.
+6 comentario(s)
+
+- (2023-07-20) target time typo?
+- (2023-07-21) was using the BMX times for the description. Luckly the logic was set on the Watersports times. Fixed now for all 8 courses
+- (2023-07-29) f that shit man these waves
+- (2024-12-29) glad to see that im not the only one turning off the music for these cheevos
+- (2026-09-18) Do these ones during clear weather with no waves. Avoid braking (only use handbrake) and using ramps (go around them).
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+Bermuda, Bahama, Come On Pretty Mama (5 pts) - id 336364
+Get a new best time on Watersports Course 2 of 2 mins 35 secs or less using a Jet Ski.
+3 comentario(s)
+
+- (2025-05-11) This was looking pretty impossible, at least on controller. I was getting seemingly perfect runs with consistency, but my end time was always 2:38-2:40.
+
+It went better for me when I actually started using handbrake turns. I got a time of 2:30.
+
+Any time you spend making a tight turn is time that Vic is not leaning forward, thus you lose speed. Even though the turns are small, using the handbrake turns will allow Vic to gain speed for longer.
+- (2025-10-01) @GiraffeCubed I had no idea you could lean forward on a jet-ski like you can a motorcycle. Thank you for informing me.
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+Key Largo, Montego (5 pts) - id 336365
+Get a new best time on Watersports Course 3 of 2 mins 35 secs or less using a Jet Ski.
+2 comentario(s)
+
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+- (2026-11-02) this one was easier than the previous 2 since the checkpoints aren't right after a ramp, makes it easier to skip the ramps without risking hitting the sides of the ramp or missing them.
+
+======================================================================
+Baby, Why Don't We Go? (5 pts) - id 336366
+Get a new best time on Watersports Course 4 of 2 mins 10 secs or less using a Jet Ski.
+1 comentario(s)
+
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+Ooh, I Wanna Take You Down to Kokomo (5 pts) - id 336367
+Get a new best time on Watersports Course 5 of 3 mins or less using a Jet Ski.
+1 comentario(s)
+
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+We'll Get There Fast (5 pts) - id 336368
+Get a new best time on Watersports Course 6 of 5 mins 10 secs or less using a Jet Ski.
+1 comentario(s)
+
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+And Then We'll Take It Slow (5 pts) - id 336369
+Get a new best time on Watersports Course 7 of 4 mins or less using a Jet Ski.
+1 comentario(s)
+
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+
+======================================================================
+That's Where We Wanna Go (5 pts) - id 336370
+Get a new best time on Watersports Course 8 of 5 mins or less using a Jet Ski.
+7 comentario(s)
+
+- (2026-02-20) Throughout my time on this set, I kept thinking that it was difficult but not as painful as GTA3. Well, here is the achievement that finally tipped the scale. This has been the biggest pain in this set. Maybe I'm missing something, but this took me over 1.5 hours to hit 5 min.
+- (2026-09-27) The most annoying thing about the water trials is that just when you're on track for a good time, those damn waves inevitably start up on the second or third lap.
+It’s definitely worth more than 5 points, but okay, I beat it anyway, even though it took over an hour.
+
+Also, I used D-pad. I think it's easier to control the jet ski that way by spamming D-pad Up to gain speed.
+- (2026-10-05) This is way easier than a lot of people think, I got in the top leaderboards for most of these
+
+Just avoid all of the ramps, you need to kind of swerve underneath the checkpoint, although most of them you can just go at the side of the ramp and still get the checkpoint
+- (2026-10-13) Is there any trick to this one? I got the rest without too many issues (when there were no waves anyway) but I'm 15 seconds off on this one.
+- (2026-10-16) As far as I can see I'm doing everything the same as in the video, same camera angle, holding up, just getting waaay longer lap times, wondering if it's some sort of emulation issue
+- (2026-10-16) 0 issues with other courses, this one was way harder. The game seems to be slowing down the jet ski once you get into the canals so make sure to keep spamming up on the d-pad and also try to make as few turns as possible. Position the jet ski quickly after taking a turn as just keep spamming up
+- (2026-10-19) Well it turns out that this is simply a fair bit more difficult than the other jet ski achievements. Keeping as straight as possible when you can and making more efficient turns helped shave off 15 seconds in the end.
+
+======================================================================
+We Gonna Rock Down to Electric Avenue (25 pts) - id 336245
+Complete all Turismo races
+1 comentario(s)
+
+- (2025-12-30) completed all turismo races under the times set by the individual race achievements, but since one of them was completed in 3rd place due to a crash near the end, this didn't pop - make sure you actually win all of them, not just 'complete' them
+
+======================================================================
+Here She Comes, Full Blast and Top Down (5 pts) - id 336315
+Get a new best time on Turismo - Escobar Run-Way of 2 mins 25 secs
+10 comentario(s)
+
+- (2025-02-27) Why on the video the road is totally empty of cars, but when i try this its totally full cars?
+- (2025-03-14) I've never been so stuck and frustrated by an achievement so theoretically easy. Fuck this traffic.
+- (2026-09-27) @polysank I think this is kinda bug in the PSP version of the game. I experienced the same thing when I was playing through the PSP version. It might happen when you're close to 100% completion or after a lot of in-game days have passed. Anyway, I'm not sure, but I encountered that exact bug myself on the PSP version.
+- (2026-09-27) When I started compiling a Civil Assets vehicles list, after dropping off 7 cars and hopping onto a passing PCJ-600, most of the traffic disappeared. This might be useful to someone. But I personally completed this race on the first try without using a glitch.
+- (2026-10-03) tricks that makes races easier
+
+part 1: best bike
+- pick any bike race
+- go to the starting point but don't start it yet
+- kill one of the competitors then take their bike before the mission fails
+- now you have a special bike that makes tight turns easier
+
+part 2: head start
+- pick any race
+- go to the starting point but don't start it yet
+- park your vehicle where the first checkpoint will be
+- stand by the side of your vehicle (if it's a car then leave the door open or punch it till it falls off)
+- shoot any competitor's bike, this will instantly start the race
+- drive
+
+part 3: no traffic
+- find and deliver a few vehicles to the import and export
+- at some point you'll notice traffic will stop spawning
+- go for most or even all the races when that happen
+
+part 1 only works for bikes, if it's a car then the mission fails before you get the chance to get in it
+
+part 3 only works if you haven't completed the import and export list
+- (2026-10-04) i will say i'm not a fan of putting arbitrary times on top of already beating these races, it really does come of as needless padding, especially considering these times are pretty much impossible if it decides to rain or you get unlucky with traffic
+- (2026-10-24) @VanderWhy, Thank you for your tip.
+- (2026-10-29) I just started the races and I hate this so much, I really disagree with the timed achievements, I'm here to beat the game not become a speedrunner. Also fuck the traffic in this game
+- (2026-10-30) oh my god finally, I was playing other side missions (mostly bunch of BMX time trials) that I suddenly realized there's no traffic so I started the race and finally beat it, It seems like if you just keep playing for a while without reloading your save the traffic can be glitched or something.
+- (2026-11-29) @TonyFLP You're welcome :)
+
+======================================================================
+Hot Shoe, Burnin' Down the Avenue (5 pts) - id 336316
+Get a new best time on Turismo - Downtown Showdown of 2 mins 20 secs
+0 comentario(s)
+
+
+======================================================================
+Model Citizen Zero Discipline (5 pts) - id 336317
+Get a new best time on Turismo - Port Sports of 1 min 50 secs
+0 comentario(s)
+
+
+======================================================================
+Ain't Nothin' Like It, Her Shiny Machine (5 pts) - id 336318
+Get a new best time on Turismo - Rum & Salsa Sting of 1 min 45 secs
+0 comentario(s)
+
+
+======================================================================
+Got the Feel for the Wheel (5 pts) - id 336319
+Get a new best time on Turismo - Cuban Wheels of 1 min 30 secs
+0 comentario(s)
+
+
+======================================================================
+She's Blinding, I'm Flying (5 pts) - id 336320
+Get a new best time on Turismo - Fools Rush of 1 min 50 secs
+0 comentario(s)
+
+
+======================================================================
+Right Behind the Rear-View Mirror Now (5 pts) - id 336321
+Get a new best time on Turismo - High Stakes Highway of 1 min 50 secs
+0 comentario(s)
+
+
+======================================================================
+Got the Feeling, Power Steering (5 pts) - id 336322
+Get a new best time on Turismo - Asphalt Assault of 2 mins 10 secs
+14 comentario(s)
+
+- (2023-07-30) It is impossible to win this race in less than 2:10. I do not know how you managed it, but in each of my attempts I have a lot of cars (i mean A LOT), so I just can't use shortcuts. All I had to do was maneuver between the cars. If you telling me how turn off traffic in the race i'd appreciate it.
+- (2023-07-30) I DID IT! I started pimping in Little Havana and noticed that after a few rounds of job, the traffic started to disappear. I quit my job, and there were still a couple of cars in traffic. So I decided to try this race again. THANK GOD, THE TRAFFIC NEVER APPEARED AND I DID IT ON THE SECOND ATTEMPT. If someone has the same difficulties, then you should try my method, maybe it will work for you.
+- (2023-09-04) I can understand your pain, I finally did it as well
+- (2024-05-11) You can lower traffic spawns by doing the Civil Assets list after unlocking the eastern island. Just deliver cars until traffic almost seems nonexistent and bang out the races and time trials where traffic is an issue. I recommend making a save before starting the Civil Assets list just in case so you can lowers spawns whenever you need.
+- (2024-09-10) Esse é muito imprensado. 5 segundos a mais facilitaria um pouco. Não há espaço para errar
+- (2024-09-23) So what kind of "achievement" is that where you're just forced to use a game bug to despawn the traffic in order to clear the race in 2:10. So you literally have to cheat to beat it. Just amazing design. I thought achievement means beating the difficult part as intended, in this case WITH traffic as it was intended for bike races. Even the audacity to post a walkthrough video WITH despawned traffic. Pathetic :D
+- (2024-09-23) btw just beat it with 2:03, with traffic on, had an absolutely luckiest run of my life. So at least I can feel good about myself that I didn't need to use a bug to beat it.
+- (2025-10-17) Pathetic Achievement to be honest and not showing the techniques on how to lower the traffic fuck the cars that spawn in yous ways
+- (2025-10-20) This one got a little obnoxious. When I finally got it after many hours I managed 2:06, so I'd say the time itself isn't the problem if everything goes right. The problem is that too much shit can go wrong depending on your RNG with the cars spawning, and if you try to play it safe to account for that then the alloted time is just gonna be ridiculous. In the end this simply makes an ok race into a very annoying grind. At least the Playground on the Town achievement was skill based, as tough as it was. Here I didn't find it as satisfying as I knew the only thing stopping me from winning much sooner was lack of luck, even if I also had to race well.
+- (2026-02-17) Yeah, out of all the races, this one was the biggest pain.
+- (2026-05-09) I had 3 cars ready to deliver if I didn't rawdog it, kept pushing, I had a suboptimal run, WITH traffic, but was still somehow good enough to go under 2:10. This is actually a tough achievement, a test of some luck but actual skill check.
+
+Wow, I also did it rather fast to my shock. Didn't take too long...wild.
+- (2026-06-03) After 3 hours of attempts, it's very difficult because of all the traffic on the track. Unlike other races that are totally clear, my best time so far is 2:14, which is really frustrating.
+- (2026-06-12) Finally did it! After 100+ attempts and biting my controller more than a few times, I hit 2:08. The secret is to take advantage of light traffic. When there aren't many cars on the road, that's the best time to go full throttle.
+- (2026-09-25) were too lazy to remove the traffic  ... RNG my beloved ...
+
+======================================================================
+Pistons Popping, Ain't No Stopping Now (5 pts) - id 336323
+Get a new best time on Turismo - Supercharged Circuit of 2 mins 20 secs
+1 comentario(s)
+
+- (2026-09-25) i just love car races they got no rng traffics + no fragile control + and just damn easy to drive
+
+======================================================================
+Pretty in Pink (25 pts) - id 336252
+Complete every checkpoint side mission
+3 comentario(s)
+
+- (2023-07-15) Mashin' Up The Mall
+Harbor Hover Race
+Haiti Hover Race
+Crims on Wings
+Playground on the Town
+Playground on the Point
+Playground on the Park
+Playground on the Dock
+Land Sea and Air Ace
+Skywolf
+Hyman Memorial O.D.T.
+Caddy Daddy
+- (2026-09-11) Check your stats to see what your missing
+- (2026-10-30) Why does the progression pop-up show up for this achievement everytime you start any kind of mission?
+
+======================================================================
+Riding in a Material Way (5 pts) - id 336326
+Get a new best time of 2 mins 30 secs or less in Mashin' Up The Mall
+14 comentario(s)
+
+- (2023-09-02) I am so stupid I didn't read that you have to do stoppie on the blue orbs and wheelie on the green one however you can go in the red one any way you want to don't make my mistake, I wasted an hour
+- (2025-02-21) This achievement may be the worst in the entire set. Beat the actual mission time in 2 tries. Spend the next 4 hours, not beating the achievement time. Just awful.
+- (2025-08-21) 2:30 is an insane time to ask for on this. 3 mins would be much more acceptable
+- (2025-10-20) I expected this to be hell, but it was actually quite fun. Unlike the races you don't really have to be too concerned with RNG, it's mostly just learning how to do it well (and this was no Kickstart, where learning to do it well was infuriating to me). Took me some attempts, but it was done in less than an hour once I got a solid run where I didn't screw up. Barely had to "mash" X (by mashing I mean using turbo in my case) to go faster, I only did that when climbing to the upper level and one more time in the run. Finished with only 2 seconds to spare, but there was definitely a lot of room for improvement. I'd say the alloted time here is fine
+- (2025-12-18) Doable, but man, I had to have spent 3 hours on this with wheelies that required me to break almost completely and attempts that included me falling through the map with 4 seconds left by clipping into the stairs. 
+
+Path I followed was first 6 coronas counterclockwise, up the stairs, around the perimeter and using the video's pathing for the middle, back down the escalator, zig zag the food court coronas, finish off by going left and around. If someone want's to tell me I was gimping myself via pathing, you are free to.
+- (2026-05-10) Holy shit, I did it...I did the worst achievement in the set for measly 5 points...
+- (2026-05-15) Lordpsycho does it again. WAY too strict!
+- (2026-09-06) Listen up: If you still having trouble or just want to see a possible best path how to do it without spending too much time on trial an' error, then watch my video here:       https://www.youtube.com/watch?v=S_xb7KLjGJU
+- (2026-09-07) Thanks for AFFENGURKENJEANS for the tips & guide.
+I'm finish this achievement in just 1 hour, even that still need learn & try
+- (2026-09-26) those blue ones were pain in the ass , they just decide when its time to freakin work
+- (2026-09-27) Some of the toughest 5 points of my life
+- (2026-09-28) Este logro es una locura
+- (2026-10-04) i think any time under 3 minutes would be more reasonable cause of how jank the physics are but still no where near as bad as some of the horrendous stuff the gta 3 set has you doing
+- (2026-10-07) Was not that hard to do just use AFFENGURKENJEANS video to learn the way.
+
+======================================================================
+Don't Rock the Boat Baby (5 pts) - id 336327
+Get a new best time of 1 min 30 secs or less in Haiti Hover Race
+6 comentario(s)
+
+- (2023-12-17) This is the worst controlled vehicle in video game history. My god.
+- (2025-02-27) When you think the Quad control is bad..... wait for this race
+- (2025-10-20) The video makes it look easy, but I don't understand how I'm supposed to turn with this thing with such precision. The slightest taps are enough for the game to think I want to do a complete spin 10 times
+- (2025-10-20) Got it. It's far from the hardest thing ever, but the combination of awful controls, random traffic and tight time limit is really something
+- (2026-09-11) I'll never complain about the quad bike again.
+- (2026-11-08) what are you guys on, the quad is worse. At least the time limit on this is not that strict, it's pretty close to the 1:45 of the game so it's realistic, first pass I got 1:31 then struggled like 5 times until I beat it, but it's way better than the quad which I'm still stuck on
+
+======================================================================
+Don't Tip the Boat Over (5 pts) - id 336328
+Get a new best time of 3 mins or less in Harbor Hover Race
+1 comentario(s)
+
+- (2025-10-20) This one has a decent time at least and there is way less traffic to worry about. It was fun despite the shitty controls
+
+======================================================================
+Fly, Vincent, Fly (10 pts) - id 336329
+Get a new best time of 3 mins 30 secs or less in Crims on Wings using the Biplane
+0 comentario(s)
+
+
+======================================================================
+From the Ocean to the Sky! (5 pts) - id 336330
+Get a new best time of 2 mins 10 secs or less in Crims on Water Wings using the Skimmer
+0 comentario(s)
+
+
+======================================================================
+Hungry Like the Wolf (10 pts) - id 336331
+Get a new best time of 2 mins 10 secs or less in Skywolf using the Hunter
+4 comentario(s)
+
+- (2023-08-15) Added +10 secs
+- (2023-09-02) Finally I did it even after being nerfed this was a challenge and the fact I was doing this with on screen touch controls
+- (2025-10-24) A fun activity to end this journey. I was having trouble even reaching the nerfed time, but when I finally got it I ended up beating the previous time by two seconds
+- (2026-11-10) The hunter is so bad to control, I'm struggling to even beat the game's required time, let alone this cheevo. Not looking forward to this grind
+
+======================================================================
+Earth, Water & Wind (10 pts) - id 336336
+Get a new best time of 4 mins or less in Land Sea and Air Ace
+10 comentario(s)
+
+- (2024-09-07) Eu não imaginei que ficaria 1 hora presa nisso. Que avião lento!
+- (2024-09-24) Holy... Ok, there's a fine line between a challenging achievement and a downright speedrun WR attempt. Absolutely unnecessary achievement which at least doesn't belong in the core set IMO.
+- (2025-05-17) Tried so hard that got rank 1 without knowing
+- (2026-02-02) Super unfair and this one wasn’t necessary but you gotta teleport on the jet ski to save the 5 plus seconds
+- (2026-02-08) This is the worst achievement of this set for me, i don't like to compete for a time that is almost a world record timer
+
+Some tips:
+
+Try to waste minimal time when entering vehicles(Best if you enter the jet ski at 0:40 to 0:45, and the helicopter at 2:30 to 2:35)
+
+Save as much time as possible on the jet ski session, since the helicopter is very slow and is the worst part for the run
+
+
+Mashing the  up button or leaning slightly foward with the joystick will make both the jet ski and bike go faster(I know it's obvious but i didn't knew about this on my first playthrough)
+
+Good luck because this achievement sucks ass.
+- (2026-04-09) Thanks Yancu1234 I used your time stamps for each checkpoint and managed to do it second attempt :)
+- (2026-09-13) it's a tough one
+- (2026-09-25) all you gotta do is skip the boat animation by riding on it on sand , and that's it , easier than i  thought
+- (2026-10-05) brotherman the wr is 3:54 like what?????
+- (2026-10-05) kinda baffling how this one got through
+
+======================================================================
+And the Master of The Motorverse (10 pts) - id 336337
+Get a new best time of 4 mins 30 secs or less in Hyman Memorial O.D.T.
+3 comentario(s)
+
+- (2023-09-05) I did it at 4:18
+- (2026-09-24) this  damn traffic..
+- (2026-11-10) barely got 4:28, lots of luck needed on the bike part with the traffic, if you fall even once you lose so much time
+
+======================================================================
+Caddy Shaky (5 pts) - id 336338
+Get a new best time of 5 mins or less in Caddy Daddy
+1 comentario(s)
+
+- (2026-10-20) https://youtu.be/cVyOSHC7qtI
+
+======================================================================
+Up on the Roof (10 pts) - id 336332
+Get a new best time of 1 min or less in [Playground on the Town]
+20 comentario(s)
+
+- (2023-07-26) Practice makes perfect
+- (2023-08-10) This one was tough lol
+- (2024-05-10) Grab a unique PCJ from the Turismo races, by killing one of the racers. The bikes have unique handling allowing you to make tighter turns which should make the roof top sections a bit easier to hit. GL...
+- (2024-08-17) Essa foi difícil
+- (2024-09-28) Make it 1:05, my bike only makes that weird slide handling in 1 direction unlike yours
+- (2025-01-25) +1 to making it 1:05
+- (2025-03-13) @koreanj97 You must do it with the pcj that is starting the mission so yea..
+- (2025-08-11) These are beyond miserable
+- (2025-08-11) @AngelComrade44 My bad I assumed people would know this trick. You can park the unique PCJ where the mission starting PCJ sits. Hop off and get back on to start the mission with the unique PCJ.  Every mission, that starts by entering a vehicle, has a trigger box around it. As long as you park the SAME type of vehicle within the trigger box you can start the mission. This trick works on all GTA games on PS2.
+- (2025-09-13) *starts raining so you have to reload*
+- (2025-10-07) The absolute best I could manage here with the standard PCJ was 1:05, I'm in favor of increasing the time limit for this too. I did the other 3 with the standard bike (they were very tight, this one seems impossible), but I'm leaving this one for later to try with the Turismo PCJ as koreanj97 suggested.
+- (2025-10-15) @koreanj97 Thank you koreanj97, the Turismo PCJ made this way more doable and allowed me to do this in 59 seconds. You are the best!
+
+lordpsycho, if you're reading this know that your name befits you, you're a true psychopath! Even with the Turismo PCJ this was still just way too tight. I don't think I'd have managed this if my mind wasn't in the best state it's been in months. I fully believe you made a subset disguised as a core set. BUT I'll admit I am having fun with all the wacky shit you're making me do, so thank you a lot you psycho!
+- (2026-01-12) Did it with the regular PCJ but I can't say I had fun at all.
+- (2026-02-08) Same as @SunshineNine. Is there any significance to getting it at 1:00 or under? or just for pain?
+- (2026-09-30) @olhomy
+pain, just like ALL speedrun related achievements in this game
+the 100% completion progress only requires that you finish the course before the time runs out
+
+@koreanj97
+thx very much, that bike saved me a lot of time doing all the 180º this course has
+- (2026-10-05) yeah a lot of these speedrun achievements being on par with world record times is pretty dumb
+the wr is 58 seconds lmao
+- (2026-10-12) Finally got this after 3 attempts
+- (2026-10-29) I just got this after like 2-3 week of endless tries, bro FUCK this achievement
+- (2026-11-13) oh my, finally got this, the turismo bike definitely helped but still took me dozens of tries
+- (2026-11-22) Spicy trial
+
+Managed to set a record of 0:53, making it the new 1st place on the leaderboard! :3
+
+======================================================================
+Out on the Street (5 pts) - id 336333
+Get a new best time of 50 secs or less in [Playground on the Dock]
+0 comentario(s)
+
+
+======================================================================
+Down in the Playground (5 pts) - id 336334
+Get a new best time of 40 secs or less in [Playground on the Park]
+1 comentario(s)
+
+- (2026-10-20) https://youtu.be/m3f09O5pyk4
+
+======================================================================
+The Hot Concrete (10 pts) - id 336335
+Get a new best time of 50 secs or less in [Playground on the Point]
+18 comentario(s)
+
+- (2023-07-21) I officially hate my life💀
+- (2023-07-30) certified pain classic
+- (2023-08-10) This is one is so damn frustrating I was raging hard af
+- (2023-08-10) For me I didn't even watch the video I didn't know you could get those 2 at 0:14 from outside I did the challenge the legit way
+- (2023-08-10) Impressive bro I'm sure that was painful
+- (2023-08-10) Yup
+- (2024-01-08) The hardest playground mission till now, and playing it as a solider is even more annoying.
+- (2024-01-11) finally
+- (2024-05-08) This is impossible
+- (2024-06-11) @CrazyApple It's easier than completing the one where the police station is, I was able to complete this task in 1 hour, and I completed that one in 6 hours
+- (2025-02-15) Get a bike from one of the racers in the Turismo race, it makes this much easier
+- (2025-09-27) todos los puntos son demasiado frustrantes
+- (2026-08-20) That video came in clutch, holy shit. Such a nightmare.
+- (2026-09-11) Grabbing a contestants bike from the Turismo race makes this much easier
+- (2026-09-27) WTF i got the achievement on the emulator but not on the website ?
+- (2026-09-27) welp ,this achivement was easier than i thought , the hardest part was that jump from building to the hotel
+- (2026-09-27) Creo que este es el mas facil de todos los playground.
+
+------------------------------------
+
+I think this is the easiest of all the playgrounds.
+
+https://youtu.be/V_hTn5smEQc
+- (2026-11-12) That was tough, the hardest part is the jump from the roof, I kept failing it. The key was to maintain good speed and not brake on the roof, you can ease of the acceleration when turning but try to keep enough speed for the jump. Took me dozens of tries and I barely got exactly 50 seconds, I'm glad it's over
+
+======================================================================
+Don't Stop 'Til You Get a Hole in One (10 pts) - id 336250
+Get at least 900pts on Swinger's Club side mission.
+1 comentario(s)
+
+- (2026-09-10) It goes without saying but you need to hit the buoy every time to even get this.
+
+======================================================================
+Like Toy Soldiers (5 pts) - id 337478
+Get a 6 stars wanted level (while not on a mission)
+0 comentario(s)
+
+
+======================================================================
+It's the Eye of the Tiger (5 pts) - id 337479
+Have 84% accuracy or greater with at least 1,000 bullets shot
+9 comentario(s)
+
+- (2023-08-10) What is this achievement for?
+- (2023-08-15) For getting a good accuracy.
+As long as you have 1000 or more bullets shot and 84% accuracy you should get it
+- (2023-08-31) waste all your bullets on a tank
+- (2023-09-03) Thx for the tank top BerkRider
+- (2023-09-03) Tip*
+- (2025-02-25) One easy way to unlock this is by killing the soldiers at Fort Baxter with the AR. You should do this before starting the mission Conduct Unbecoming since the army outfit will not longer be available until near the end of the game. If you have patience, you can get tons of AR ammo whilst finishing this achievement and ofc it's helpful cuz now you have a powerful gun early on.
+- (2025-08-19) The bullet proof vehicles you get in front of your businesses for owning all 30 also work for emptying your bullets into if you find yourself late game and not having this achievement yet
+- (2025-10-31) i've 100% completed. so i'm using bulletproof vehicle to get this achievement but i cant get it. why? is it because i have unlimited bullets or cars wont work?
+- (2026-09-10) @Cyrus7 the problem with waiting to do this achievement so late in the game is that your accuracy at that point will be very low (Mine was hovering at around 55% by the end) I had to get my BP car from my business and sit down for 15 mins just shooting it with a mini gun and it popped. TOP TIP: The game tracks accuracy in the stats menu if you need to take a look at any point.
+
+======================================================================
+I'm Gonna Go, Go, Go (10 pts) - id 337480
+Perform a 30 seconds wheelie
+10 comentario(s)
+
+- (2023-07-16) First try ez achievement
+- (2023-07-20) If someone have struggle, just use Police bike, he's great.
+- (2024-01-07) any help?
+- (2024-01-20) the longest time i reached was 28 seconds at the airport where to get 30 sec?
+- (2024-01-20) finally
+- (2025-06-29) https://www.youtube.com/watch?v=mDIi-CDktUg
+- (2026-09-10) This achievement was in base vice city I just did what I did for that game. I typically do it on the beach on the east island.
+- (2026-09-10) I also just realized you can't do wheelies on the BMX in the game for some reason.
+- (2026-09-30) i discovered a trick that will make it 100x easier , use a normal bike start the wheelie slowly then spam X (or the button you use to move forward) and you can just go as long as you want cuz the bike is now stuck at that possision as long ur spamming
+- (2026-10-23) That was easy, already used to dealing with this on LCS which asked for 60 seconds for the cheevo, the key is Sanchez, get a long road, I used the road from Viceport to downtown, start a wheelie and leave the accelerator, the sanchez can hold the wheelie pretty well for a while even if you don't accelerate, just start tapping the X button as you slow down so you don't stop. The problem with the road i picked is crashing into traffic, but try to prefer the sidewalks and it'll be safer. I managed to hold it all the way to the downtown road with 2:21 record.
+
+======================================================================
+10 Red Balloons (5 pts) - id 336254
+Burst 10 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+20 Floating in the Summer Sky (5 pts) - id 336255
+Burst 20 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+30 Panic Bells, It's Red Alert! (5 pts) - id 336256
+Burst 30 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+When 40 Red Balloons Go By (5 pts) - id 336257
+Burst 40 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+50 Decision Street (5 pts) - id 336258
+Burst 50 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+60 Ministers Meet (5 pts) - id 336259
+Burst 60 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+70 Dreams I Have Had (5 pts) - id 336260
+Burst 70 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+80 Knights of the Air (5 pts) - id 336261
+Burst 80 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+90 Scramble in the Summer Sky (5 pts) - id 336262
+Burst 90 Red Balloons
+0 comentario(s)
+
+
+======================================================================
+As 99 Red Balloons Go By (5 pts) - id 336263
+Burst 99 Red Balloons
+1 comentario(s)
+
+- (2026-11-19) You can get to the other island easily right at the beginning of the game and access the remaining balloons. That gives you the full arsenal right at the start, which should make the entire rest of the game significantly easier to clear
+
+Use a BMX: https://www.youtube.com/watch?v=XU3gqDPuzEw
+
+======================================================================
+Now in the Street There Is Violence (25 pts) - id 336244
+Complete all 35 rampages
+1 comentario(s)
+
+- (2026-09-26) I'm aware that when it comes to rampage the spawn rate for vehicles and pedestrians are kinda messed up, but prawn insland rampage wins the annoyance and patience testing contest...
+2 minutes to explode 15 vehicles... except it feels like you're in a ghost town, there's no traffic at all... but there's a trick
+
+1 - get a fast car at the studio's parking lot
+2 - drive to where the ramapage icon is then start it
+3 - explode the two sentinels parked in the mansion in front of the water fountain where the rampage icon is
+4 - take the car then drive back to the studio
+5 - explode the car and the golf cart at the parking lot
+6 - drive back to where the sentinels are
+7 - rinse and repeat steps 3 to 6 until you destroy all 15 vehicles
+
+there's a chance the traffic starts spawning when you go in the studio's parking lot but not only that's random but it also doesn't stay for too long
+
+honestly I don't know if this issue gets fixed as you progress through the game, but I've done all rampages right after finishing the first mission with a little trick for reaching the second island early in the game (so maybe the issue was on my end only... but who knows :P)
+
+======================================================================
+Might as Well Jump (10 pts) - id 336279
+Execute 12 unique jumps
+2 comentario(s)
+
+- (2026-02-11) Is there relative setting that affects air time? I'm facing difficulties with some stunt jumps.
+- (2026-02-11) I was silly, this Blogpost helped alot https://gamefaqs.gamespot.com/boards/938211-grand-theft-auto-vice-city-stories/62618842
+
+======================================================================
+Go Ahead and Jump (25 pts) - id 336280
+Execute 36 unique jumps
+0 comentario(s)
+
+
+======================================================================
+In Cars (25 pts) - id 336253
+Seize 32 vehicles for the Civil Asset Forfeiture Impound
+2 comentario(s)
+
+- (2026-06-24) I finished 24 of them and the game is telling me I've done it all. Where are the rest?
+- (2026-07-04) Boats, I think... There's a dock nearby to take the boats to.
+
+======================================================================
+Charred Cholo (5 pts) - id 336371
+Get a PP Cholo Sabre after finishing 'Cholo Victory'
+17 comentario(s)
+
+- (2025-04-20) Any help with this?
+- (2025-04-21) even with 2 videos for help i still cant get this, probably over 5 hours of trying and still notta.
+- (2025-04-21) Well it took a few tries, but I did it here are few things that can help
+
+- You won't fail the mission if the cholo got so far, you will only fail if Phil is dead or if you got too far away from Phil.
+
+- Don't let Phil damage the car so much, otherwise it will just explode when you use the flamethrower.
+
+- A good strategy I found is to follow him slowly, so Phil won't shoot then when you find a nearby cat that you can get to fast enough go for it and try to pin him down that way.
+
+- Another strategy is to wait for him at the end of a route he is on and then use the flamethrower.
+
+- The sabre has to be floating in the water to progress the mission.
+- (2025-06-03) Through blood, sweat and tears I was able to acquire the car, but then got wasted in the water. This achievement is ASS.
+- (2025-06-18) People, ignore completely that video and all that car carrying. Get a flamethrower, use that same strat to get the Cholo out of the car, steal the car and take it to your garage, that will fail the mission and save the car, then after that complete the mission normally and enter the car in your garage, that got me the achievement.
+- (2025-08-11) I did everything as mentioned... obtained the PP cholo sabre, but the cheevo didn`t pop!
+- (2025-08-11) OK... this is a very tricky one. The video doesn`t explain how to pop the cheevo. It just shows how to obtain the PP cholo sabre. Here some hints:
+- An easier way to obtain the sabre is trying to guess the cholo`s way and get him with the flamethrower;
+- When you get the sabre, the current goal is still drive-by the cholo UNTIL YOU DROWN the car into the water. When you do this in the right way, the game will understand that the car is wrecked... to check this you come back to the truck and Phil will change the mission`s objective and ask you to go to pay`n spray (If Phil continues saying to drive-by the cholo, you`ll have to try again to drown the sabre);
+- If you did this well, you can drive the cholo to your garage and finish the mission normally;
+- After this, you have to come back to your garage and OPEN YOUR GARAGE TWICE! IN the first opening the sabre will be damaged as you put it in the garage, but In the second opening the sabre will get restored and game understand that you wanted to get a PP cholo sabre!
+- To obtain the cheevo is just get this car (DON`T SAVE/LOAD the game as shown in the video!).
+- (2025-09-22) What ThiggoJF said works just fine. Took me 5 minutes.
+- (2025-10-03) @Lizandro04 was right y'all. It takes one try for me and just follow the description plus the video provided.
+- (2025-12-11) Thanks to ThiggoJF for the easier way.
+- (2026-03-10) This is the only guide you'll need for the first half - https://www.youtube.com/watch?v=0P8x49Dzphs
+
+Then you just save the car, complete the mission as normal, and afterwards enter the car again later. No need to do all that extra stuff with the flamethrower or destroying it to obtain it.
+- (2026-05-02) I did Avengersman method instead, holy shit, infinitely much better! Good shit, homes!
+- (2026-08-30) Agreed ^ This worked perfectly without any issue, thanks!
+- (2026-09-08) you really don't need a flame thrower for this one just follow the chollo car with another car and lose the mission and just make the driver stuck and hit the car so the driver gets out and you got it
+- (2026-09-11) How are you supposed to "block" the car to make the driver come out? I'm doing my best but he just refuses to leave
+- (2026-09-11) Alright somehow I randomly shot at the guy and he left the car. Also make sure you don't have another vehicle in the garage, because if you get out of the cholo, you won't be able to get back in. You could ramming it in the garage afterward with another vehicle though
+- (2026-09-23) Este es relativamente facil, solo hay que dejar a Bill tirado e ir por nuestra cuenta detras del sabre cholo (no importa si la mision fracasa), luego llevamos el vehiculo a nuestro garage y repetimos la mision normalmente, luego de superarla volvemos al garage para manejar el vehiculo y listo (no tengo claro si se puede con cualquier sabre cholo o debe ser uno conseguido en la mision, yo usé el de la mision).
+
+-----------------------------------------------------
+
+This one is relatively easy: just leave Bill behind and go after the Sabre Cholo on your own (it doesn't matter if the mission fails), then take the vehicle to your garage and replay the mission normally; once you beat it, go back to the garage to drive the vehicle, and that's it (I'm not sure if it works with any Sabre Cholo or if it has to be the one from the mission, but I used the mission vehicle).
+
+======================================================================
+Don't Give It to the Drunkard (4 pts) - id 336372
+Get a BP/PP Barracks OL from 'Truck Stop'
+7 comentario(s)
+
+- (2026-01-10) Get the driver out with mollies/flamethrower -> blow up Phil's car -> get into Barracks and the achievement will unlock. No need to do that drown thing the video is showing.
+- (2026-04-23) I can't get this method to work.  If you blow up Phil's car while outside of the Barracks, the Barracks despawns.  If you blow up Phil's car while inside the Barracks, the achievement doesn't pop and if you exit the vehicle to try and get back in to pop it that way, the vehicle is locked.
+- (2026-04-23) Finally got it, it looks like a cheated in flamethrower can't be used without voiding the achievement.  I ended up glitching to the east half of the map and grabbing the one on Prawn Island.  Also, you have to be moving in any direction as you exit the Barracks to cancel the door closing animation and making it so you can get back in.
+
+I don't see any way around the Barracks despawning if you're not driving it when the mission fails though.  This means that for the destroying Phil's car method you either have to damage his car until it's flaming and about to explode then quickly get back in the Barracks or damage it until it's smoking then drive into it with the Barracks until it explodes.  This is made difficult by the fact that Phil's car takes a ton of damage, and damaging the car with weapons slowly enough to control when it explodes attracts cops who can really complicate things.
+
+I found it far safer to just use the half submerged in the water trick shown at 3:15 here: https://www.youtube.com/watch?v=asx38QYIUMk
+
+This way you don't have to bother with exiting the vehicle once you're in it or risk having cops opening the door and insta-failing the mission.
+- (2026-05-02) SuperBlackWhite's method works, much obliged dude.
+- (2026-09-11) Thank god for those stupid soldier missions for once. I ended up unlocking every weapon from popping the ballons
+- (2026-09-20) https://youtu.be/LNunj_kkH34
+- (2026-10-10) The best way I found, is throw molotov at the car, get a police to stop by and arrest me, getting the achievo.
+
+======================================================================
+I Got Protection Now (10 pts) - id 336373
+Get a PP Admiral from 'Truck Stop', then convert it to a EP/PP Admiral in 'Got Protection?'
+11 comentario(s)
+
+- (2023-07-15) I make all the steps using a admiral and it's not unlock the achievement......
+- (2023-07-15) Was it a PP admiral from Truck Stop? Sorry maybe I should have made that clear in the description. I was wondering why I gave 10pts to this achievement and I forgot there was a first part
+- (2023-07-15) PP Admiral (1 of 2)
+Mission: Truck Stop (Fail)
+How to Obtain: Eventhough this PP Admiral is Inferior compared to the BP/PP Admiral which can always be obtained after 100% Completion, you can obtain this PP Admiral and convert it to EP in Got Protection? to have a EP/PP Admiral, which can later be converted to a EP/PP/EC Black Admiral. That will make it a pretty good Prize. Before starting the Mission, get a Flamethrower or Molotovs, but I suggets getting the Flamethrower. To obtain this PP Admiral, start Truck Stop, get in the Perennial and go to the Hotel to pick up the Backup. Get to the Barracks OL and get it to stop as you normally would do. Once Phil gets into the Barracks OL, some Enemies will show up in a PP Admiral. Drive ahead of Phil and then throw a Molotov nearby of the PP Admiral or use a Flamethrower onto it to scare the Enemies out of the PP Admiral. Then get into it and drive away to fail the Mission. Once the Mission is failed, take this PP Admiral to the Garage and store it. 
+
+Video: https://www.youtube.com/watch?v=sypj40FBkPI
+- (2023-07-15) Man................................
+- (2024-11-05) looks intimidating at first but was pretty smooth and straight forward great chevo
+- (2025-05-14) use flamethrower in Truck Stop, molotovs will just make you rip your hair out because the car keeps exploding
+- (2025-10-05) How did you convert the admiral into ep/pp
+- (2025-10-07) https://youtu.be/oHV_2EwZnO0
+I made a video guide for converting the Admiral in 'Got Protection?' incase you're like me and reading a guide makes you gag. :)
+- (2026-07-30) Got on 2nd island early to get collectibles to get flamethrower, popped every ballon in game like on 10th story mission, died a lot to blowing pp admiral (tried to get it with molly at first), finaly got it, converted it in "Got Protection" and died from drowning, losing the car but getting the cheevo.... btw reps for all of people who made guides for such obscure tasks (like who even thought of it to drown the car to make it EP lol)
+- (2026-09-19) Just throw a Molotov cocktail onto the road in front of the car - this is important!!!
+The car will catch fire a little but won't explode. If you throw the Molotov directly at the car, it will explode instantly.
+- (2026-10-22) @FecalFunnyMan thanks for the part 2 video, got it second try, looks like you really need to time it at the very last moment as my health was depleting so fast
+
+======================================================================
+Fallen For It (4 pts) - id 336374
+Get a H Black Stallion after finishing 'Marked Men'
+4 comentario(s)
+
+- (2023-07-20) This is a Stallion with a EC Black Body Color, plus is possesses the H/TD Properties. It's quote a Special and worthy Vehicle to obtain, plus it can be obtained with Pass. Start the Mission Marked Men and drive Phil to the Lockup as instructed and drive into the Pink Marker. After the Cutscene, some of Martinez's Men will come to ambush Vic and Phil. Simply kill them all and get back into the Walton. After that, head to the Boatyard at Viceport near the Pink Marker while some of these H/TD/EC Black Stallions follow and chase after you. When you get closer to the Destination, look behind you and make sure you are still being tailed by a Stallion or two. Simply park the Walton close by the Pink Marker which passes the Mission after going into it and run out into the Street where you should find a H/TD/EC Black Stallion just sitting there, not moving and with a Red Arrow above it. Now, all you need to do it jack it and then park it somewhere safe and close by. After parking the H/TD/EC Stallion nearby and in a Safe Place, get back into the Walton and drive into the Pink Marker to pass the Mission. After the Mission is passed, the H/TD/EC Black Stallion should still be there where you left it, now get in it and drive it to your Garage and store it. Confirm the Properties afterwards just in case.
+- (2025-08-03) Although tempting to be an easy way, the two stallions that spawn during ambush do not count for this achievement. lordpsycho's description is correct.
+- (2026-09-20) wish there was a way to actually keep all these unique vehicles, all this effort to get them only to immediately discard them cause there's only 1 garage at this point
+- (2026-09-28) Apparently, H vehicles cannot keep that property in a save file... unlike other properties like DP/FP/PP/EP
+
+======================================================================
+'Cause That's My Fun Day (5 pts) - id 336375
+Get a FP/PP Black Quad from 'When Funday Comes'
+10 comentario(s)
+
+- (2024-11-09) I did this and it didn't unlock
+- (2024-11-09) Nvm!! I did it again a 2nd time and it worked!
+- (2024-11-09) I think what happened was after I killed the guy on the quad, I didn't get on the quad fast enough for the achievement to pop. You have to be quick.
+- (2025-09-09) Ok, i didn't understand it, but it seems like you need to make the guy crash into you and do that "wheelie" and then kill him to make it work
+- (2025-09-14) @YoungFlexerOG I've tried twice so far and nothing.
+- (2025-09-14) I figured it out: you have to make sure you're holding down X while getting on the 4-wheeler.
+- (2025-12-12) it should be before he finish all laps this how i get it
+- (2026-05-02) I did exactly what the media video provided it, and they had stopped, did the usual snipe. Works like a dream.
+- (2026-09-20) https://youtu.be/jm7b-h4GVJ4
+- (2026-09-24) https://youtu.be/MwIqprZT5io
+
+======================================================================
+Should Have Run When You Could (5 pts) - id 336376
+Get an H Bobcat after finishing 'Takin' Out the White-Trash'
+2 comentario(s)
+
+- (2026-07-30) For those who do not understand how to get it, just take one of bobcats chasing after you and complete the mission on it. Really easy one compared to the cars before
+- (2026-10-22) Thanks, that was easier than I thought
+
+======================================================================
+Papá Está Que Quema (1 pts) - id 336377
+Get a FP Cuban Hermes after finishing 'Papi don't Screech'
+6 comentario(s)
+
+- (2025-07-19) Why is this missable?
+- (2025-08-26) I did nothing but I still managed to unlock this? GG
+- (2025-09-14) It's seriously that easy?
+- (2026-04-24) You have to use the Hermes all the way through the mission, so I don't see how this is missable unless there is some trick you have to go out of your way for.  Either way, easy achievement.
+- (2026-09-17) It's technically missable because you don't need to use the Hermes I believe.
+- (2026-10-23) well that was an easy one, just drive the cuban car and finish the mission with it, no fighting or anything needed either.
+
+======================================================================
+That Ain't Workin' (1 pts) - id 336378
+Get a FP Cream Pony from 'Money for Nothing'
+4 comentario(s)
+
+- (2025-01-18) Start the Mission Money for Nothing, get in the nearby Sentinel with Lance and Forbes and drive to the FP/EC Cream Pony. When you arrive, you will see a Blue Arrow on the FP/EC Cream Pony. All you have to do now is kill either Lance or Forbes to fail the Mission and then get into the FP/EC Cream Pony
+- (2025-01-19) Thank you for updating this with how to do the achievement @lordpsycho! Appreciate the work you do for the site! Good luck out there achievement hunters!
+- (2025-04-15) Thanks so much for the help @lordpsycho i was so lost but i managed to find the brives
+- (2025-11-03) Be careful not to go to Pay n' Spray because you'll lose her.
+
+======================================================================
+That's the Way You Do It (3 pts) - id 336379
+Get a PP Light Blue Pony after finishing 'Money for Nothing'
+4 comentario(s)
+
+- (2025-01-18) Start the Mission Money for Nothing and just complete the Mission up until you're instructed to lose the Cops. So, just get to the Decoy Pony with Lance and Forbes, then drive to the Warehouse and have the 3 Star Wanted Level while you're driving this PP/EC Light Blue Pony until the Progress Meter gets full. Now, when you need to lose the Cops, don't go to Pay and Spray or else you will lose the Special EC Light Blue, instead pick up Police Bribes until you lose the Wanted Level and the Mission gets passed.
+- (2025-06-10) bug
+- (2026-07-01) Just save the Pony in your safe house in vice port. When the moment of losing the cops comes, use another car and drive to the pay n spray near there. An once the missionis complete, get on the pony you saved in the garage previously. Be sure of saving another car when you need to lose the police. This was the easiest way that I did.
+- (2026-07-02) Thanks for your comment zangetsu97zx, it worked for me
+
+======================================================================
+Ebony and White Cream (2 pts) - id 336380
+Get a White Comet after finishing 'Leap and Bound'
+6 comentario(s)
+
+- (2026-04-24) Unlike the other unique vehicle achievements, this one doesn't unlock if you fail the mission and then get into the car.  Bring it with you to the ship, complete the mission and then get back in.
+- (2026-09-27) Solo deja el carro en tu garage y cuando la mision acabe lo buscas y listo
+
+-----------------------------------------------------------------
+
+Just leave the car in your garage, and when the mission is over, go get it—and that's it.
+- (2026-10-23) I tried to bring it to the boat like Muffins said but it disappeared after mission completed, or was I supposed to exit the boat with it too? I barely got it in the boat sideways anyway, the risk of flipping it is too high, your viceport safehouse is right in front of the boat so like Felix said just take it to your garage, if there's a car already in the garage that you don't want to lose, just park it in the same garage alleyway when I returned to get the Comet the old car was still there.
+- (2026-10-24) It stayed outside of the boat on the dock after the mission completed for me, so I don't know what happened there.  If garaging it is safer then do it that way.
+- (2026-10-25) oh outside the boat? I tried to jump the car inside the boat, i thought that's what you meant by 'bring it with you to the ship'
+- (2026-10-25) Yeah, just park it nearby.
+
+======================================================================
+I Said Methaphoricaly! (2 pts) - id 336381
+Get a UH 1.8 Ventoso after finishing 'The Bum Deal'
+2 comentario(s)
+
+- (2023-08-03) You will see Forbes escaping in a UH 1.8 Ventoso, so kill him, be sure to take his SMG Gun and then get onto the UH 1.8 Ventoso if you want it, then take Lance back to his Hotel using the UH Ventoso from Forbes
+- (2026-08-09) You don't have to take his dropped weapon as part of the achievement. Just drive Lance back in the UH 1.8 Ventoso that Forbes used to escape with.
+
+======================================================================
+Dawn of the Ventoso (5 pts) - id 336383
+Get a H/UH 1.5 Ventoso after finishing 'Brawn of the Dead'
+4 comentario(s)
+
+- (2025-02-02) ...complete mission until ''take lance to his appartment''   get a helicopter (police station etc) go to ontop of mall. get bike. store bike.
+- (2025-09-18) Take the bike near the last pink marker in front of Lances new house, get in a car on the street and drive it into the marker. The bike will still be where you left it and the achievement will pop when you get on it
+- (2025-09-21) Why would Rockstar put that on the mall?
+- (2026-04-26) Just a guess, but maybe there was originally supposed to be another scene where you had to drive around on the roof of the mall but it got cut and the bike was left there.
+
+======================================================================
+Jetmax, the Ultimate in Armored Boats (2 pts) - id 336384
+Get a EP/BP/FP/DP/H Jetmax after finishing 'The Colonel's Coke'
+8 comentario(s)
+
+- (2024-09-12) Para essa conquista você precisa chegar antes do Diaz na garagem. Caso ele chegue 1° o jetmax ficara guardado na garagem e não vai aparecer mais
+- (2025-08-19) Okay you DON'T have to do the whole push to garage thing in the video. Just jump in the boat after the mission and it unlocks
+- (2026-01-10) Pretty boring mission. And I had to play it 4 times in order to get the cheevo to unlock... Be sure you skip the cut-scene in the end of the mission real quick so the jetmax stays out of the garage.
+- (2026-04-26) Skipping the end cutscene worked great.  If you're unsure where the boat is once the mission ends, it's by the small black square on the southern shoreline.
+- (2026-09-22) The boat was in the garage for me, most likely because I watched the cutscene all the way through.
+I simply swam up to the boathouse, pressed Triangle, and got into the boat.
+I got locked in the garage, so I had to flip the boat over and die, but hey, at least I got a cheevo! :)
+- (2026-11-01) Skipping the cut scene worked like a charm
+- (2026-11-06) Boat wasn't there for me the first time (even after skipping the final cutscene). It spawned for me the second time I did the mission
+- (2026-11-21) Also had to redo the mission once because the boat didn't spawn despite skipping the cutscene immediately.
+I guess it's just random. Would still skip just to be sure
+
+======================================================================
+Something Happened on the Way to Hotel (5 pts) - id 336385
+During 'Kill Phil', end the mission with 95% or more of the black limo's durability
+2 comentario(s)
+
+- (2025-08-19) You can't use the pay n spray, it has to be the black limo you start with
+- (2026-10-08) Went over the bridge by the cop station and took a right and never seen a NPC trying to shoot at the car
+
+======================================================================
+Only Ride With Style, Darling (5 pts) - id 336386
+Get a Bright Red and Yellow Comet after finishing 'So Long Schlong'
+2 comentario(s)
+
+- (2025-09-30) Easiest way is to save it in your garage, then grab a BP/PP car from your business next door (assuming you own them all) to finish the mission, then come back for the comet.
+- (2026-07-10) Yeah, it's a good strat saving the car in the garage, and for more safety, use a tank in your way to the hospital
+
+======================================================================
+Paint It Black (10 pts) - id 336387
+Drive a Black BP/PP: Admiral, Idaho, PolarisV8, Stallion, Sabre Turbo and Landstalker. Then finish 'In the Air Tonight'
+20 comentario(s)
+
+- (2023-07-20) While you own all 30/30 Empire Sites in Vice City, the Vehicles outside of the Empires will be BP/PP. You can find an BP/PP Admiral in front of a Loan Shark Empire Site. Just grab it and take it to a Safehouse Garage and store it. You can make it a BP/PP/EC Black Admiral using the EC Black Conversion Trick so it will be a Truly Special and One-Time Only Special Vehicle.
+- (2023-07-23) I already have the 30 empires, i did the EC Conversion, finished the mission and the achievement didn't pop up
+- (2023-08-16) Get these cars parked outside of empire states after the 30/30 empires not just normal vehicles
+- (2024-02-26) I did everything, got cars exactly from empires, converted them, but, didnt pop up
+- (2024-02-26) Did you do it after unlocking every empire in game? I think it'll do it
+- (2024-04-19) This is easier than it sounds. The video doesn't explain why it works just shows how. as soon as the AI goons "Target" a vehicle to drive is when it becomes black. I set up all 6 types of business right when you cross the bridge and drive one black vehicle to the next. The video shows the player doing this on a grass strip by the the ocean but I also did it in the alley near the second safe house between the garbage dump and downtown
+- (2024-11-14) Very awesome achievement, taught me a super awesome glitch in this game! Thanks a million.
+and Thankyou Lethal Vaccine for the amazing fully detailed tutorials with demonstrations.
+- (2024-12-27) make sure to double check if enemies drive the polaris v8, that car is a bit hard to see if the color changes to black.
+- (2025-05-11) This doesn't seem to be working for me. I grabbed each vehicle from my properties, made sure that they turned black and that the enemies entered them, stole each car back as soon as the AI started driving, and completed the mission; but the achievement never popped.
+- (2025-05-12) I was able to get the achievement on my second attempt. I think the game just occasionally fails to properly detect which vehicles you've driven (along with their properties). 
+
+Once you've entered the sixth and final BP/PP vehicle, the achievement challenge icon should appear in the corner of the screen; be on the lookout for that. If it doesn't appear, reload your save and retry the mission.
+- (2025-05-20) I've added a progress bar so you can see how many cars you got already before you go and finish the mission
+- (2025-08-27) @lordpsycho Mighty kind of you.
+- (2026-01-28) This should have been 25 points, this is hard to do.
+- (2026-04-18) I unlocked the achievement but didnt see any progress bar or any icon in the corner
+- (2026-04-27) I just unlocked this myself and the progress did update as I got into each converted car.  No idea why it didn't show for you.
+- (2026-05-09) All car progress icons popped for me. The good news is, you don't have to do this without failing the mission. I was planning to store these in garages, first two cars worked, then got Reni killed accidentally. Accidentally also, I rawdogged the last 4 cars. If you do this in one session, it counts.
+
+With that, all car missables are done, these weren't as shit as I thought.
+- (2026-07-18) For those who don't understand what to do, first, conquer all 30 businesses (and have 6 of each type). When you're about to drop Reni off at the airport, some hitmen will come and shoot at you. These hitmen can change the color of the cars to black. To make this easier, lock Reni in the garage in Viceport, then go to each business, and the car required for the achievement will appear outside. Once you have that car, let the hitmen get in and change its color to black (I recommend driving to the large grassy area on the main island; it's easier for these gang members to steal the vehicle there without being bothered by other cars on the street). The hitmen respawn every time you kill them, so don't worry if you have to kill them. Once you've driven all 6 black cars, continue the mission until you finish it. And yes, you can store these 6 cars in your safe house if this gives you trouble. Good luck 👌🏻
+- (2026-09-30) After learning this trick it's not too hard. Although first attempt didn't work for me. I don't know if it's because the car loses it's property? Or my emulator didn't count it but imma about to attempt it again
+- (2026-10-06) at least the progress doesn't resets
+if you fail for any reason after entering a converted car you won't have to enter it again when you restart the mission, so you just have to go for the remaining ones
+- (2026-11-29) Oh lord.
+
+======================================================================
+Last Christmas, we had a blast (1 pts) - id 336264
+Find the USJ 005a
+2 comentario(s)
+
+- (2023-07-17) https://youtu.be/nBd5o5_itDk
+- (2025-07-03) got this during a stunt jump.
+
+======================================================================
+Hello (1 pts) - id 336265
+Find the Easter Egg #1
+1 comentario(s)
+
+- (2023-07-17) https://youtu.be/91lraUa70A4
+
+======================================================================
+Is It Me You're Looking For? (1 pts) - id 336266
+Find the Easter Egg #2
+1 comentario(s)
+
+- (2023-07-17) https://youtu.be/_9bFZ9CVUVQ
+
+======================================================================
+I Can See It in Your Eyes (1 pts) - id 336267
+Find the Easter Egg #3
+1 comentario(s)
+
+- (2023-07-17) https://youtu.be/hI_IKFBc0B4
+
+======================================================================
+I Can See It in Your Smile (1 pts) - id 336268
+Find the Easter Egg #4
+2 comentario(s)
+
+- (2023-07-18) https://youtu.be/xzGhuxVPH7g
+- (2026-11-21) I accidentally got this during the "So Long Schlong" mission as you basically run right past it when you arrive to save Reni
+
+======================================================================
+Are You Somewhere Feeling Lonely? (1 pts) - id 336269
+Find the Easter Egg #5
+1 comentario(s)
+
+- (2023-07-18) https://youtu.be/jS9sb-3-nt0
+
+======================================================================
+Or Is Someone Looking For You? (1 pts) - id 336270
+Find the Easter Egg #6
+2 comentario(s)
+
+- (2023-07-18) https://youtu.be/3CuA_ji-uqM
+- (2025-06-16) Thanks for video for every achievement. You are frend save my time.
+
+======================================================================
+'Cause I Wonder Where You Are (1 pts) - id 336271
+Find the Easter Egg #7
+4 comentario(s)
+
+- (2023-07-18) https://youtu.be/sOHtd4uEeg4
+- (2024-05-26) There's a simple entrance to this place, no need for the jump off the stairs.
+- (2024-05-26) Okie, Idk that place then
+- (2024-05-26) It's just to the left of the stairs, simply on the south side. I was pretty surprised to see it, I think it wasn't there in Vice City.
+
+======================================================================
+And I Wonder What You Do (1 pts) - id 336272
+Find the Easter Egg #8
+1 comentario(s)
+
+- (2023-07-18) https://youtu.be/NdL-1KEDIUQ
+
+======================================================================
+But Let Me Start by Saying (1 pts) - id 336273
+Find the Easter Egg #9
+1 comentario(s)
+
+- (2023-07-18) https://youtu.be/CpzFeND1iL4
+
+======================================================================
+I Found You (1 pts) - id 336274
+Find the Easter Egg #10
+1 comentario(s)
+
+- (2023-07-18) https://youtu.be/m8AOXVRa8h4
+
+======================================================================
+And You Too (1 pts) - id 336275
+Find the Easter Egg #11
+1 comentario(s)
+
+- (2023-07-18) https://youtu.be/2f6UFQRI12s
+
+======================================================================
+But Not You (1 pts) - id 336276
+Find the 'Nothing Here' message
+1 comentario(s)
+
+- (2023-07-17) https://youtu.be/_jc-zuOCb1Y
+
+======================================================================
+I Can Phil It, Collin in the Air Tonight (1 pts) - id 336277
+You saved Phil Collins! Now pay your entrance and enjoy the concert
+1 comentario(s)
+
+- (2026-09-10) Pay 6000 dollars from outside the Hymen stadium
+

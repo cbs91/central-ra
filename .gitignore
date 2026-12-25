@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+ra_chave.txt
+*.bak*
+.DS_Store
+Thumbs.db
