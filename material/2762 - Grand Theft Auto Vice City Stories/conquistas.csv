@@ -1,11 +1,11 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336202,"Oh Mary, Quite Contrary",Finish Conduct Unbecoming,5,progression,2023-08-22 05:55:57,2391,7330,1
-336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1384,7330,2
+336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1385,7330,2
 336204,"Loud and Clear, Boss",Finish Got Protection?,10,progression,2023-08-24 05:22:43,1420,7330,3
 336205,"I'm your gang boss now, Honey","Finish To Victor, the Spoils",10,progression,2023-08-24 06:15:23,1337,7330,4
 336206,How was I to Know Better?,Finish Robbing the Cradle,5,progression,2023-08-24 06:43:02,1107,7330,5
 336207,"Lance T. Vance, T For Trust",Finish The Audition,5,progression,2023-08-24 06:53:09,1068,7330,6
-336208,The Manila Billa,Finish Blitzkrieg,10,progression,2023-08-25 04:57:49,886,7330,7
+336208,The Manila Billa,Finish Blitzkrieg,10,progression,2023-08-25 04:57:49,887,7330,7
 336209,You Stupid Gorilla,"Finish Turn on, Tune in, Bug out",3,progression,2023-08-25 05:56:54,781,7330,8
 336210,You passed stupid and kept on going,Finish Where it Hurts Most,10,progression,2023-08-28 01:03:03,703,7330,9
 336211,Family Is What Matters,Finish Light My Pyre,10,progression,2023-09-01 03:16:32,646,7330,10
@@ -123,7 +123,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 337479,It's the Eye of the Tiger,"Have 84% accuracy or greater with at least 1,000 bullets shot",5,,2026-11-25 02:54:07,345,7330,137
 337480,"I'm Gonna Go, Go, Go",Perform a 30 seconds wheelie,10,,2023-08-22 08:57:41,454,7330,138
 336254,10 Red Balloons,Burst 10 Red Balloons,5,,2023-08-23 02:30:09,703,7330,139
-336255,20 Floating in the Summer Sky,Burst 20 Red Balloons,5,,2023-08-23 02:42:39,641,7330,140
+336255,20 Floating in the Summer Sky,Burst 20 Red Balloons,5,,2023-08-23 02:42:39,642,7330,140
 336256,"30 Panic Bells, It's Red Alert!",Burst 30 Red Balloons,5,,2023-08-23 02:51:33,606,7330,141
 336257,When 40 Red Balloons Go By,Burst 40 Red Balloons,5,,2023-08-23 03:02:02,581,7330,142
 336258,50 Decision Street,Burst 50 Red Balloons,5,,2023-08-23 03:12:56,552,7330,143
@@ -139,7 +139,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336371,Charred Cholo,Get a PP Cholo Sabre after finishing 'Cholo Victory',5,missable,2026-11-30 02:33:40,383,7330,160
 336372,Don't Give It to the Drunkard,Get a BP/PP Barracks OL from 'Truck Stop',4,missable,2026-11-30 02:45:23,352,7330,161
 336373,I Got Protection Now,"Get a PP Admiral from 'Truck Stop', then convert it to a EP/PP Admiral in 'Got Protection?'",10,missable,2026-11-30 03:47:35,316,7330,162
-336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,340,7330,163
+336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,341,7330,163
 336375,'Cause That's My Fun Day,Get a FP/PP Black Quad from 'When Funday Comes',5,missable,2026-11-30 04:40:55,333,7330,164
 336376,Should Have Run When You Could,Get an H Bobcat after finishing 'Takin' Out the White-Trash',5,missable,2026-11-30 05:07:31,348,7330,165
 336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1051,7330,166
