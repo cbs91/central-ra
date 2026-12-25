@@ -1,44 +1,44 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
-287031,Beginner's Luck,"In Video Poker, get a pair of Jacks or better",1,,2026-09-29 06:39:42,747,3227,0
-287032,Double Trouble,"In Video Poker, get a Two Pair",2,,2026-09-29 06:42:06,691,3227,0
-287033,Threesome,"In Video Poker, get a Three of a Kind",3,,2026-09-29 06:43:04,661,3227,0
-287034,Like A Plank,"In Video Poker, get a Straight",3,,2026-09-29 06:38:19,559,3227,0
-287035,Down The Drain,"In Video Poker, get a Flush",3,,2026-09-29 06:59:50,535,3227,0
-287036,New Orleans,"In Video Poker, get a Full House",5,,,506,3227,0
-287037,The More The Merrier,"In Video Poker, get a Four of a Kind",5,,,404,3227,0
-287038,Whip It Up,"In Video Poker, get a Straight Flush",10,,,205,3227,0
-287039,Counting Cards,"In Video Poker, get a Royal Flush",25,,,132,3227,0
-287040,Some Change,Spin $2 on the Wheel Of Fortune while only betting on $2,1,,2026-09-29 07:04:59,472,3227,0
-287041,Dizzy,Spin $5 on the Wheel Of Fortune while only betting on $5,2,,2026-09-29 07:05:48,457,3227,0
-287042,You Spin Me Right Round Baby,Spin $10 on the Wheel Of Fortune while only betting on $10,3,,2026-09-29 07:08:38,442,3227,0
-287043,Who Wants To Be A Millionaire,Spin $20 on the Wheel Of Fortune while only betting on $20,5,,2026-09-29 07:08:23,449,3227,0
-287044,Jackpot!,Spin the Jackpot on the Wheel Of Fortune while only betting on $40,10,,2026-09-29 07:09:03,434,3227,0
-287045,I See Red,"In Roulette, win by only betting on the Red Colour Bet",1,,2026-10-05 22:27:56,710,3227,0
-287046,Fifty-Fifty,"In Roulette, win by only betting on the Black Colour Bet",1,,2026-10-05 22:27:44,708,3227,0
-287047,Are You Even Trying,"In Roulette, win by only betting on Even",1,,2026-10-05 22:28:02,604,3227,0
-287048,Odd Fellow,"In Roulette, win by only betting on Odd",1,,2026-10-05 22:27:33,607,3227,0
-287049,Ebb And Flow,"In Roulette, win by only betting on a single High Low Bet",1,,2026-10-05 22:27:39,595,3227,0
-287050,Excel Sheet,"In Roulette, win by only betting on a single Column Bet",1,,2026-10-05 22:28:40,576,3227,0
-287051,Eggy,"In Roulette, win by only betting on a single Dozen Bet",1,,2026-10-05 22:26:36,596,3227,0
-287052,Spread Your Chances,"In Roulette, win by only betting on a single Line Bet",2,,2026-10-05 22:33:35,445,3227,0
-287053,Tetris,"In Roulette, win by only betting on a single Street Bet",3,,,436,3227,0
-287054,Square Up,"In Roulette, win by only betting on a single Corner Bet",3,,2026-10-05 22:30:42,471,3227,0
-287055,Split The Bill,"In Roulette, win by only betting on a single Split Bet",5,,2026-10-05 22:32:18,467,3227,0
-287056,Going Down,"In Roulette, win by only betting on a single Straight Bet",10,,,486,3227,0
-287057,Lucky Strike,"In Roulette, win by only betting on Green",25,,,511,3227,0
-287058,Play That Funky Music,"At the Slot Machine, win by getting 3 Cherries",5,,2026-09-29 07:01:38,509,3227,0
-287059,Wooow! Grape!,"At the Slot Machine, win by getting 3 Grapes",5,,2026-02-05 06:04:01,1517,3227,0
-287060,Preferably Upside Down,"At the Slot Machine, win by getting 3 69's",10,,2026-10-05 22:38:45,605,3227,0
-287061,Jingle Bells,"At the Slot Machine, win by getting 3 Bells",10,,2026-02-05 06:03:54,1506,3227,0
-287062,If I Was A Rich Man,"At the Slot Machine, win by getting 3 Gold Bars",25,,2026-10-05 22:36:43,389,3227,0
-287063,Spitting Bars,"At the Slot Machine, win by getting 3 Double Gold Bars",25,,,267,3227,0
-287064,Casino Classic,"In Blackjack, win a game",2,,2026-09-29 06:33:05,775,3227,0
-287065,Double Down,"In Blackjack, double down and win that hand",3,,2026-09-29 06:35:04,647,3227,0
-287066,Shortcut,"In Blackjack, win with a Blackjack on your opening hand",5,,2026-09-29 06:33:03,649,3227,0
-287067,Spliced,"In Blackjack, split a hand and win both",10,,,455,3227,0
-287068,Exodia,"In Blackjack, win a game while having 5 cards in your primary hand",25,,,496,3227,0
-287069,Eiffel 65,"At Inside Track, place your bet on the Blue horse and win",2,,2026-10-06 05:46:46,653,3227,0
-287070,Communism,"At Inside Track, place your bet on the Red horse and win",2,,2026-10-06 05:47:04,613,3227,0
-287071,Lightning Speed,"At Inside Track, place your bet on the Yellow horse and win",2,,2026-10-06 05:47:21,620,3227,0
-287072,Diverse Horse,"At Inside Track, place your bet on the Purple horse and win",2,,2026-02-05 05:39:19,644,3227,0
-287073,Horseshoe,"At Inside Track, place your bet on the Teal horse and win",2,,2026-02-05 04:07:21,1076,3227,0
+287031,Beginner's Luck,"In Video Poker, get a pair of Jacks or better",1,,2026-09-29 06:39:42,747,3229,0
+287032,Double Trouble,"In Video Poker, get a Two Pair",2,,2026-09-29 06:42:06,691,3229,0
+287033,Threesome,"In Video Poker, get a Three of a Kind",3,,2026-09-29 06:43:04,661,3229,0
+287034,Like A Plank,"In Video Poker, get a Straight",3,,2026-09-29 06:38:19,559,3229,0
+287035,Down The Drain,"In Video Poker, get a Flush",3,,2026-09-29 06:59:50,535,3229,0
+287036,New Orleans,"In Video Poker, get a Full House",5,,,506,3229,0
+287037,The More The Merrier,"In Video Poker, get a Four of a Kind",5,,,404,3229,0
+287038,Whip It Up,"In Video Poker, get a Straight Flush",10,,,205,3229,0
+287039,Counting Cards,"In Video Poker, get a Royal Flush",25,,,132,3229,0
+287040,Some Change,Spin $2 on the Wheel Of Fortune while only betting on $2,1,,2026-09-29 07:04:59,472,3229,0
+287041,Dizzy,Spin $5 on the Wheel Of Fortune while only betting on $5,2,,2026-09-29 07:05:48,457,3229,0
+287042,You Spin Me Right Round Baby,Spin $10 on the Wheel Of Fortune while only betting on $10,3,,2026-09-29 07:08:38,442,3229,0
+287043,Who Wants To Be A Millionaire,Spin $20 on the Wheel Of Fortune while only betting on $20,5,,2026-09-29 07:08:23,449,3229,0
+287044,Jackpot!,Spin the Jackpot on the Wheel Of Fortune while only betting on $40,10,,2026-09-29 07:09:03,434,3229,0
+287045,I See Red,"In Roulette, win by only betting on the Red Colour Bet",1,,2026-10-05 22:27:56,710,3229,0
+287046,Fifty-Fifty,"In Roulette, win by only betting on the Black Colour Bet",1,,2026-10-05 22:27:44,708,3229,0
+287047,Are You Even Trying,"In Roulette, win by only betting on Even",1,,2026-10-05 22:28:02,604,3229,0
+287048,Odd Fellow,"In Roulette, win by only betting on Odd",1,,2026-10-05 22:27:33,607,3229,0
+287049,Ebb And Flow,"In Roulette, win by only betting on a single High Low Bet",1,,2026-10-05 22:27:39,595,3229,0
+287050,Excel Sheet,"In Roulette, win by only betting on a single Column Bet",1,,2026-10-05 22:28:40,576,3229,0
+287051,Eggy,"In Roulette, win by only betting on a single Dozen Bet",1,,2026-10-05 22:26:36,596,3229,0
+287052,Spread Your Chances,"In Roulette, win by only betting on a single Line Bet",2,,2026-10-05 22:33:35,445,3229,0
+287053,Tetris,"In Roulette, win by only betting on a single Street Bet",3,,,436,3229,0
+287054,Square Up,"In Roulette, win by only betting on a single Corner Bet",3,,2026-10-05 22:30:42,471,3229,0
+287055,Split The Bill,"In Roulette, win by only betting on a single Split Bet",5,,2026-10-05 22:32:18,467,3229,0
+287056,Going Down,"In Roulette, win by only betting on a single Straight Bet",10,,,486,3229,0
+287057,Lucky Strike,"In Roulette, win by only betting on Green",25,,,511,3229,0
+287058,Play That Funky Music,"At the Slot Machine, win by getting 3 Cherries",5,,2026-09-29 07:01:38,509,3229,0
+287059,Wooow! Grape!,"At the Slot Machine, win by getting 3 Grapes",5,,2026-02-05 06:04:01,1517,3229,0
+287060,Preferably Upside Down,"At the Slot Machine, win by getting 3 69's",10,,2026-10-05 22:38:45,605,3229,0
+287061,Jingle Bells,"At the Slot Machine, win by getting 3 Bells",10,,2026-02-05 06:03:54,1506,3229,0
+287062,If I Was A Rich Man,"At the Slot Machine, win by getting 3 Gold Bars",25,,2026-10-05 22:36:43,389,3229,0
+287063,Spitting Bars,"At the Slot Machine, win by getting 3 Double Gold Bars",25,,,267,3229,0
+287064,Casino Classic,"In Blackjack, win a game",2,,2026-09-29 06:33:05,775,3229,0
+287065,Double Down,"In Blackjack, double down and win that hand",3,,2026-09-29 06:35:04,647,3229,0
+287066,Shortcut,"In Blackjack, win with a Blackjack on your opening hand",5,,2026-09-29 06:33:03,649,3229,0
+287067,Spliced,"In Blackjack, split a hand and win both",10,,,455,3229,0
+287068,Exodia,"In Blackjack, win a game while having 5 cards in your primary hand",25,,,496,3229,0
+287069,Eiffel 65,"At Inside Track, place your bet on the Blue horse and win",2,,2026-10-06 05:46:46,654,3229,0
+287070,Communism,"At Inside Track, place your bet on the Red horse and win",2,,2026-10-06 05:47:04,613,3229,0
+287071,Lightning Speed,"At Inside Track, place your bet on the Yellow horse and win",2,,2026-10-06 05:47:21,620,3229,0
+287072,Diverse Horse,"At Inside Track, place your bet on the Purple horse and win",2,,2026-02-05 05:39:19,644,3229,0
+287073,Horseshoe,"At Inside Track, place your bet on the Teal horse and win",2,,2026-02-05 04:07:21,1077,3229,0
