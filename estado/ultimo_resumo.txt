@@ -1,7 +1,18 @@
 === RESUMO ===
 Jogos que mudaram:
-- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 26 -> 27 de 195 (faltam 168)
-Conquistas novas (1), horário UTC:
-- 2026-12-25 14:59:15 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Stratum (3 pts)
+- Grand Theft Auto: San Andreas: 192 -> 199 de 261 (faltam 62)
+- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 27 -> 31 de 195 (faltam 164)
+Conquistas novas (11), horário UTC:
+- 2026-12-26 01:28:24 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Pizzaboy (3 pts)
+- 2026-12-26 01:31:23 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Faggio (1 pts)
+- 2026-12-26 01:32:10 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · PCJ-600 (1 pts)
+- 2026-12-26 01:40:26 · Grand Theft Auto: San Andreas · Empty The Sach (4 pts)
+- 2026-12-26 01:40:26 · Grand Theft Auto: San Andreas · Fashionista CJ (10 pts)
+- 2026-12-26 01:59:51 · Grand Theft Auto: San Andreas · Clipped Wings (3 pts)
+- 2026-12-26 02:10:03 · Grand Theft Auto: San Andreas · Hyper Hydra (10 pts)
+- 2026-12-26 02:21:42 · Grand Theft Auto: San Andreas · Reunited (5 pts)
+- 2026-12-26 02:22:38 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · S.W.A.T. (5 pts)
+- 2026-12-26 02:55:48 · Grand Theft Auto: San Andreas · Glock Glock 9000 (5 pts)
+- 2026-12-26 03:14:03 · Grand Theft Auto: San Andreas · Saviors (5 pts)
 Nenhum jogo novo.
-Posição no ranking: #13434 de 177712
+Posição no ranking: #13379 de 177790

@@ -35,7 +35,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154969,Flawless Launch Base,[Launch Base] Complete both Acts without losing a Life,10,,,76,516,33
 154970,Flawless Mushroom Valley,[Mushroom Valley] Complete both Acts without losing a Life,5,,,96,516,34
 154971,Flawless Flying Battery,[Flying Battery] Complete both Acts without losing a Life,5,,,65,516,35
-154972,Flawless Sandopolis,[Sandopolis] Complete both Acts without losing a Life,10,,,69,516,36
+154972,Flawless Sandopolis,[Sandopolis] Complete both Acts without losing a Life,10,,,70,516,36
 154973,Flawless Lava Reef,[Lava Reef] Complete both Acts without losing a Life [Must defeat Hot Mobile],10,,,55,516,37
 154974,Zantetsuken,"[Hidden Palace (SK)] As Sonic, complete the Zone without taking any hits in under 95 seconds",3,,,45,516,38
 154975,You're Not Even Good Enough To Be My Fake!,"[Sky Sanctuary] As Sonic, complete the Zone without taking any hits",10,,,40,516,39
@@ -85,7 +85,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155019,Industrial Espionage,"[Oil Ocean 1] As Knuckles, complete the Act without using the D-pad",10,,,21,516,83
 155020,Slick Manoeuvre,"[Oil Ocean 2] As Knuckles, defeat Submarine Mobile II by only attacking while Gliding",5,,,37,516,84
 155021,Fresh Off The Factory Floor,[Metropolis 1] Complete the Act while Invincible,3,,,30,516,85
-155022,Metropolis Mayhem,"[Metropolis 2] As Knuckles, complete the Act without pressing Left or Right",5,,,21,516,86
+155022,Metropolis Mayhem,"[Metropolis 2] As Knuckles, complete the Act without pressing Left or Right",5,,,22,516,86
 155023,Scrapheap Challenge,[Metropolis 3] Break all 6 monitors inside the hidden area,3,,,24,516,87
 155024,Take Me Down To The Genocide City,[Genocide City] Defeat Water Mobile while Invincible,3,,,51,516,88
 155025,"They're Not Badniks, They're Just Built That Way",[Sky Chase] Complete the Zone without destroying a Badnik [No Jump Abilities],5,,,65,516,89
@@ -157,7 +157,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155089,Rings Of Power,Earn a Perfect Bonus in any Act that has 100 or more Rings,10,,,86,516,155
 155090,"Kickin' Ass Fast, Puttin' On A Show",Earn a 10k bonus for destroying a Badnik {Not Marble 2 | Not Launch Base 1},10,,,32,516,156
 155091,"Echidonia, That's What I'm Representing",Earn all 7 Chaos Emeralds,10,,,153,516,157
-155092,The Great Emerald's Power Allows Me To Feel,Earn all 7 Super Emeralds,10,,,57,516,158
+155092,The Great Emerald's Power Allows Me To Feel,Earn all 7 Super Emeralds,10,,,58,516,158
 155093,This Ain't My 1st Time At The Rodeo!,Earn all 7 Chaos Emeralds before entering Labyrinth 2 [Single Session],25,missable,,35,516,159
 155094,This Ain't My 2nd Time At The Rodeo!,Regain all 7 Chaos Emeralds before entering Marble Garden 1 [Single Session],25,missable,,38,516,160
 155095,This Ain't My 3rd Time At The Rodeo!,Earn all 7 Super Emeralds before entering Flying Battery 1 [Single Session],25,missable,,32,516,161
