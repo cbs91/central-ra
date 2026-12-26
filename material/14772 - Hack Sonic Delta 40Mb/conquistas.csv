@@ -75,7 +75,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155009,Sightseeing Flight,"[Neo Green Hill 1] As Knuckles, complete the Act without using the D-pad",5,,,32,516,73
 155010,"It's Over, Eggrobo. I Have The High Ground!","[Neo Green Hill 2] As Knuckles, defeat Hammer Mobile without touching the ground",4,,,46,516,74
 155011,Casino Calamity,[Casino Night 1] Complete the Act without earning any points [No Jump Abilities],25,,,23,516,75
-155012,Geriatric Gambler,"[Casino Night 2] As Knuckles, complete the Act without pressing Left or Right",10,,,22,516,76
+155012,Geriatric Gambler,"[Casino Night 2] As Knuckles, complete the Act without pressing Left or Right",10,,,23,516,76
 155013,Peak Condition,[Hill Top 1] Complete the Act while Invincible [2P Allowed],4,,,32,516,77
 155014,BASE Jumper,"[Hill Top 2] As Knuckles, defeat Submarine Mobile by only attacking while Gliding",4,,,32,516,78
 155015,Cave Conservation,[Dust Hill 1] Complete the Act without destroying a Badnik [No Jump Abilities],10,,,51,516,79
@@ -104,13 +104,13 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155038,Huge Hog,[Launch Base 1] Complete the Act without triggering any alarms [No Jump Abilities],5,,,32,516,102
 155039,FISSION MAILED,"[Launch Base 2] As Knuckles, complete the Act aboard the Death Egg [2P Allowed]",5,,,24,516,103
 155040,"Congratulations, You Played Yourself",[Mushroom Valley 1] Defeat Hey Ho while preparing a Spin Dash [No Flame Barrier],3,,,43,516,104
-155041,Stardew Valley,"[Mushroom Valley 2] As Knuckles, complete the Act without collecting any Rings",25,,,16,516,105
+155041,Stardew Valley,"[Mushroom Valley 2] As Knuckles, complete the Act without collecting any Rings",25,,,17,516,105
 155042,"If You're Strong, You Can Fly","[Flying Battery 1] As Sonic, defeat Gapsule without touching the ground",5,,,25,516,106
 155043,No One Stops Knuckles' Feet,"[Flying Battery 2] As Knuckles, reach the Upper Deck in under 210 seconds",10,,,21,516,107
 155044,Passive Fist,[Sandopolis 1] Defeat Guardian without attacking them [No Jump Abilities],3,,,71,516,108
 155045,Revelry In The Dark,"[Sandopolis 2] As Knuckles, complete the Act without any illumination",10,,,17,516,109
 155046,"My Emerald, My Destiny","[Lava Reef 1] As Knuckles, defy the Rock Drill's pitfall",2,,,29,516,110
-155047,Super Fun Happy Slide,"[Lava Reef 2] As Knuckles, complete the Act without pressing Left or Right",10,,,18,516,111
+155047,Super Fun Happy Slide,"[Lava Reef 2] As Knuckles, complete the Act without pressing Left or Right",10,,,19,516,111
 155048,"Got No Other Options, Only One Thing To Do!",[Lava Reef Boss] Complete the Act without taking any hits [No Jump Abilities | No Flame Barrier],10,,,22,516,112
 155049,I Am Four Parallel Universes Ahead Of You,[Hidden Palace (SK)] Defeat Knuckles while Invincible [2P Allowed],2,,,26,516,113
 155050,The Sky's The Limit,[Sky Sanctuary] Break all 16 Monitors without losing a Life [2P Allowed],5,,,19,516,114
@@ -121,11 +121,11 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155055,2 Minutes To Midnight,[The Doomsday] Complete the Zone in under 120 seconds,5,,,26,516,119
 155056,I Will Burn Like The Brightest Star,"[40Mb] As Sonic, complete each S1&2 Act in under 4 minutes and S3&K Act in under 6 minutes [Must complete The Doomsday | No Save]",100,,,19,516,120
 155057,Foxes Eat Echidnas FYI,"[40Mb] As Knuckles & Tails, complete every Act without a Time Over [No Save]",50,,,27,516,121
-155058,Agile Azure,"[Azure Lake] As Sonic, complete a Lap in under 4 seconds [Time Attack]",4,,,62,516,122
-155059,Flawless Azure Lake,"[Azure Lake] As Sonic, complete the Zone in under 22 seconds [Time Attack]",5,,,61,516,123
+155058,Agile Azure,"[Azure Lake] As Sonic, complete a Lap in under 4 seconds [Time Attack]",4,,,63,516,122
+155059,Flawless Azure Lake,"[Azure Lake] As Sonic, complete the Zone in under 22 seconds [Time Attack]",5,,,62,516,123
 155060,Breakneck Balloon,"[Balloon Park] As Sonic, complete a Lap in under 6 seconds [Time Attack]",4,,,47,516,124
 155061,Flawless Balloon Park,"[Balloon Park] As Sonic, complete the Zone in under 34 seconds [Time Attack]",5,,,40,516,125
-155062,Coursing Chrome,"[Chrome Gadget] As Sonic, complete a Lap in under 7 seconds [Time Attack]",4,,,38,516,126
+155062,Coursing Chrome,"[Chrome Gadget] As Sonic, complete a Lap in under 7 seconds [Time Attack]",4,,,39,516,126
 155063,Flawless Chrome Gadget,"[Chrome Gadget] As Sonic, complete the Zone in under 36 seconds [Time Attack]",5,,,36,516,127
 155064,Double-Time Desert,"[Desert Palace] As Sonic, complete a Lap in under 6 seconds [Time Attack]",4,,,37,516,128
 155065,Flawless Desert Palace,"[Desert Palace] As Sonic, complete the Zone in under 32 seconds [Time Attack]",5,,,39,516,129

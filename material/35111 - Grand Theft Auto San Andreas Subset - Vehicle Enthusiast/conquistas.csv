@@ -4,7 +4,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 550968,Bike,Store a Bike in the garage at the Redsands West Safe House.,1,,,351,1521,51
 550969,BMX,Store a BMX in the garage at the Redsands West Safe House.,1,,,354,1521,52
 550970,Mountain Bike,Store a Mountain Bike in the garage at the Redsands West Safe House.,1,,,346,1521,53
-553308,Coastguard,Strand a Coastguard on the land bridge in Shady Creeks.,3,,,311,1521,101
+553308,Coastguard,Strand a Coastguard on the land bridge in Shady Creeks.,3,,,312,1521,101
 553309,Dinghy,Strand a Dinghy on the land bridge in Shady Creeks.,1,,,333,1521,102
 553310,Jetmax,Strand a Jetmax on the land bridge in Shady Creeks.,3,,,313,1521,103
 553311,Launch,Strand a Launch on the land bridge in Shady Creeks.,5,,,281,1521,104
@@ -24,7 +24,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 551361,Feltzer,Store a Feltzer in the garage at the Palomino Creek Safe House.,1,,,320,1521,158
 551362,Fortune,Store a Fortune in the garage at the Palomino Creek Safe House.,3,,,337,1521,159
 551363,Hermes,Store a Hermes in the garage at the Palomino Creek Safe House.,3,,,336,1521,160
-551364,Hustler,Store a Hustler in the garage at the Palomino Creek Safe House.,3,,,327,1521,161
+551364,Hustler,Store a Hustler in the garage at the Palomino Creek Safe House.,3,,,328,1521,161
 551365,Majestic,Store a Majestic in the garage at the Palomino Creek Safe House.,1,,,322,1521,162
 551366,Manana,Store a Manana in the garage at the Palomino Creek Safe House.,1,,,295,1521,163
 551367,Picador,Store a Picador in the garage at the Palomino Creek Safe House.,3,,,338,1521,164
@@ -49,7 +49,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 553290,Leviathan,Land a Leviathan on top of the helipad at Los Santos Tower.,3,,,337,1521,253
 553291,Maverick,Land a Maverick on top of the north side of the San Fierro Tower.,1,,,337,1521,254
 553292,News Chopper,"""Land"" a News Chopper on top of the Missionary Hill Radio Tower.",5,,,280,1521,255
-553293,Police Maverick,Land a Police Maverick on top of Cock Rock.,1,,,288,1521,256
+553293,Police Maverick,Land a Police Maverick on top of Cock Rock.,1,,,289,1521,256
 553294,Raindance,Land a Raindance next to the stunt ramp at the peak of Mount Chilliad.,1,,,333,1521,257
 553295,Sea Sparrow,Land a Sea Sparrow at the parachute on top of Gant Bridge.,1,,,320,1521,258
 553296,Sparrow,"""Land"" a Sparrow on top of The Big Ear.",1,,,290,1521,259
@@ -75,7 +75,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 551347,Taxi,Store a Taxi in the garage at the Hashbury Safe House.,1,,,362,1521,320
 551348,Tow Truck,Store a Tow Truck in the garage at the Hashbury Safe House.,3,,,309,1521,321
 551349,Tractor,Store a Tractor in the garage at the Hashbury Safe House.,3,,,335,1521,322
-551350,Trashmaster,Store a Trashmaster in the garage at the Hashbury Safe House.,1,,,296,1521,323
+551350,Trashmaster,Store a Trashmaster in the garage at the Hashbury Safe House.,1,,,297,1521,323
 551351,Tug,Store a Tug in the garage at the Hashbury Safe House.,3,,,306,1521,324
 551352,Utility Van,Store a Utility Van in the garage at the Hashbury Safe House.,3,,,323,1521,325
 551353,Yankee,Store a Yankee in the garage at the Hashbury Safe House.,1,,,299,1521,326
@@ -85,8 +85,8 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 551324,Savanna,Store a Savanna in the garage at the Prickle Pine Safe House.,1,,,296,1521,354
 551325,Slamvan,Store a Slamvan in the garage at the Prickle Pine Safe House.,5,,,353,1521,355
 551326,Tahoma,Store a Tahoma in the garage at the Prickle Pine Safe House.,1,,,302,1521,356
-551327,Tornado,Store a Tornado in the garage at the Prickle Pine Safe House.,3,,,290,1521,357
-551328,Voodoo,Store a Voodoo in the garage at the Prickle Pine Safe House.,1,,,312,1521,358
+551327,Tornado,Store a Tornado in the garage at the Prickle Pine Safe House.,3,,,291,1521,357
+551328,Voodoo,Store a Voodoo in the garage at the Prickle Pine Safe House.,1,,,313,1521,358
 551311,BF-400,Store a BF-400 in the garage at the Rockshore West Safe House.,1,,,343,1521,401
 551312,Faggio,Store a Faggio in the garage at the Rockshore West Safe House.,1,,2026-12-26 01:31:23,310,1521,402
 551313,FCR-900,Store a FCR-900 in the garage at the Rockshore West Safe House.,3,,2026-12-24 14:09:14,336,1521,403
@@ -103,52 +103,52 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 551307,Monster,Store a Monster in the garage at the Abandoned AC Tower.,3,,,294,1521,454
 551308,Monster (Yellow Checkered),Store a Monster (Yellow Checkered) in the garage at the Abandoned AC Tower.,5,,,300,1521,455
 551309,Monster (White Checkered),Store a Monster (White Checkered) in the garage at the Abandoned AC Tower.,5,,,271,1521,456
-551310,Quad,Store a Quad in the garage at the Abandoned AC Tower.,1,,,292,1521,457
-551294,AT-400,Enter the AT-400 whilst in Verdant Meadows.,5,,2026-12-21 23:09:46,304,1521,501
-551295,Beagle,Store a Beagle in the hangar at the Abandoned AC Tower.,3,,,303,1521,502
+551310,Quad,Store a Quad in the garage at the Abandoned AC Tower.,1,,,293,1521,457
+551294,AT-400,Enter the AT-400 whilst in Verdant Meadows.,5,,2026-12-21 23:09:46,305,1521,501
+551295,Beagle,Store a Beagle in the hangar at the Abandoned AC Tower.,3,,,304,1521,502
 551296,Cropduster,Store a Cropduster in the hangar at the Abandoned AC Tower.,3,,,300,1521,503
 551297,Dodo,Store a Dodo in the hangar at the Abandoned AC Tower.,1,,,348,1521,504
 551298,Hydra,Store a Hydra in the hangar at the Abandoned AC Tower.,5,,,358,1521,505
 551299,Nevada,Store a Nevada in the hangar at the Abandoned AC Tower.,3,,,316,1521,506
 551300,Rustler,Store a Rustler in the hangar at the Abandoned AC Tower.,1,,2026-12-21 23:10:55,376,1521,507
-551301,Shamal,Store a Shamal in the hangar at the Abandoned AC Tower.,1,,2026-12-21 21:49:25,387,1521,508
+551301,Shamal,Store a Shamal in the hangar at the Abandoned AC Tower.,1,,2026-12-21 21:49:25,388,1521,508
 551302,Skimmer,Store a Skimmer in the hangar at the Abandoned AC Tower.,3,,,301,1521,509
 551303,Stuntplane,Store a Stuntplane in the hangar at the Abandoned AC Tower.,3,,2026-12-24 03:53:19,349,1521,510
-551272,Admiral,Store an Admiral in the garage at the Paradiso Safe House.,1,,,333,1521,551
-551273,Elegant,Store an Elegant in the garage at the Paradiso Safe House.,1,,,354,1521,552
-551274,Emperor,Store an Emperor in the garage at the Paradiso Safe House.,3,,,317,1521,553
-551275,Glendale,Store a Glendale in the garage at the Paradiso Safe House.,1,,,293,1521,554
-551276,Glendale (Junk),Store a Glendale (Junk) in the garage at the Paradiso Safe House.,5,,,333,1521,555
-551277,Greenwood,Store a Greenwood in the garage at the Paradiso Safe House.,1,,,325,1521,556
-551278,Intruder,Store an Intruder in the garage at the Paradiso Safe House.,1,,,302,1521,557
-551279,Merit,Store a Merit in the garage at the Paradiso Safe House.,1,,,305,1521,558
-551280,Nebula,Store a Nebula in the garage at the Paradiso Safe House.,1,,,318,1521,559
-551281,Oceanic,Store an Oceanic in the garage at the Paradiso Safe House.,1,,,286,1521,560
-551282,Perennial,Store a Perennial in the garage at the Paradiso Safe House.,1,,,355,1521,561
-551283,Premier,Store a Premier in the garage at the Paradiso Safe House.,3,,,361,1521,562
-551284,Primo,Store a Primo in the garage at the Paradiso Safe House.,1,,,334,1521,563
-551285,Regina,Store a Regina in the garage at the Paradiso Safe House.,1,,,299,1521,564
-551286,Romero,Store a Romero in the garage at the Paradiso Safe House.,3,,,333,1521,565
-551287,Sentinel,Store a Sentinel in the garage at the Paradiso Safe House.,1,,,327,1521,566
-551288,Solair,Store a Solair in the garage at the Paradiso Safe House.,1,,,315,1521,567
-551289,Stafford,Store a Stafford in the garage at the Paradiso Safe House.,5,,,340,1521,568
-551290,Sunrise,Store a Sunrise in the garage at the Paradiso Safe House.,1,,,329,1521,569
-551291,Vincent,Store a Vincent in the garage at the Paradiso Safe House.,1,,,326,1521,570
-551292,Washington,Store a Washington in the garage at the Paradiso Safe House.,1,,,330,1521,571
-551293,Willard,Store a Willard in the garage at the Paradiso Safe House.,1,,,304,1521,572
-551663,Alpha,Store an Alpha in the garage at the Santa Maria Beach House.,3,,,356,1521,601
-551664,Banshee,Store a Banshee in the garage at the Santa Maria Beach House.,3,,2026-10-01 05:04:32,419,1521,602
-551665,Buffalo,Store a Buffalo in the garage at the Santa Maria Beach House.,3,,2026-09-29 05:34:10,445,1521,603
-551666,Bullet,Store a Bullet in the garage at the Santa Maria Beach House.,3,,,339,1521,604
-551667,Cheetah,Store a Cheetah in the garage at the Santa Maria Beach House.,3,,2026-10-01 02:40:29,405,1521,605
-551668,Comet,Store a Comet in the garage at the Santa Maria Beach House.,3,,,376,1521,606
-551669,Euros,Store a Euros in the garage at the Santa Maria Beach House.,5,,,300,1521,607
-551670,Infernus,Store an Infernus in the garage at the Santa Maria Beach House.,3,,,392,1521,608
-551671,Phoenix,Store a Phoenix in the garage at the Santa Maria Beach House.,3,,,305,1521,609
-551672,Super GT,Store a Super GT in the garage at the Santa Maria Beach House.,3,,2026-09-29 00:18:52,414,1521,610
-551673,Turismo,Store a Turismo in the garage at the Santa Maria Beach House.,3,,,296,1521,611
-551674,Windsor,Store a Windsor in the garage at the Santa Maria Beach House.,3,,,367,1521,612
-551675,ZR-350,Store a ZR-350 in the garage at the Santa Maria Beach House.,3,,2026-02-05 20:24:59,505,1521,613
+551272,Admiral,Store an Admiral in the garage at the Paradiso Safe House.,1,,,334,1521,551
+551273,Elegant,Store an Elegant in the garage at the Paradiso Safe House.,1,,,355,1521,552
+551274,Emperor,Store an Emperor in the garage at the Paradiso Safe House.,3,,,318,1521,553
+551275,Glendale,Store a Glendale in the garage at the Paradiso Safe House.,1,,,294,1521,554
+551276,Glendale (Junk),Store a Glendale (Junk) in the garage at the Paradiso Safe House.,5,,,334,1521,555
+551277,Greenwood,Store a Greenwood in the garage at the Paradiso Safe House.,1,,,326,1521,556
+551278,Intruder,Store an Intruder in the garage at the Paradiso Safe House.,1,,,303,1521,557
+551279,Merit,Store a Merit in the garage at the Paradiso Safe House.,1,,,306,1521,558
+551280,Nebula,Store a Nebula in the garage at the Paradiso Safe House.,1,,,319,1521,559
+551281,Oceanic,Store an Oceanic in the garage at the Paradiso Safe House.,1,,,287,1521,560
+551282,Perennial,Store a Perennial in the garage at the Paradiso Safe House.,1,,,356,1521,561
+551283,Premier,Store a Premier in the garage at the Paradiso Safe House.,3,,,362,1521,562
+551284,Primo,Store a Primo in the garage at the Paradiso Safe House.,1,,,335,1521,563
+551285,Regina,Store a Regina in the garage at the Paradiso Safe House.,1,,,300,1521,564
+551286,Romero,Store a Romero in the garage at the Paradiso Safe House.,3,,,334,1521,565
+551287,Sentinel,Store a Sentinel in the garage at the Paradiso Safe House.,1,,,328,1521,566
+551288,Solair,Store a Solair in the garage at the Paradiso Safe House.,1,,,316,1521,567
+551289,Stafford,Store a Stafford in the garage at the Paradiso Safe House.,5,,,341,1521,568
+551290,Sunrise,Store a Sunrise in the garage at the Paradiso Safe House.,1,,,330,1521,569
+551291,Vincent,Store a Vincent in the garage at the Paradiso Safe House.,1,,,327,1521,570
+551292,Washington,Store a Washington in the garage at the Paradiso Safe House.,1,,,331,1521,571
+551293,Willard,Store a Willard in the garage at the Paradiso Safe House.,1,,,305,1521,572
+551663,Alpha,Store an Alpha in the garage at the Santa Maria Beach House.,3,,,357,1521,601
+551664,Banshee,Store a Banshee in the garage at the Santa Maria Beach House.,3,,2026-10-01 05:04:32,420,1521,602
+551665,Buffalo,Store a Buffalo in the garage at the Santa Maria Beach House.,3,,2026-09-29 05:34:10,446,1521,603
+551666,Bullet,Store a Bullet in the garage at the Santa Maria Beach House.,3,,,340,1521,604
+551667,Cheetah,Store a Cheetah in the garage at the Santa Maria Beach House.,3,,2026-10-01 02:40:29,406,1521,605
+551668,Comet,Store a Comet in the garage at the Santa Maria Beach House.,3,,,377,1521,606
+551669,Euros,Store a Euros in the garage at the Santa Maria Beach House.,5,,,301,1521,607
+551670,Infernus,Store an Infernus in the garage at the Santa Maria Beach House.,3,,,393,1521,608
+551671,Phoenix,Store a Phoenix in the garage at the Santa Maria Beach House.,3,,,306,1521,609
+551672,Super GT,Store a Super GT in the garage at the Santa Maria Beach House.,3,,2026-09-29 00:18:52,415,1521,610
+551673,Turismo,Store a Turismo in the garage at the Santa Maria Beach House.,3,,,297,1521,611
+551674,Windsor,Store a Windsor in the garage at the Santa Maria Beach House.,3,,,368,1521,612
+551675,ZR-350,Store a ZR-350 in the garage at the Santa Maria Beach House.,3,,2026-02-05 20:24:59,506,1521,613
 551676,Huntley,Store a Huntley in the garage at the El Corona Safe House.,1,,2026-11-18 00:54:06,332,1521,651
 551677,Landstalker,Store a Landstalker in the garage at the El Corona Safe House.,1,,,346,1521,652
 551678,Mesa,Store a Mesa in the garage at the El Corona Safe House.,5,,,347,1521,653
@@ -179,12 +179,12 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 551836,Walton,Store a Walton in the garage at the Fort Carson Safe House.,1,,,338,1521,765
 551835,Yosemite,Store a Yosemite in the garage at the Fort Carson Safe House.,1,,,312,1521,766
 551837,Combine Harvester,Store a Combine Harvester in the hangar at the Abandoned AC Tower.,5,,,276,1521,801
-551838,Dumper,Store a Dumper in the hangar at the Abandoned AC Tower.,5,,,304,1521,802
+551838,Dumper,Store a Dumper in the hangar at the Abandoned AC Tower.,5,,,305,1521,802
 551828,Hotdog,Store a Hotdog in the hangar at the Abandoned AC Tower.,3,,,317,1521,803
 551839,Bloodring Banger,Store a Bloodring Banger in the garage at The Johnson House.,5,,,304,1521,851
 551840,Hotknife,Store a Hotknife in the garage at The Johnson House.,5,,,312,1521,852
 551841,Hotring Racer,Store a Hotring Racer in the garage at The Johnson House.,5,,2026-09-29 03:23:33,407,1521,853
-551842,Kart,Store a Kart in the garage at The Johnson House.,5,,,302,1521,854
+551842,Kart,Store a Kart in the garage at The Johnson House.,5,,,303,1521,854
 551843,Vortex,Store a Vortex in the garage at The Johnson House.,5,,,291,1521,855
 553297,Articulated Trailer,Store an Articulated Trailer in the hangar at the Abandoned AC Tower.,5,,,276,1521,901
 553298,Articulated Trailer (Hopper),Store an Articulated Trailer (Hopper) in the hangar at the Abandoned AC Tower.,5,,,274,1521,902
@@ -193,4 +193,4 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 553301,Baggage Box (Open),Store a Baggage Box (Open) in the hangar at the Abandoned AC Tower.,5,,2026-12-25 05:33:32,280,1521,905
 553302,Farm Plow,Store a Farm Plow in the hangar at the Abandoned AC Tower.,5,,2026-12-25 05:33:32,274,1521,906
 551820,Petrol Tanker,Store a Petrol Tanker in the hangar at the Abandoned AC Tower.,5,,,301,1521,907
-553303,Tug Stairs,Store a Tug Stairs in the hangar at the Abandoned AC Tower.,5,,2026-12-25 05:33:32,286,1521,908
+553303,Tug Stairs,Store a Tug Stairs in the hangar at the Abandoned AC Tower.,5,,2026-12-25 05:33:32,287,1521,908
