@@ -1,6 +1,6 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 98267,Collect 10 Tapes (Tony Hawk),Collect 10 Tapes with Tony Hawk,3,,2026-11-24 04:15:35,1953,7613,0
-98268,Collect 20 Tapes (Tony Hawk),Collect 20 Tapes with Tony Hawk,5,,2026-12-15 01:32:32,1139,7613,0
+98268,Collect 20 Tapes (Tony Hawk),Collect 20 Tapes with Tony Hawk,5,,2026-12-15 01:32:32,1140,7613,0
 98269,Collect All Tapes (Tony Hawk),Collect all 30 Tapes with Tony Hawk,5,,2026-12-15 02:11:32,764,7613,0
 98272,Gold Medal Chicago Skate Park (Tony Hawk),Win a Gold Medal at the Chicago Skate Park with Tony Hawk,5,,2026-11-24 04:26:15,1401,7613,0
 98275,Gold Medal Burnside Skate Park (Tony Hawk),Win a Gold Medal at the Burnside Skate Park with Tony Hawk,5,,2026-12-15 01:49:58,879,7613,0
@@ -69,7 +69,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155207,School 30k [Career Mode or Single Session],"Score 30,000 points at School in a single run.",5,,2024-09-11 03:46:26,1799,7613,0
 155208,Mall 40k [Career Mode or Single Session],"Score 40,000 points at the Mall in a single run.",5,,2024-09-11 04:07:53,1002,7613,0
 155209,Skate Park 50k [Career Mode or Single Session],"Score 50,000 points at the Skate Park in a single run.",5,,2024-09-11 14:07:49,741,7613,0
-155210,Downtown 60k [Career Mode or Single Session],"Score 60,000 points on Downtown in a single run.",5,,2024-09-11 14:28:13,595,7613,0
+155210,Downtown 60k [Career Mode or Single Session],"Score 60,000 points on Downtown in a single run.",5,,2024-09-11 14:28:13,596,7613,0
 155211,Downhill Jam 70k [Career Mode or Single Session],"Score 70,000 points on the Downhill Jam in a single run.",10,,2026-12-15 19:16:31,480,7613,0
 155212,Burnside 80k [Career Mode or Single Session],"Score 80,000 points on Burnside in a single run.",10,,,383,7613,0
 155213,Streets 90k [Career Mode or Single Session],"Score 90,000 points on the Streets in a single run.",10,,2024-09-11 14:44:13,383,7613,0

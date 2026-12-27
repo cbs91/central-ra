@@ -1,13 +1,8 @@
 === RESUMO ===
 Jogos que mudaram:
-- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 32 -> 33 de 195 (faltam 162)
-- Grand Theft Auto: San Andreas: 206 -> 211 de 261 (faltam 50) · novo prêmio: zerado (HC)
-Conquistas novas (6), horário UTC:
-- 2026-12-27 19:05:14 · Grand Theft Auto: San Andreas · Preparing The Ring (5 pts)
-- 2026-12-27 19:49:45 · Grand Theft Auto: San Andreas · A Crack Fortress in Return for a Slightly Better Fire Truck (3 pts)
-- 2026-12-27 20:03:07 · Grand Theft Auto: San Andreas · Remember The Name (10 pts)
-- 2026-12-27 20:09:20 · Grand Theft Auto: San Andreas · Photographic Memory (10 pts)
-- 2026-12-27 20:25:13 · Grand Theft Auto: San Andreas · Grove Street, Home (10 pts)
-- 2026-12-27 20:30:00 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Sadler (1 pts)
+- Grand Theft Auto: San Andreas: 211 -> 213 de 261 (faltam 48)
+Conquistas novas (2), horário UTC:
+- 2026-12-27 21:19:43 · Grand Theft Auto: San Andreas · Paying Off The Faggio (10 pts)
+- 2026-12-27 21:19:43 · Grand Theft Auto: San Andreas · Hunted Down (25 pts)
 Nenhum jogo novo.
-Posição no ranking: #13242 de 177989
+Posição no ranking: #13216 de 177996

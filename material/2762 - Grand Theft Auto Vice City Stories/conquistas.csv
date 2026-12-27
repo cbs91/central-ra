@@ -1,7 +1,7 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336202,"Oh Mary, Quite Contrary",Finish Conduct Unbecoming,5,progression,2023-08-22 05:55:57,2401,7351,1
-336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1392,7351,2
-336204,"Loud and Clear, Boss",Finish Got Protection?,10,progression,2023-08-24 05:22:43,1427,7351,3
+336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1393,7351,2
+336204,"Loud and Clear, Boss",Finish Got Protection?,10,progression,2023-08-24 05:22:43,1428,7351,3
 336205,"I'm your gang boss now, Honey","Finish To Victor, the Spoils",10,progression,2023-08-24 06:15:23,1345,7351,4
 336206,How was I to Know Better?,Finish Robbing the Cradle,5,progression,2023-08-24 06:43:02,1112,7351,5
 336207,"Lance T. Vance, T For Trust",Finish The Audition,5,progression,2023-08-24 06:53:09,1073,7351,6
@@ -10,10 +10,10 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336210,You passed stupid and kept on going,Finish Where it Hurts Most,10,progression,2023-08-28 01:03:03,707,7351,9
 336211,Family Is What Matters,Finish Light My Pyre,10,progression,2023-09-01 03:16:32,648,7351,10
 336212,"I Love You Man, Like a Son, or a Dog",Finish Havana Good Time,10,progression,2023-08-25 02:42:24,1041,7351,11
-336213,"What's Popping, Partner?",Finish The Bum Deal,10,progression,2023-08-25 03:45:22,983,7351,12
+336213,"What's Popping, Partner?",Finish The Bum Deal,10,progression,2023-08-25 03:45:22,984,7351,12
 336214,Too Much Love in the Air,Finish Kill Phil: Part 2,10,progression,2023-08-26 07:00:48,723,7351,13
 336215,"Once You've Been With Reni, Nothing Compares",Finish In the Air Tonight,5,progression,2023-08-28 02:52:54,669,7351,14
-336216,"Gracias, Señor!",Finish High Wire,10,progression,2023-08-28 01:18:39,764,7351,15
+336216,"Gracias, Señor!",Finish High Wire,10,progression,2023-08-28 01:18:39,765,7351,15
 336217,"You're Done, You're Obsolete",Finish Burning Bridges,5,progression,2023-08-28 01:30:00,695,7351,16
 336218,"Si, Si...No problem",Finish Farewell To Arms,10,progression,2023-08-26 07:58:40,699,7351,17
 336219,That's Why I Killed My Brother,Finish Domo Arigato Domestoboto,10,progression,2023-08-28 02:33:36,679,7351,18
@@ -39,7 +39,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336251,"Hello, You Fool, I'll Crush You",Complete Crash! and Rush!,5,,2023-08-27 23:01:12,310,7351,53
 336324,C'Mon Join the Joyride,Cause $3000 worth of damage during Crash!,5,,2023-09-06 04:01:04,262,7351,54
 336325,Be a Joyrider,Cause $3000 worth of damage during Rush!,5,,2023-09-06 04:20:27,281,7351,55
-336231,Beat Them,Unlock the Hired Muscle outfit,3,,2023-08-24 06:55:54,1003,7351,56
+336231,Beat Them,Unlock the Hired Muscle outfit,3,,2023-08-24 06:55:54,1004,7351,56
 336232,Shady Business,Unlock the Repo-Man outfit,3,,2023-08-24 06:54:12,1021,7351,57
 336233,Pimp My Vic,Unlock the Leisure outfit,3,,2023-08-24 06:57:11,995,7351,58
 336234,Running Wild,Unlock the Tracksuit outfit,3,,2023-08-25 05:29:30,828,7351,59
@@ -129,7 +129,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336258,50 Decision Street,Burst 50 Red Balloons,5,,2023-08-23 03:12:56,555,7351,143
 336259,60 Ministers Meet,Burst 60 Red Balloons,5,,2023-08-23 03:30:52,539,7351,144
 336260,70 Dreams I Have Had,Burst 70 Red Balloons,5,,2023-08-23 03:40:54,533,7351,145
-336261,80 Knights of the Air,Burst 80 Red Balloons,5,,2023-08-23 04:00:41,523,7351,146
+336261,80 Knights of the Air,Burst 80 Red Balloons,5,,2023-08-23 04:00:41,524,7351,146
 336262,90 Scramble in the Summer Sky,Burst 90 Red Balloons,5,,2023-08-23 04:06:16,522,7351,147
 336263,As 99 Red Balloons Go By,Burst 99 Red Balloons,5,,2023-08-23 04:13:21,518,7351,148
 336244,Now in the Street There Is Violence,Complete all 35 rampages,25,,2023-08-24 02:31:51,405,7351,149
@@ -139,14 +139,14 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336371,Charred Cholo,Get a PP Cholo Sabre after finishing 'Cholo Victory',5,missable,2026-11-30 02:33:40,387,7351,160
 336372,Don't Give It to the Drunkard,Get a BP/PP Barracks OL from 'Truck Stop',4,missable,2026-11-30 02:45:23,354,7351,161
 336373,I Got Protection Now,"Get a PP Admiral from 'Truck Stop', then convert it to a EP/PP Admiral in 'Got Protection?'",10,missable,2026-11-30 03:47:35,316,7351,162
-336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,341,7351,163
+336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,342,7351,163
 336375,'Cause That's My Fun Day,Get a FP/PP Black Quad from 'When Funday Comes',5,missable,2026-11-30 04:40:55,333,7351,164
 336376,Should Have Run When You Could,Get an H Bobcat after finishing 'Takin' Out the White-Trash',5,missable,2026-11-30 05:07:31,348,7351,165
 336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1057,7351,166
 336378,That Ain't Workin',Get a FP Cream Pony from 'Money for Nothing',1,missable,2023-08-24 07:04:50,383,7351,167
 336379,That's the Way You Do It,Get a PP Light Blue Pony after finishing 'Money for Nothing',3,missable,2023-08-24 07:14:32,408,7351,168
 336380,Ebony and White Cream,Get a White Comet after finishing 'Leap and Bound',2,missable,2023-08-25 03:37:54,476,7351,169
-336381,I Said Methaphoricaly!,Get a UH 1.8 Ventoso after finishing 'The Bum Deal',2,missable,2023-08-25 03:45:22,372,7351,170
+336381,I Said Methaphoricaly!,Get a UH 1.8 Ventoso after finishing 'The Bum Deal',2,missable,2023-08-25 03:45:22,373,7351,170
 336383,Dawn of the Ventoso,Get a H/UH 1.5 Ventoso after finishing 'Brawn of the Dead',5,missable,2026-11-30 15:55:35,306,7351,172
 336384,"Jetmax, the Ultimate in Armored Boats",Get a EP/BP/FP/DP/H Jetmax after finishing 'The Colonel's Coke',2,missable,2026-11-30 20:25:25,282,7351,173
 336385,Something Happened on the Way to Hotel,"During 'Kill Phil', end the mission with 95% or more of the black limo's durability",5,missable,2023-08-26 05:51:32,372,7351,174
@@ -160,9 +160,9 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336269,Are You Somewhere Feeling Lonely?,Find the Easter Egg #5,1,,2023-09-30 01:40:29,307,7351,182
 336270,Or Is Someone Looking For You?,Find the Easter Egg #6,1,,2023-09-30 01:43:24,359,7351,183
 336271,'Cause I Wonder Where You Are,Find the Easter Egg #7,1,,2023-09-30 01:45:34,349,7351,184
-336272,And I Wonder What You Do,Find the Easter Egg #8,1,,2023-09-30 01:49:20,317,7351,185
+336272,And I Wonder What You Do,Find the Easter Egg #8,1,,2023-09-30 01:49:20,318,7351,185
 336273,But Let Me Start by Saying,Find the Easter Egg #9,1,,2023-09-30 01:52:44,328,7351,186
-336274,I Found You,Find the Easter Egg #10,1,,2023-08-23 03:58:26,844,7351,187
+336274,I Found You,Find the Easter Egg #10,1,,2023-08-23 03:58:26,846,7351,187
 336275,And You Too,Find the Easter Egg #11,1,,2023-08-23 00:43:21,408,7351,188
 336276,But Not You,Find the 'Nothing Here' message,1,,2023-09-30 01:25:59,362,7351,189
 336277,"I Can Phil It, Collin in the Air Tonight",You saved Phil Collins! Now pay your entrance and enjoy the concert,1,,2023-09-06 03:42:14,421,7351,190
