@@ -1,6 +1,6 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154936,"Wait, That's Illegal","This set disallows Transformations, Cheats and 2P Controls. You must reset your game to re-activate achievements unless noted in the descriptions",0,,,219,516,0
-154937,South Island Refined,[Sonic 1] Complete every Act [Transformations and 2P Allowed],10,progression,,244,516,1
+154937,South Island Refined,[Sonic 1] Complete every Act [Transformations and 2P Allowed],10,progression,,245,516,1
 154938,West Side Island Revived,[Sonic 2] Complete every Act [Transformations and 2P Allowed],10,progression,,162,516,2
 154939,Angel Island Revised,[Sonic 3] Complete every Act [Transformations and 2P Allowed],10,progression,,114,516,3
 154940,SEGA Saga Survived,[40Mb] Complete every Act [Transformations and 2P Allowed],50,win_condition,,111,516,4
@@ -8,7 +8,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154942,Flawless Marble,[Marble] Complete all three Acts without losing a Life,5,,,240,516,6
 154943,Flawless Spring Yard,[Spring Yard] Complete all three Acts without losing a Life,5,,,218,516,7
 154944,Flawless Labyrinth,[Labyrinth] Complete all three Acts without losing a Life,10,,,167,516,8
-154945,Flawless Star Light,[Star Light] Complete all three Acts without losing a Life,5,,,183,516,9
+154945,Flawless Star Light,[Star Light] Complete all three Acts without losing a Life,5,,,184,516,9
 154946,Flawless Scrap Brain,[Scrap Brain] Complete all three Acts without losing a Life,10,,,130,516,10
 154947,Skinner Boxed In,"[Final] As Sonic, complete the Zone without taking any hits [No Spin Dashing]",5,,,132,516,11
 154948,Flawless Emerald Hill,[Emerald Hill] Complete both Acts without losing a Life,5,,,220,516,12
