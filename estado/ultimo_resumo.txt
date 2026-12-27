@@ -1,4 +1,13 @@
 === RESUMO ===
-Nenhum jogo mudou.
+Jogos que mudaram:
+- Grand Theft Auto: San Andreas: 199 -> 204 de 261 (faltam 57)
+- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 31 -> 32 de 195 (faltam 163)
+Conquistas novas (6), horário UTC:
+- 2026-12-26 22:31:57 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Sultan (3 pts)
+- 2026-12-26 23:16:58 · Grand Theft Auto: San Andreas · Climbing The Charts (5 pts)
+- 2026-12-26 23:54:46 · Grand Theft Auto: San Andreas · Crane Operator (10 pts)
+- 2026-12-27 00:48:43 · Grand Theft Auto: San Andreas · Mother Trucker (25 pts)
+- 2026-12-27 01:03:32 · Grand Theft Auto: San Andreas · From Zero To Hero (10 pts)
+- 2026-12-27 01:29:22 · Grand Theft Auto: San Andreas · It Ain't Much, But It's Honest Work (25 pts)
 Nenhum jogo novo.
-Posição no ranking: #13381 de 177819
+Posição no ranking: #13280 de 177872

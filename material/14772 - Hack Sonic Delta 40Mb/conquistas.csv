@@ -7,7 +7,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154941,Flawless Green Hill,[Green Hill] Complete all three Acts without losing a Life,5,,2024-12-17 01:26:54,353,516,5
 154942,Flawless Marble,[Marble] Complete all three Acts without losing a Life,5,,,240,516,6
 154943,Flawless Spring Yard,[Spring Yard] Complete all three Acts without losing a Life,5,,,218,516,7
-154944,Flawless Labyrinth,[Labyrinth] Complete all three Acts without losing a Life,10,,,166,516,8
+154944,Flawless Labyrinth,[Labyrinth] Complete all three Acts without losing a Life,10,,,167,516,8
 154945,Flawless Star Light,[Star Light] Complete all three Acts without losing a Life,5,,,183,516,9
 154946,Flawless Scrap Brain,[Scrap Brain] Complete all three Acts without losing a Life,10,,,130,516,10
 154947,Skinner Boxed In,"[Final] As Sonic, complete the Zone without taking any hits [No Spin Dashing]",5,,,132,516,11
@@ -124,9 +124,9 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155058,Agile Azure,"[Azure Lake] As Sonic, complete a Lap in under 4 seconds [Time Attack]",4,,,63,516,122
 155059,Flawless Azure Lake,"[Azure Lake] As Sonic, complete the Zone in under 22 seconds [Time Attack]",5,,,62,516,123
 155060,Breakneck Balloon,"[Balloon Park] As Sonic, complete a Lap in under 6 seconds [Time Attack]",4,,,47,516,124
-155061,Flawless Balloon Park,"[Balloon Park] As Sonic, complete the Zone in under 34 seconds [Time Attack]",5,,,40,516,125
+155061,Flawless Balloon Park,"[Balloon Park] As Sonic, complete the Zone in under 34 seconds [Time Attack]",5,,,41,516,125
 155062,Coursing Chrome,"[Chrome Gadget] As Sonic, complete a Lap in under 7 seconds [Time Attack]",4,,,39,516,126
-155063,Flawless Chrome Gadget,"[Chrome Gadget] As Sonic, complete the Zone in under 36 seconds [Time Attack]",5,,,36,516,127
+155063,Flawless Chrome Gadget,"[Chrome Gadget] As Sonic, complete the Zone in under 36 seconds [Time Attack]",5,,,37,516,127
 155064,Double-Time Desert,"[Desert Palace] As Sonic, complete a Lap in under 6 seconds [Time Attack]",4,,,37,516,128
 155065,Flawless Desert Palace,"[Desert Palace] As Sonic, complete the Zone in under 32 seconds [Time Attack]",5,,,39,516,129
 155066,Energetic Endless,"[Endless Mine] As Sonic, complete a Lap in under 8 seconds [Time Attack]",4,,,32,516,130
