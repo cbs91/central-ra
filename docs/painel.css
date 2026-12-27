@@ -219,6 +219,9 @@ details.mc-grupo[open] > summary { margin-bottom: 10px; }
 @media print{.rc::before,.rc::after,.rc-faixa{display:none}}
 .rc.rc-calmo::after,.rc.rc-calmo h2,.rc.rc-calmo .rc-top h1,.rc.rc-calmo .rc-faixa-in{animation:none}
 .rc-anim{font:inherit;font-size:11px;text-transform:uppercase;letter-spacing:.08em;background:var(--color-bg);color:var(--color-fg);border:2px solid var(--color-fg);padding:6px 10px;cursor:pointer;margin-left:auto;min-height:32px}
+.rc-atualizar{display:inline-flex;align-items:center;box-sizing:border-box;text-decoration:none;font-weight:700}
+.rc-atualizar:hover{background:var(--color-fg);color:var(--color-bg)}
+.rc-atualizar+.rc-anim{margin-left:0}
 .rc-anim[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg)}
 #m-tabela th[data-field],#z-tabela th[data-field],#p-tabela th[data-field]{cursor:pointer}
 .rc th.ord-asc::after{content:" ▲";color:var(--rc-acc)}
