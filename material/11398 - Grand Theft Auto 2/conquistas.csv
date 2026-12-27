@@ -15,7 +15,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 136636,Start a Gang War!,Complete Loonies Mission 7 on Downtown District after finishing the previous 6 missions.,10,,2022-02-20 23:42:32,155,4702,0
 136637,Cop Car Crush!,Complete Zaibatsu Mission 1 on Downtown District,2,,2022-02-19 23:07:12,569,4702,0
 136638,Drug Dealing!,Complete Zaibatsu Mission 2 on Downtown District,5,,2022-02-19 23:10:55,394,4702,0
-136639,Kill Loonies!,Complete Zaibatsu Mission 3 on Downtown District,5,,2022-02-20 04:50:20,195,4702,0
+136639,Kill Loonies!,Complete Zaibatsu Mission 3 on Downtown District,5,,2022-02-20 04:50:20,196,4702,0
 136640,Yutes Must Die!,Complete Zaibatsu Mission 4 on Downtown District,5,,2022-02-20 02:24:43,227,4702,0
 136641,Big Bank Job!,Complete Zaibatsu Mission 5 on Downtown District,5,,2022-02-20 05:10:34,174,4702,0
 136642,Armored Cars!,Complete Zaibatsu Mission 6 on Downtown District,10,,2022-02-21 00:57:37,147,4702,0
@@ -101,5 +101,5 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155144,Bonus H Cleared,Kill at least 90 targets on the eighth bonus level,10,,,39,4702,0
 155145,Bonus I Cleared,Kill at least 90 targets on the ninth bonus level,10,,2026-12-15 20:35:49,38,4702,0
 155148,Back-To-Front Bonus,Drive backwards with wanted level of 4 or more for enough time,5,,2026-12-02 17:05:51,83,4702,0
-155149,Accuracy Bonus,Shoot pedestrian 25 times with bullets or rockets without missing,5,,2026-12-02 15:57:33,157,4702,0
-155150,Car Jacka,Steal 75 Cars in one session without saving,5,,2022-02-20 00:52:00,94,4702,0
+155149,Accuracy Bonus,Shoot pedestrian 25 times with bullets or rockets without missing,5,,2026-12-02 15:57:33,158,4702,0
+155150,Car Jacka,Steal 75 Cars in one session without saving,5,,2022-02-20 00:52:00,95,4702,0
