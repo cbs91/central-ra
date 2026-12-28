@@ -6,14 +6,14 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155102,SEGA Saga Shattered,"Sonic K: As Sonic, complete every Act without taking any hits",100,,,10,54,4
 155103,Brilliant Green Hill,Green Hill: Complete all three Acts without taking any hits [No Jump Abilities],10,,,42,54,5
 155104,Brilliant Marble,Marble: Complete all three Acts without taking any hits [No Jump Abilities],10,,,28,54,6
-155105,Brilliant Spring Yard,Spring Yard: Complete all three Acts without taking any hits [No Jump Abilities],10,,,31,54,7
+155105,Brilliant Spring Yard,Spring Yard: Complete all three Acts without taking any hits [No Jump Abilities],10,,,32,54,7
 155106,Brilliant Labyrinth,Labyrinth: Complete all three Acts without taking any hits [No Jump Abilities],25,,,25,54,8
 155107,Brilliant Star Light,Star Light: Complete all three Acts without taking any hits [No Jump Abilities],10,,,27,54,9
-155108,Brilliant Scrap Brain,Scrap Brain: Complete all three Acts without taking any hits [No Jump Abilities],25,,,22,54,10
+155108,Brilliant Scrap Brain,Scrap Brain: Complete all three Acts without taking any hits [No Jump Abilities],25,,,23,54,10
 155109,Brilliant Emerald Hill,Emerald Hill: Complete both Acts without taking any hits [No Jump Abilities],10,,,23,54,11
 155110,Brilliant Winter Hill,Winter Hill: Complete both Acts without taking any hits [No Jump Abilities],10,,,17,54,12
 155111,Brilliant Wood,Wood: Complete both Acts without taking any hits [No Jump Abilities],10,,,21,54,13
-155112,Brilliant Sand Shower,Sand Shower: Complete both Acts without taking any hits [No Jump Abilities],25,,,18,54,14
+155112,Brilliant Sand Shower,Sand Shower: Complete both Acts without taking any hits [No Jump Abilities],25,,,19,54,14
 155113,Brilliant Chemical Plant,Chemical Plant: Complete both Acts without taking any hits [No Jump Abilities],10,,,21,54,15
 155114,Brilliant Neo Green Hill,Neo Green Hill: Complete both Acts without taking any hits [No Jump Abilities],10,,,19,54,16
 155115,Brilliant Casino Night,Casino Night: Complete both Acts without taking any hits [No Jump Abilities],10,,,18,54,17
@@ -31,7 +31,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155127,Brilliant Mushroom Valley,Mushroom Valley: Complete both Acts without taking any hits [No Jump Abilities],10,,,13,54,29
 155128,Brilliant Flying Battery,Flying Battery: Complete both Acts without taking any hits [No Jump Abilities],10,,,11,54,30
 155129,Brilliant Sandopolis,Sandopolis: Complete both Acts without taking any hits [No Jump Abilities],25,,,10,54,31
-155130,Brilliant Lava Reef,"Lava Reef: Complete both Acts without taking any hits [No Jump Abilities, must defeat Hot Mobile]",50,,,13,54,32
+155130,Brilliant Lava Reef,"Lava Reef: Complete both Acts without taking any hits [No Jump Abilities, must defeat Hot Mobile]",50,,,14,54,32
 155131,Brilliant Death Egg,Death Egg (SK): Complete both Acts without taking any hits [No Jump Abilities],50,,,10,54,33
 155132,Live And Learn,"40Mb: As Sonic, complete every Act without losing a Life [Must complete The Doomsday]",100,,,10,54,34
 155133,Believe In Myself,"40Mb: As Tails, complete every Act without losing a Life",100,,,11,54,35

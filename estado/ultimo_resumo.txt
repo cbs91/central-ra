@@ -1,8 +1,20 @@
 === RESUMO ===
 Jogos que mudaram:
-- Grand Theft Auto: San Andreas: 211 -> 213 de 261 (faltam 48)
-Conquistas novas (2), horário UTC:
-- 2026-12-27 21:19:43 · Grand Theft Auto: San Andreas · Paying Off The Faggio (10 pts)
-- 2026-12-27 21:19:43 · Grand Theft Auto: San Andreas · Hunted Down (25 pts)
+- Grand Theft Auto: San Andreas: 213 -> 217 de 261 (faltam 44)
+- Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast]: 33 -> 42 de 195 (faltam 153)
+Conquistas novas (13), horário UTC:
+- 2026-12-28 01:30:36 · Grand Theft Auto: San Andreas · Speed Devil (5 pts)
+- 2026-12-28 01:44:44 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Yankee (1 pts)
+- 2026-12-28 01:45:35 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Taxi (1 pts)
+- 2026-12-28 01:47:31 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Cabbie (1 pts)
+- 2026-12-28 01:52:56 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Utility Van (3 pts)
+- 2026-12-28 01:57:53 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Raindance (1 pts)
+- 2026-12-28 02:00:17 · Grand Theft Auto: San Andreas · Oh Baby, A Triple! (3 pts)
+- 2026-12-28 02:03:33 · Grand Theft Auto: San Andreas · Mount Chiliad Climber (10 pts)
+- 2026-12-28 02:12:10 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Hotknife (5 pts)
+- 2026-12-28 02:18:37 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Kart (5 pts)
+- 2026-12-28 02:22:00 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Picador (3 pts)
+- 2026-12-28 02:29:15 · Grand Theft Auto: San Andreas [Subset - Vehicle Enthusiast] · Perennial (1 pts)
+- 2026-12-28 02:46:39 · Grand Theft Auto: San Andreas · Red Collar Job (10 pts)
 Nenhum jogo novo.
-Posição no ranking: #13216 de 177996
+Posição no ranking: #13154 de 178079
