@@ -39,7 +39,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154973,Flawless Lava Reef,[Lava Reef] Complete both Acts without losing a Life [Must defeat Hot Mobile],10,,,55,517,37
 154974,Zantetsuken,"[Hidden Palace (SK)] As Sonic, complete the Zone without taking any hits in under 95 seconds",3,,,45,517,38
 154975,You're Not Even Good Enough To Be My Fake!,"[Sky Sanctuary] As Sonic, complete the Zone without taking any hits",10,,,40,517,39
-154976,Chuckleduster,"[Sky Sanctuary] As Knuckles, complete the Zone without taking any hits [No Spin Dashing]",5,,,34,517,40
+154976,Chuckleduster,"[Sky Sanctuary] As Knuckles, complete the Zone without taking any hits [No Spin Dashing]",5,,,35,517,40
 154977,Flawless Death Egg,[Death Egg (SK)] Complete both Acts without losing a Life,10,,,45,517,41
 154978,Ultimate Life Form,[The Doomsday] Complete the Zone without taking any unnecessary hits,10,,,19,517,42
 154979,Always Remember Your Roots,"[40Mb] As Sonic, complete every Act without losing more than 3 Lives [Must complete The Doomsday | No Save]",100,,,18,517,43
@@ -47,19 +47,19 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154981,Hold Right To Win,[Green Hill 2] Complete the entire Act without releasing Right [No Jump Abilities],4,,,73,517,45
 154982,The New Porcupine On The Block,"[Green Hill 3] As Knuckles, defeat Hammerball Mobile in under 40 seconds",10,,,44,517,46
 154983,Was It Worth It?,[Marble 1] Collect the hidden Invincibility powerup [2P Allowed],1,,,143,517,47
-154984,Every Second Feels Like An Hour,"[Marble 2] As Knuckles, complete the Act in under 24 seconds",4,,,30,517,48
+154984,Every Second Feels Like An Hour,"[Marble 2] As Knuckles, complete the Act in under 24 seconds",4,,,31,517,48
 154985,Short Cuts Make Long Delays,"[Marble 3] As Knuckles, defeat Fireball Mobile in under 60 seconds",10,,,25,517,49
-154986,Every Little Thing I Do,"[Spring Yard 1] As Knuckles, complete the Act in under 52 seconds",10,,,40,517,50
-154987,Never Seems Enough For You,"[Spring Yard 2] As Knuckles, complete the Act in under 35 seconds",10,,,22,517,51
+154986,Every Little Thing I Do,"[Spring Yard 1] As Knuckles, complete the Act in under 52 seconds",10,,,41,517,50
+154987,Never Seems Enough For You,"[Spring Yard 2] As Knuckles, complete the Act in under 35 seconds",10,,,23,517,51
 154988,You Don't Want To Lose It Again,"[Spring Yard 3] Complete all three Acts without earning more than 1,000 points [No Jump Abilities]",50,,,24,517,52
-154989,Hydrophobia,"[Labyrinth 1] As Knuckles, complete the Act in under 45 seconds",10,,,41,517,53
+154989,Hydrophobia,"[Labyrinth 1] As Knuckles, complete the Act in under 45 seconds",10,,,42,517,53
 154990,Waste Of Breath,"[Labyrinth 2] As Sonic, complete the Act without collecting an Air Bubble [No Aqua Barrier]",10,,,56,517,54
-154991,Cruel And Unusual Punishment,"[Labyrinth 3] As Knuckles, defeat Egg Mobile before it turns to flee",10,,,21,517,55
-154992,Make Way For DLC!,[Star Light 1] Collect the hidden Speed Shoes powerup [2P Allowed],1,,,46,517,56
-154993,Faster Than The Speed Of Night,"[Star Light 2] As Knuckles, complete the Act in under 30 seconds",10,,,26,517,57
+154991,Cruel And Unusual Punishment,"[Labyrinth 3] As Knuckles, defeat Egg Mobile before it turns to flee",10,,,22,517,55
+154992,Make Way For DLC!,[Star Light 1] Collect the hidden Speed Shoes powerup [2P Allowed],1,,,47,517,56
+154993,Faster Than The Speed Of Night,"[Star Light 2] As Knuckles, complete the Act in under 30 seconds",10,,,27,517,57
 154994,Return To Sender,[Star Light 3] Defeat Mine Mobile by only attacking it indirectly [No Jump Abilities],4,,,75,517,58
-154995,"42: The Answer To Life, The Universe And Emeralds","[Scrap Brain 1] As Knuckles, complete the Act in under 42 seconds",10,,,25,517,59
-154996,Let Me In! LET ME IIINNN!!!,"[Scrap Brain 2] As Knuckles, defy the Eggrobo's pitfall",2,,,56,517,60
+154995,"42: The Answer To Life, The Universe And Emeralds","[Scrap Brain 1] As Knuckles, complete the Act in under 42 seconds",10,,,26,517,59
+154996,Let Me In! LET ME IIINNN!!!,"[Scrap Brain 2] As Knuckles, defy the Eggrobo's pitfall",2,,,57,517,60
 154997,"Every Breath You Take, Every Move You Make",[Scrap Brain 3] Activate both Star Posts without hearing the dreaded music [No Jump Abilities | No Aqua Barrier],10,,,23,517,61
 154998,Groundhog Day,[Final] Defeat Piston Mobile without taking any hits [No Jumping],5,,,59,517,62
 154999,You Only Get One Shot,[Emerald Hill 1] Complete the Act while only jumping once [No Jump Abilities],5,,,41,517,63
@@ -114,7 +114,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155048,"Got No Other Options, Only One Thing To Do!",[Lava Reef Boss] Complete the Act without taking any hits [No Jump Abilities | No Flame Barrier],10,,,22,517,112
 155049,I Am Four Parallel Universes Ahead Of You,[Hidden Palace (SK)] Defeat Knuckles while Invincible [2P Allowed],2,,,26,517,113
 155050,The Sky's The Limit,[Sky Sanctuary] Break all 16 Monitors without losing a Life [2P Allowed],5,,,19,517,114
-155051,Deja Vu,"[Sky Sanctuary Boss] As Knuckles, defeat Mecha Sonic (Phase 1) by only attacking while Gliding",4,,,35,517,115
+155051,Deja Vu,"[Sky Sanctuary Boss] As Knuckles, defeat Mecha Sonic (Phase 1) by only attacking while Gliding",4,,,36,517,115
 155052,I'm Learnding,[Death Egg 1 (SK)] Complete the switch room in under 10 Seconds [No Partner],3,,,23,517,116
 155053,"What Goes Up Must Come Down, Yet My Feet Don't Touch The Ground",[Death Egg 2 (SK)] Defeat Death Ball while only inverting gravity once,4,,,30,517,117
 155054,You've Created A Time Paradox!,"[Death Egg Boss (SK)] As Knuckles & Tails, complete both Acts [Level Select Allowed | No Pausing]",10,,,21,517,118
