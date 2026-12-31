@@ -1,9 +1,9 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
-287031,Beginner's Luck,"In Video Poker, get a pair of Jacks or better",1,,2026-09-29 06:39:42,754,3266,0
-287032,Double Trouble,"In Video Poker, get a Two Pair",2,,2026-09-29 06:42:06,698,3266,0
-287033,Threesome,"In Video Poker, get a Three of a Kind",3,,2026-09-29 06:43:04,668,3266,0
-287034,Like A Plank,"In Video Poker, get a Straight",3,,2026-09-29 06:38:19,566,3266,0
-287035,Down The Drain,"In Video Poker, get a Flush",3,,2026-09-29 06:59:50,542,3266,0
+287031,Beginner's Luck,"In Video Poker, get a pair of Jacks or better",1,,2026-09-29 06:39:42,755,3266,0
+287032,Double Trouble,"In Video Poker, get a Two Pair",2,,2026-09-29 06:42:06,699,3266,0
+287033,Threesome,"In Video Poker, get a Three of a Kind",3,,2026-09-29 06:43:04,669,3266,0
+287034,Like A Plank,"In Video Poker, get a Straight",3,,2026-09-29 06:38:19,567,3266,0
+287035,Down The Drain,"In Video Poker, get a Flush",3,,2026-09-29 06:59:50,543,3266,0
 287036,New Orleans,"In Video Poker, get a Full House",5,,,512,3266,0
 287037,The More The Merrier,"In Video Poker, get a Four of a Kind",5,,,411,3266,0
 287038,Whip It Up,"In Video Poker, get a Straight Flush",10,,,210,3266,0
@@ -26,19 +26,19 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 287055,Split The Bill,"In Roulette, win by only betting on a single Split Bet",5,,2026-10-05 22:32:18,472,3266,0
 287056,Going Down,"In Roulette, win by only betting on a single Straight Bet",10,,,492,3266,0
 287057,Lucky Strike,"In Roulette, win by only betting on Green",25,,,519,3266,0
-287058,Play That Funky Music,"At the Slot Machine, win by getting 3 Cherries",5,,2026-09-29 07:01:38,513,3266,0
+287058,Play That Funky Music,"At the Slot Machine, win by getting 3 Cherries",5,,2026-09-29 07:01:38,514,3266,0
 287059,Wooow! Grape!,"At the Slot Machine, win by getting 3 Grapes",5,,2026-02-05 06:04:01,1524,3266,0
 287060,Preferably Upside Down,"At the Slot Machine, win by getting 3 69's",10,,2026-10-05 22:38:45,612,3266,0
-287061,Jingle Bells,"At the Slot Machine, win by getting 3 Bells",10,,2026-02-05 06:03:54,1513,3266,0
-287062,If I Was A Rich Man,"At the Slot Machine, win by getting 3 Gold Bars",25,,2026-10-05 22:36:43,395,3266,0
+287061,Jingle Bells,"At the Slot Machine, win by getting 3 Bells",10,,2026-02-05 06:03:54,1514,3266,0
+287062,If I Was A Rich Man,"At the Slot Machine, win by getting 3 Gold Bars",25,,2026-10-05 22:36:43,396,3266,0
 287063,Spitting Bars,"At the Slot Machine, win by getting 3 Double Gold Bars",25,,,272,3266,0
-287064,Casino Classic,"In Blackjack, win a game",2,,2026-09-29 06:33:05,783,3266,0
-287065,Double Down,"In Blackjack, double down and win that hand",3,,2026-09-29 06:35:04,652,3266,0
-287066,Shortcut,"In Blackjack, win with a Blackjack on your opening hand",5,,2026-09-29 06:33:03,655,3266,0
-287067,Spliced,"In Blackjack, split a hand and win both",10,,,460,3266,0
-287068,Exodia,"In Blackjack, win a game while having 5 cards in your primary hand",25,,,501,3266,0
-287069,Eiffel 65,"At Inside Track, place your bet on the Blue horse and win",2,,2026-10-06 05:46:46,661,3266,0
-287070,Communism,"At Inside Track, place your bet on the Red horse and win",2,,2026-10-06 05:47:04,623,3266,0
-287071,Lightning Speed,"At Inside Track, place your bet on the Yellow horse and win",2,,2026-10-06 05:47:21,629,3266,0
-287072,Diverse Horse,"At Inside Track, place your bet on the Purple horse and win",2,,2026-02-05 05:39:19,652,3266,0
-287073,Horseshoe,"At Inside Track, place your bet on the Teal horse and win",2,,2026-02-05 04:07:21,1093,3266,0
+287064,Casino Classic,"In Blackjack, win a game",2,,2026-09-29 06:33:05,785,3266,0
+287065,Double Down,"In Blackjack, double down and win that hand",3,,2026-09-29 06:35:04,653,3266,0
+287066,Shortcut,"In Blackjack, win with a Blackjack on your opening hand",5,,2026-09-29 06:33:03,656,3266,0
+287067,Spliced,"In Blackjack, split a hand and win both",10,,,461,3266,0
+287068,Exodia,"In Blackjack, win a game while having 5 cards in your primary hand",25,,,502,3266,0
+287069,Eiffel 65,"At Inside Track, place your bet on the Blue horse and win",2,,2026-10-06 05:46:46,663,3266,0
+287070,Communism,"At Inside Track, place your bet on the Red horse and win",2,,2026-10-06 05:47:04,625,3266,0
+287071,Lightning Speed,"At Inside Track, place your bet on the Yellow horse and win",2,,2026-10-06 05:47:21,631,3266,0
+287072,Diverse Horse,"At Inside Track, place your bet on the Purple horse and win",2,,2026-02-05 05:39:19,655,3266,0
+287073,Horseshoe,"At Inside Track, place your bet on the Teal horse and win",2,,2026-02-05 04:07:21,1096,3266,0
