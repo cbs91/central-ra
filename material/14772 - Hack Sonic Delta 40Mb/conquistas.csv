@@ -1,9 +1,9 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154936,"Wait, That's Illegal","This set disallows Transformations, Cheats and 2P Controls. You must reset your game to re-activate achievements unless noted in the descriptions",0,,,219,517,0
 154937,South Island Refined,[Sonic 1] Complete every Act [Transformations and 2P Allowed],10,progression,,246,517,1
-154938,West Side Island Revived,[Sonic 2] Complete every Act [Transformations and 2P Allowed],10,progression,,162,517,2
+154938,West Side Island Revived,[Sonic 2] Complete every Act [Transformations and 2P Allowed],10,progression,,163,517,2
 154939,Angel Island Revised,[Sonic 3] Complete every Act [Transformations and 2P Allowed],10,progression,,114,517,3
-154940,SEGA Saga Survived,[40Mb] Complete every Act [Transformations and 2P Allowed],50,win_condition,,111,517,4
+154940,SEGA Saga Survived,[40Mb] Complete every Act [Transformations and 2P Allowed],50,win_condition,,112,517,4
 154941,Flawless Green Hill,[Green Hill] Complete all three Acts without losing a Life,5,,2024-12-17 01:26:54,354,517,5
 154942,Flawless Marble,[Marble] Complete all three Acts without losing a Life,5,,,241,517,6
 154943,Flawless Spring Yard,[Spring Yard] Complete all three Acts without losing a Life,5,,,219,517,7
@@ -13,22 +13,22 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 154947,Skinner Boxed In,"[Final] As Sonic, complete the Zone without taking any hits [No Spin Dashing]",5,,,132,517,11
 154948,Flawless Emerald Hill,[Emerald Hill] Complete both Acts without losing a Life,5,,,220,517,12
 154949,Flawless Winter Hill,[Winter Hill] Complete both Acts without losing a Life,10,,,101,517,13
-154950,Flawless Wood,[Wood] Complete both Acts without losing a Life,5,,,185,517,14
+154950,Flawless Wood,[Wood] Complete both Acts without losing a Life,5,,,186,517,14
 154951,Flawless Sand Shower,[Sand Shower] Complete both Acts without losing a Life,10,,,106,517,15
-154952,Flawless Chemical Plant,[Chemical Plant] Complete both Acts without losing a Life,5,,,145,517,16
-154953,Flawless Neo Green Hill,[Neo Green Hill] Complete both Acts without losing a Life,5,,,175,517,17
-154954,Flawless Casino Night,[Casino Night] Complete both Acts without losing a Life,5,,,162,517,18
-154955,Flawless Hill Top,[Hill Top] Complete both Acts without losing a Life,5,,,164,517,19
-154956,Flawless Dust Hill,[Dust Hill] Complete both Acts without losing a Life,10,,,153,517,20
-154957,Flawless Hidden Palace,[Hidden Palace (S2)] Complete both Acts without losing a Life,5,,,144,517,21
+154952,Flawless Chemical Plant,[Chemical Plant] Complete both Acts without losing a Life,5,,,146,517,16
+154953,Flawless Neo Green Hill,[Neo Green Hill] Complete both Acts without losing a Life,5,,,176,517,17
+154954,Flawless Casino Night,[Casino Night] Complete both Acts without losing a Life,5,,,163,517,18
+154955,Flawless Hill Top,[Hill Top] Complete both Acts without losing a Life,5,,,165,517,19
+154956,Flawless Dust Hill,[Dust Hill] Complete both Acts without losing a Life,10,,,154,517,20
+154957,Flawless Hidden Palace,[Hidden Palace (S2)] Complete both Acts without losing a Life,5,,,145,517,21
 154958,Flawless Oil Ocean,[Oil Ocean] Complete both Acts without losing a Life,10,,,121,517,22
 154959,Flawless Metropolis,[Metropolis] Complete all three Acts without losing a Life,10,,,103,517,23
 154960,The Sound Of Silence,"[Genocide City] As Sonic, complete the Zone without taking any hits",3,,,67,517,24
 154961,Miles In The Sky With Diamonds,[Sky Chase] Complete the Zone without taking any hits [No Jumping | No Spin Dashing],5,,,44,517,25
 154962,Blue Skies And Tailwinds,"[Sky Fortress] As Sonic, complete the Zone without taking any hits",10,,,52,517,26
 154963,Ground Control To Major Prower,[Death Egg (S2)] Complete the Zone without taking any hits [No Jump Abilities | No Spin Dashing],5,,,63,517,27
-154964,Flawless Angel Island,[Angel Island] Complete both Acts without losing a Life,5,,,126,517,28
-154965,Flawless Hydrocity,[Hydrocity] Complete both Acts without losing a Life,5,,,107,517,29
+154964,Flawless Angel Island,[Angel Island] Complete both Acts without losing a Life,5,,,127,517,28
+154965,Flawless Hydrocity,[Hydrocity] Complete both Acts without losing a Life,5,,,108,517,29
 154966,Flawless Marble Garden,[Marble Garden] Complete both Acts without losing a Life,5,,,83,517,30
 154967,Flawless Carnival Night,[Carnival Night] Complete both Acts without losing a Life [Must defeat Graviton Mobile],5,,,75,517,31
 154968,Flawless IceCap,[IceCap] Complete both Acts without losing a Life,5,,,84,517,32
@@ -69,7 +69,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155003,Hunter-Gatherer,[Wood 1] Break all 4 Life Monitors without losing a Life [No Jump Abilities],4,,,28,517,67
 155004,Deforestation,[Wood 2] Earn a Perfect Bonus with 58 or more Rings [No Jump Abilities],10,,,19,517,68
 155005,Cave Of Wonders,"[Sand Shower 1] Complete the Act while Invincible, with Speed Shoes and any Barrier active",3,,,66,517,69
-155006,Will Tailgate For Chili Dogs,[Sand Shower 2] Defeat Drill Mobile by only attacking it while grounded [No Jump Abilities],3,,,65,517,70
+155006,Will Tailgate For Chili Dogs,[Sand Shower 2] Defeat Drill Mobile by only attacking it while grounded [No Jump Abilities],3,,,66,517,70
 155007,Upping And Downing,"[Chemical Plant 1] As Knuckles, complete the Act in under 32 seconds",10,,,27,517,71
 155008,Not That Kinda Speed,"[Chemical Plant 2] As Knuckles, complete the Act in under 60 seconds",10,,,22,517,72
 155009,Sightseeing Flight,"[Neo Green Hill 1] As Knuckles, complete the Act without using the D-pad",5,,,32,517,73
@@ -81,14 +81,14 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155015,Cave Conservation,[Dust Hill 1] Complete the Act without destroying a Badnik [No Jump Abilities],10,,,51,517,79
 155016,Adaptation,[Dust Hill 2] Escape the dreaded spike trap [2P Allowed],2,,,46,517,80
 155017,"Look, Ma! I'm On TV!",[Hidden Palace 1 (S2)] Break all 10 Monitors without losing a Life [No Jump Abilities],3,,,35,517,81
-155018,The Hunter Becomes The Hunted,[Hidden Palace 2 (S2)] Defeat Brass Mobile by only attacking while charging a Spin Dash,4,,,52,517,82
+155018,The Hunter Becomes The Hunted,[Hidden Palace 2 (S2)] Defeat Brass Mobile by only attacking while charging a Spin Dash,4,,,53,517,82
 155019,Industrial Espionage,"[Oil Ocean 1] As Knuckles, complete the Act without using the D-pad",10,,,21,517,83
 155020,Slick Manoeuvre,"[Oil Ocean 2] As Knuckles, defeat Submarine Mobile II by only attacking while Gliding",5,,,37,517,84
 155021,Fresh Off The Factory Floor,[Metropolis 1] Complete the Act while Invincible,3,,,30,517,85
 155022,Metropolis Mayhem,"[Metropolis 2] As Knuckles, complete the Act without pressing Left or Right",5,,,22,517,86
 155023,Scrapheap Challenge,[Metropolis 3] Break all 6 monitors inside the hidden area,3,,,24,517,87
-155024,Take Me Down To The Genocide City,[Genocide City] Defeat Water Mobile while Invincible,3,,,51,517,88
-155025,"They're Not Badniks, They're Just Built That Way",[Sky Chase] Complete the Zone without destroying a Badnik [No Jump Abilities],5,,,65,517,89
+155024,Take Me Down To The Genocide City,[Genocide City] Defeat Water Mobile while Invincible,3,,,52,517,88
+155025,"They're Not Badniks, They're Just Built That Way",[Sky Chase] Complete the Zone without destroying a Badnik [No Jump Abilities],5,,,66,517,89
 155026,Red Arrow,"[Sky Fortress] As Knuckles, defeat Barrier Mobile in under 80 seconds",10,,,23,517,90
 155027,Someone Set This Thing To Evil,"[Death Egg (S2)] As Knuckles, defeat Silver Sonic by only attacking while Gliding",4,,,41,517,91
 155028,Seaside Denied,[Angel Island 1] Travel to Angel Island without having earned any Emeralds,5,missable,,60,517,92
@@ -134,19 +134,19 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 155766,"Running Wild, Living Fast, And Free","[Grand Prix] As Sonic, complete all Zones in under 180 Seconds [No Monitors]",10,,,31,517,132
 155068,Bumper? I Hardly Knew 'Er,[Blue Sphere] Complete 14 stages in a row [No Passwords],25,,,15,517,133
 155069,NO WAY! NO WAY! NO WAY! NO WAY?,[Blue Sphere] Earn 7 Perfects in a row [No Passwords],50,,,17,517,134
-155070,"Perfectly Balanced, As All Things Should Be",[Item Machine] Collect every type of Barrier in a single visit,5,,,126,517,135
-155071,Smooth Criminal,[Rolling Jump] Collect two 1-Up Balls in a single visit,5,,2024-12-17 01:30:09,97,517,136
+155070,"Perfectly Balanced, As All Things Should Be",[Item Machine] Collect every type of Barrier in a single visit,5,,,127,517,135
+155071,Smooth Criminal,[Rolling Jump] Collect two 1-Up Balls in a single visit,5,,2024-12-17 01:30:09,98,517,136
 155072,Remember What We Used To Say?,[Slot Machine] Collect 200 rings in a single visit,5,,,54,517,137
-155073,Demoted!,[S1 Special] Complete every Emerald maze,10,,,26,517,138
+155073,Demoted!,[S1 Special] Complete every Emerald maze,10,,,27,517,138
 155074,Plug Your Controller Into Controller Port 2,[S2 Special] Earn an Emerald with your partner holding more Rings [2P Jumping Allowed],3,,,31,517,139
 155075,"Anything I Can Do, You Can Do Better",[S2 Special] Earn an Emerald without letting your partner ever collect a Ring,5,,,34,517,140
 155076,I Also Like To Live Dangerously,[SK Special] Earn an Emerald by collecting all Blue Spheres at maximum speed [No Pausing],5,,,28,517,141
 155077,A Fine Addition To My Collection,[SK Special] Earn the 8th Super Emerald with a Perfect by only walking backwards [Level Select Allowed | No Pausing],10,,,18,517,142
 155078,Rolling Around At The Speed Of Sound,"From crouching, fully charge a Spin Dash in under a quarter of a second",1,,,67,517,143
 155079,It Is Never Not Time To Fast,Collect a Speed Shoes powerup with one already active,2,,,77,517,144
-155080,Da Ba Dee Da Ba Daa,Cause Water Mobile to misfire,2,,,157,517,145
+155080,Da Ba Dee Da Ba Daa,Cause Water Mobile to misfire,2,,,158,517,145
 155081,Plumber Emulation,Destroy 10 Badniks before Invincibility expires,3,,2024-12-17 01:20:56,88,517,146
-155727,"Bright Lights, Colours All Around",Collect all 3 types of elemental Barrier in any Act without taking any hits {Not Hidden Palace (SK) | Not Bonus Stages},4,,,57,517,147
+155727,"Bright Lights, Colours All Around",Collect all 3 types of elemental Barrier in any Act without taking any hits {Not Hidden Palace (SK) | Not Bonus Stages},4,,,58,517,147
 155083,"Danger, Water Rising","As Sonic, destroy 10 Badniks consecutively with the Continuous Bound in any Act [No Partner] {Not Launch Base 1}",5,,,22,517,148
 155082,Hot Stuff Coming Through,"As Sonic, destroy 20 Badniks with the Fireball Dash in any Act without losing a Life [No Partner] {Not Launch Base 1}",5,,,21,517,149
 155084,Is It Lightning? Is It Thunder?,"As Sonic, collect 200 loose Rings with the Thunder Barrier in any Act without losing a Life",5,,,43,517,150

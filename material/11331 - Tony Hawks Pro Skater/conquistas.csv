@@ -1,15 +1,15 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 98267,Collect 10 Tapes (Tony Hawk),Collect 10 Tapes with Tony Hawk,3,,2026-11-24 04:15:35,1957,7626,0
-98268,Collect 20 Tapes (Tony Hawk),Collect 20 Tapes with Tony Hawk,5,,2026-12-15 01:32:32,1143,7626,0
+98268,Collect 20 Tapes (Tony Hawk),Collect 20 Tapes with Tony Hawk,5,,2026-12-15 01:32:32,1144,7626,0
 98269,Collect All Tapes (Tony Hawk),Collect all 30 Tapes with Tony Hawk,5,,2026-12-15 02:11:32,768,7626,0
 98272,Gold Medal Chicago Skate Park (Tony Hawk),Win a Gold Medal at the Chicago Skate Park with Tony Hawk,5,,2026-11-24 04:26:15,1404,7626,0
 98275,Gold Medal Burnside Skate Park (Tony Hawk),Win a Gold Medal at the Burnside Skate Park with Tony Hawk,5,,2026-12-15 01:49:58,882,7626,0
-98277,Gold Medal Roswell Skate Park (Tony Hawk),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,2026-12-15 02:08:32,774,7626,0
+98277,Gold Medal Roswell Skate Park (Tony Hawk),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,2026-12-15 02:08:32,775,7626,0
 98796,Collect 10 Tapes (Bob Burnquist),Collect 10 Tapes with Bob Burnquist,3,,2024-09-11 03:52:21,998,7626,0
-98797,Collect 20 Tapes (Bob Burnquist),Collect 20 Tapes with Bob Burnquist,5,,2024-09-11 04:21:12,708,7626,0
+98797,Collect 20 Tapes (Bob Burnquist),Collect 20 Tapes with Bob Burnquist,5,,2024-09-11 04:21:12,709,7626,0
 98798,Collect All Tapes (Bob Burnquist),Collect all 30 Tapes with Bob Burnquist,5,,2024-09-11 04:59:34,551,7626,0
 98807,Gold Medal Chicago Skate Park (Bob Burnquist),Win a Gold Medal at the Chicago Skate Park with Bob Burnquist,5,,2024-09-11 04:17:26,821,7626,0
-98816,Gold Medal Burnside Skate Park (Bob Burnquist),Win a Gold Medal at the Burnside Skate Park with Bob Burnquist,5,,2024-09-11 04:40:35,618,7626,0
+98816,Gold Medal Burnside Skate Park (Bob Burnquist),Win a Gold Medal at the Burnside Skate Park with Bob Burnquist,5,,2024-09-11 04:40:35,619,7626,0
 98881,Gold Medal Roswell Skate Park (Bob Burnquist),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,2026-12-14 21:11:35,562,7626,0
 98883,Collect 10 Tapes (Geoff Rowley),Collect 10 Tapes with Geoff Rowley,3,,,718,7626,0
 98884,Collect 20 Tapes (Geoff Rowley),Collect 20 Tapes with Geoff Rowley,5,,,586,7626,0
@@ -41,24 +41,24 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 99018,Gold Medal Chicago Skate Park (Andrew Reynolds),Win a Gold Medal at the Chicago Skate Park with Andrew Reynolds,5,,,541,7626,0
 99027,Gold Medal Burnside Skate Park (Andrew Reynolds),Win a Gold Medal at the Burnside Skate Park with Andrew Reynolds,5,,,476,7626,0
 99032,Gold Medal Roswell Skate Park (Andrew Reynolds),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,452,7626,0
-99034,Collect 10 Tapes (Rune Glifberg),Collect 10 Tapes with Rune Glifberg,3,,,563,7626,0
-99035,Collect 20 Tapes (Rune Glifberg),Collect 20 Tapes with Rune Glifberg,5,,,488,7626,0
-99036,Collect All Tapes (Rune Glifberg),Collect all 30 Tapes with Rune Glifberg,5,,,428,7626,0
-99049,Gold Medal Chicago Skate Park (Rune Glifberg),Win a Gold Medal at the Chicago Skate Park with Rune Glifberg,5,,,520,7626,0
-99058,Gold Medal Burnside Skate Park (Rune Glifberg),Win a Gold Medal at the Burnside Skate Park with Rune Glifberg,5,,,461,7626,0
-99063,Gold Medal Roswell Skate Park (Rune Glifberg),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,434,7626,0
-99064,Collect 10 Tapes (Jamie Thomas),Collect 10 Tapes with Jamie Thomas,3,,,632,7626,0
-99065,Collect 20 Tapes (Jamie Thomas),Collect 20 Tapes with Jamie Thomas,5,,,512,7626,0
-99066,Collect All Tapes (Jamie Thomas),Collect all 30 Tapes with Jamie Thomas,5,,,438,7626,0
-99079,Gold Medal Chicago Skate Park (Jamie Thomas),Win a Gold Medal at the Chicago Skate Park with Jamie Thomas,5,,,555,7626,0
-99088,Gold Medal Burnside Skate Park (Jamie Thomas),Win a Gold Medal at the Burnside Skate Park with Jamie Thomas,5,,,470,7626,0
-99093,Gold Medal Roswell Skate Park (Jamie Thomas),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,441,7626,0
-99095,Collect 10 Tapes (Elissa Steamer),Collect 10 Tapes with Elissa Steamer,3,,,666,7626,0
-99096,Collect 20 Tapes (Elissa Steamer),Collect 20 Tapes with Elissa Steamer,5,,,521,7626,0
-99097,Collect All Tapes (Elissa Steamer),Collect all 30 Tapes with Elissa Steamer,5,,,442,7626,0
-99110,Gold Medal Chicago Skate Park (Elissa Steamer),Win a Gold Medal at the Chicago Skate Park with Elissa Steamer,5,,,571,7626,0
-99119,Gold Medal Burnside Skate Park (Elissa Steamer),Win a Gold Medal at the Burnside Skate Park with Elissa Steamer,5,,,473,7626,0
-99124,Gold Medal Roswell Skate Park (Elissa Steamer),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,443,7626,0
+99034,Collect 10 Tapes (Rune Glifberg),Collect 10 Tapes with Rune Glifberg,3,,,564,7626,0
+99035,Collect 20 Tapes (Rune Glifberg),Collect 20 Tapes with Rune Glifberg,5,,,489,7626,0
+99036,Collect All Tapes (Rune Glifberg),Collect all 30 Tapes with Rune Glifberg,5,,,429,7626,0
+99049,Gold Medal Chicago Skate Park (Rune Glifberg),Win a Gold Medal at the Chicago Skate Park with Rune Glifberg,5,,,521,7626,0
+99058,Gold Medal Burnside Skate Park (Rune Glifberg),Win a Gold Medal at the Burnside Skate Park with Rune Glifberg,5,,,462,7626,0
+99063,Gold Medal Roswell Skate Park (Rune Glifberg),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,435,7626,0
+99064,Collect 10 Tapes (Jamie Thomas),Collect 10 Tapes with Jamie Thomas,3,,,633,7626,0
+99065,Collect 20 Tapes (Jamie Thomas),Collect 20 Tapes with Jamie Thomas,5,,,513,7626,0
+99066,Collect All Tapes (Jamie Thomas),Collect all 30 Tapes with Jamie Thomas,5,,,439,7626,0
+99079,Gold Medal Chicago Skate Park (Jamie Thomas),Win a Gold Medal at the Chicago Skate Park with Jamie Thomas,5,,,556,7626,0
+99088,Gold Medal Burnside Skate Park (Jamie Thomas),Win a Gold Medal at the Burnside Skate Park with Jamie Thomas,5,,,471,7626,0
+99093,Gold Medal Roswell Skate Park (Jamie Thomas),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,442,7626,0
+99095,Collect 10 Tapes (Elissa Steamer),Collect 10 Tapes with Elissa Steamer,3,,,667,7626,0
+99096,Collect 20 Tapes (Elissa Steamer),Collect 20 Tapes with Elissa Steamer,5,,,522,7626,0
+99097,Collect All Tapes (Elissa Steamer),Collect all 30 Tapes with Elissa Steamer,5,,,443,7626,0
+99110,Gold Medal Chicago Skate Park (Elissa Steamer),Win a Gold Medal at the Chicago Skate Park with Elissa Steamer,5,,,572,7626,0
+99119,Gold Medal Burnside Skate Park (Elissa Steamer),Win a Gold Medal at the Burnside Skate Park with Elissa Steamer,5,,,474,7626,0
+99124,Gold Medal Roswell Skate Park (Elissa Steamer),Win a Gold Medal at the Roswell Skate Park Competition,10,win_condition,,444,7626,0
 99743,Collect All Warehouse Tapes Single Run (Any Character),Collect All Warehouse Tapes in a single run with any character,10,,2026-12-08 23:57:21,1337,7626,0
 99744,Collect All School Tapes Single Run (Any Character),Collect All School Tapes in a single run with any character,10,,,628,7626,0
 99745,Collect All Mall Tapes Single Run (Any Character),Collect All Mall Tapes in a single run with any character,10,,,625,7626,0
