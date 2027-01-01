@@ -6,9 +6,9 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 250264,Getting Outta Dodge,"On Normal or higher difficulty, complete Chapter 3.",5,progression,,2386,10960,5
 250265,The Dealers Fear Me,"On Sick difficulty, complete all 5 goals in Chapter 3",10,,,1137,10960,6
 250266,Skate the Big Apple,"On Normal or higher difficulty, complete Chapter 4.",5,progression,,2099,10960,7
-250267,Big Bad Apple,"On Sick difficulty, complete all 5 goals in Chapter 4",10,,,1088,10960,8
+250267,Big Bad Apple,"On Sick difficulty, complete all 5 goals in Chapter 4",10,,,1089,10960,8
 250268,Skating With the Locals,"On Normal or higher difficulty, complete Chapter 5.",5,progression,,1978,10960,9
-250269,Dwarf Discrimination,"On Sick difficulty, complete all 5 goals in Chapter 5",10,,,1088,10960,10
+250269,Dwarf Discrimination,"On Sick difficulty, complete all 5 goals in Chapter 5",10,,,1089,10960,10
 250270,Favors for a Ride,"On Normal or higher difficulty, complete Chapter 6.",5,progression,,1925,10960,11
 250271,Jersey Tweaker,"On Sick difficulty, complete all 3 goals in Chapter 6",10,,,1034,10960,12
 250272,With Syrup or Jelly,"On Normal or higher difficulty, complete Chapter 7.",5,progression,,1773,10960,13
@@ -50,7 +50,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 250309,5 G's? Please.,"On Sick difficulty, complete all 2 goals in Chapter 23",10,,,660,10960,50
 250310,Spreadin' the News,"On Normal or higher difficulty, complete Chapter 24.",5,progression,,1189,10960,51
 250311,The Way of the Yoga Master,"On Sick difficulty, complete all 2 goals in Chapter 24",10,,,665,10960,52
-250312,The Video to End All,"On Normal or higher difficulty, complete Chapter 26.",5,progression,,1146,10960,53
+250312,The Video to End All,"On Normal or higher difficulty, complete Chapter 26.",5,progression,,1147,10960,53
 250313,Soul-Skating in New Jersey,"On Sick difficulty, complete Jersey Spine Trickspot Challenge in Chapter 26.",5,,,629,10960,54
 250314,Soul-Skating in Manhattan,"On Sick difficulty, complete Big Apple Spot Challenge in Chapter 26.",5,,,573,10960,55
 250315,Soul-Skating in Tampa,"On Sick difficulty, complete Florida THPS Challenge in Chapter 26.",5,,,570,10960,56
@@ -63,14 +63,14 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 250322,Tony Stawk,"On any difficulty, beat the story mode to unlock Hotter Than Hell and Iron Man.",10,win_condition,,1116,10960,63
 250323,The Demon,"On Normal or higher difficulty, beat the story mode to unlock Gene Simmons.",25,win_condition,,1089,10960,64
 250324,It Came From the...Underground,"On Sick difficulty, beat the story mode to unlock T.H.U.D.",50,win_condition,,642,10960,65
-250325,Intrusive Thoughts Won,Get the alternate story mode ending.,5,,,457,10960,66
+250325,Intrusive Thoughts Won,Get the alternate story mode ending.,5,,,458,10960,66
 250326,Learn the Flamingo,Complete Mike Vallely's pro goal in New Jersey and gain another special trick slot.,5,,,2869,10960,67
 250327,Learn the Moonwalk Five-O,Complete Chad Muska's pro goal in Manhattan and gain another special trick slot.,5,,,1868,10960,68
-250328,Learn the Yeah Right,Complete Eric Koston's pro goal in Tampa and gain another special trick slot.,5,,,1602,10960,69
+250328,Learn the Yeah Right,Complete Eric Koston's pro goal in Tampa and gain another special trick slot.,5,,,1603,10960,69
 250329,Learn the 540 Flip,Complete Paul Rodriguez's pro goal in San Diego and gain another special trick slot.,5,,,1438,10960,70
 250330,Learn the Crooks Darkslide,Complete Rodney Mullen's pro goal in Hawaii and gain another special trick slot.,5,,,1309,10960,71
 250331,Learn the Casper Handstand,Complete Bob Burnquist's pro goal in Vancouver and gain another special trick slot.,5,,,1182,10960,72
-250332,Learn the 1990 Invert,Complete Bucky Lasek's pro goal in Slam City Jam and gain another special trick slot.,5,,,1058,10960,73
+250332,Learn the 1990 Invert,Complete Bucky Lasek's pro goal in Slam City Jam and gain another special trick slot.,5,,,1059,10960,73
 250333,Learn the 360 Varial Heelflip Lien,Complete Tony Hawk's pro goal in Moscow and gain another special trick slot.,5,,,1181,10960,74
 250334,License to Cheat,Complete all 129 goals,10,,,640,10960,75
 250335,Cheats Only Slow Me Down,Complete all 129 goals on Sick difficulty,50,,,504,10960,76
@@ -100,7 +100,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 250359,Always Hard,Collect all 9 secret tapes and unlock the Always Hard movie.,25,,,673,10960,100
 250360,Old Skool School II,Collect the Old Skool Icon in New Jersey and unlock a familiar level from THPS2.,5,,,1222,10960,101
 250362,Old Skool Venice,Collect the Old Skool Icon in Hawaii and unlock a familiar level from THPS2.,5,,,859,10960,102
-250361,Old Skool Hangar,Collect the Old Skool Icon in Moscow and unlock a familiar level from THPS2.,5,,,732,10960,103
+250361,Old Skool Hangar,Collect the Old Skool Icon in Moscow and unlock a familiar level from THPS2.,5,,,733,10960,103
 250363,God of Thunder,Collect all 4 KISS letters in Hotter Than Hell for the first time to unlock the KISS movie.,3,,,831,10960,104
 250364,Lick It Up,Collect all 4 KISS letters in Hotter Than Hell after the first time to initiate the KISS concert.,2,,,768,10960,105
 250365,New Jersey Tour,Land all 34 gaps in New Jersey.,25,,,583,10960,106

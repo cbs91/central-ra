@@ -1,114 +1,114 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
-258312,"3-6-9, Damn, You Fine",Win your first race in Underground mode!,1,,,5429,14186,0
-258313,Rookie Tournament,Win the rookie tournament in Underground mode,3,progression,,4090,14186,1
-258326,"You Know, This Ain't No 10-Second Race",Win the rookie tournament in Underground mode on hard difficulty,5,missable,,3484,14186,2
-258314,"All Go, No Show!","Win the ""All Go, No Show!"" tournament in Underground mode",5,progression,,3770,14186,3
-258327,"To the Window, to the Wall","Win the ""All Go, No Show!"" tournament in Underground mode on hard difficulty",10,missable,,3289,14186,4
-258315,Downtown Series,"Win the ""Downtown Series"" tournament in Underground mode",5,progression,,3289,14186,5
-258328,"I'm So Good, Man","Win the ""Downtown Series"" tournament in Underground mode on hard difficulty",10,missable,,2905,14186,6
-258316,Saturday Night Drive,"Win the ""Saturday Night Drive"" tournament in Underground mode",5,progression,,2900,14186,7
-258329,"On Green, I'm Going For It","Win the ""Saturday Night Drive"" tournament in Underground mode on hard difficulty",10,missable,,2530,14186,8
-258317,Dead Calm,"Win the ""Dead Calm"" tournament in Underground mode",5,progression,,2590,14186,9
-258330,How Do Ya Like Them Apples?!,"Win the ""Dead Calm"" tournament in Underground mode on hard difficulty",10,missable,,2312,14186,10
-258318,Import Tuner Drift Event,"Win the ""Import Tuner Drift Event"" tournament in Underground mode",5,progression,,2366,14186,11
-258331,To Know That I Can Control Something That's Out of Control...,"Win the ""Import Tuner Drift Event"" tournament in Underground mode on hard difficulty",10,missable,,2077,14186,12
-258319,Get the Point!,"Win the ""Get the Point!"" tournament in Underground mode",5,progression,,2164,14186,13
-258332,"It's a Beautiful, Beautiful Thing","Win the ""Get the Point!"" tournament in Underground mode on hard difficulty",10,missable,,1951,14186,14
-258320,Art Center Sprint Tourney,"Win the ""Art Center Sprint Tourney"" tournament in Underground mode",5,progression,,1958,14186,15
-258333,Speed. I Am Speed,"Win the ""Art Center Sprint Tourney"" tournament in Underground mode on hard difficulty",10,missable,,1770,14186,16
-258321,Rush Hour,"Win the ""Rush Hour"" tournament in Underground mode",5,progression,,1941,14186,17
-258334,A Body Moving Through Space and Time,"Win the ""Rush Hour"" tournament in Underground mode on hard difficulty",10,missable,,1755,14186,18
-258322,First Dibs,"Win the ""First Dibs"" tournament in Underground mode",5,progression,,1788,14186,19
-258335,"We're Lighter, We're Faster...","Win the ""First Dibs"" tournament in Underground mode on hard difficulty",10,missable,,1616,14186,20
-258323,Eddie's Posse Part 1,"Win the ""Eddie's Posse Part 1"" tournament in Underground mode",5,progression,,1598,14186,21
-258336,I Think I Deserve a Little Appreciation!,"Win the ""Eddie's Posse Part 1"" tournament in Underground mode on hard difficulty",10,missable,,1448,14186,22
-258324,Eddie's Posse Part 2,"Win the ""Eddie's Posse Part 2"" tournament in Underground mode",5,progression,,1518,14186,23
-258337,The Only Thing That Matters Is Who Is Behind the Wheel,"Win the ""Eddie's Posse Part 2"" tournament in Underground mode on hard difficulty",10,missable,,1386,14186,24
-258325,Legend of the Street,"Win the ""Legend of the Street"" circuit race in Underground mode",10,win_condition,,1446,14186,25
-258338,"Remember: The Car Is You, You Are the Car","Win the ""Legend of the Street"" circuit race in Underground mode on hard difficulty",25,missable,,1307,14186,26
-258340,Circuit Up and Comer,Get featured in the Modified Mag magazine by reaching rank 10 in circuit,3,,,2979,14186,27
-258341,Sprint Up and Comer,Get featured in the Sport Compact Car magazine by reaching rank 9 in sprint,3,,,2656,14186,28
-258342,Drift Up and Comer,Get featured in the Chrom & Flammen magazine by reaching rank 10 in drift,3,,,2736,14186,29
-258343,Drag Challenger,Get featured in the Turbo and High-Tech Performance magazine by reaching rank 7 in drag,4,,,2075,14186,30
-258344,Drift Challenger,Get featured in the Import Tuner magazine by reaching rank 8 in drift,4,,,2310,14186,31
-258345,Circuit Challenger,Get featured in the Import Racer magazine by reaching rank 8 in circuit,4,,,2401,14186,32
-258346,Circuit Professional,Get featured in the Super Street magazine by reaching rank 6 in circuit,5,,,2023,14186,33
-258347,Spirited Sprinter,Get featured in the Sport Compact Car magazine by reaching rank 6 in sprint,5,,,1953,14186,34
-258348,Drift Professional,Get featured in the Import Tuner magazine by reaching rank 4 in drift,5,,,1671,14186,35
-258349,Simply the Best,Get featured in the Hot4s magazine by winning all tournament events,10,,,1517,14186,36
-258350,I'm Number One!,Get featured in Stuff magazine by winning the overall title,10,,,1455,14186,37
-258351,Solid Performance,Get featured in the Autopress magazine by installing all level 1 performance upgrades,5,,,3170,14186,38
-258352,Turbocharged,Get featured in the Super Street magazine by installing all level 2 performance upgrades,10,missable,,2144,14186,39
-258353,Souped-Up,Get featured in the Maxi Tuning magazine by installing all level 3 performance upgrades,25,missable,,1598,14186,40
-258354,Totally Famous,Get featured in Option magazine by building a car with a 1 star reputation,3,,,4031,14186,41
-258355,Looking Good!,Get featured in the Elaborare magazine by installing all level 1 visual upgrades,5,missable,,2659,14186,42
-258356,A Sight to Behold,Get featured in the Maxi Tuning magazine by installing all level 2 visual upgrades,10,missable,,1428,14186,43
-258357,The Talk of the Town,Get featured in the Hot4s magazine by installing all level 3 visual upgrades,25,missable,,1166,14186,44
-258358,Dream Car,Get featured in Dub magazine by installing all 4 unique visual upgrades and 9 other level 3 visual upgrades,25,missable,,1031,14186,45
-258359,Dominant Dragster,Get featured in the Turbo and High-Tech Performance magazine by setting a drag track record on hard difficulty,5,missable,,2486,14186,46
-258360,Champion of the Circuit,Get featured in the Import Racer magazine by setting a circuit track record on hard difficulty,5,missable,,1892,14186,47
-258361,Devilish Drifter,Get featured in the Import Tuner magazine by setting a drift track record,10,missable,,971,14186,48
-258362,Supercharged Sprinter,Get featured in the Sport Compact Car magazine by setting a sprint track record on hard difficulty,5,missable,,1825,14186,49
-258363,Olympic Square Master,Win at Olympic Square with a best lap time of 47.65 or lower in Quick Race mode,2,,,1036,14186,50
-258364,Atlantica Master,Win at Atlantica with a best lap time of 47.02 or lower in Quick Race mode,2,,,1007,14186,51
-258365,Inner City Master,Win at Inner City with a best lap time of 50.15 or lower in Quick Race mode,2,,,998,14186,52
-258366,Stadium Master,Win at Stadium with a best lap time of 58.06 or lower in Quick Race mode,2,,,994,14186,53
-258367,National Rail Master,Win at National Rail with a best lap time of 50.76 or lower in Quick Race mode,2,,,981,14186,54
-258368,Market Street Master,Win at Market Street with a best lap time of 1:11.59 or lower in Quick Race mode,2,,,967,14186,55
-258369,Terminal Master,Win at Terminal with a best lap time of 56.13 or lower in Quick Race mode,2,,,962,14186,56
-258370,Port Royal Master,Win at Port Royal with a best lap time of 47.61 or lower in Quick Race mode,2,,,952,14186,57
-258371,Olympic Square Reverse Master,Win at Olympic Square Reverse with a best lap time of 47.59 or lower in Quick Race mode,2,,,949,14186,58
-258372,Atlantica Reverse Master,Win at Atlantica Reverse with a best lap time of 46.66 or lower in Quick Race mode,2,,,935,14186,59
-258373,Inner City Reverse Master,Win at Inner City Reverse with a best lap time of 49.54 or lower in Quick Race mode,2,,,933,14186,60
-258374,Stadium Reverse Master,Win at Stadium Reverse with a best lap time of 59.83 or lower in Quick Race mode,2,,,934,14186,61
-258375,National Rail Reverse Master,Win at National Rail Reverse with a best lap time of 51.35 or lower in Quick Race mode,2,,,930,14186,62
-258376,Market Street Reverse Master,Win at Market Street Reverse with a best lap time of 1:18.37 or lower in Quick Race mode,2,,,925,14186,63
-258377,Terminal Reverse Master,Win at Terminal Reverse with a best lap time of 53.94 or lower in Quick Race mode,2,,,919,14186,64
-258378,Port Royal Reverse Master,Win at Port Royal Reverse with a best lap time of 48.76 or lower in Quick Race mode,2,,,920,14186,65
-258379,Liberty Gardens Master,Win at Liberty Gardens with a time of 1:09.87 or lower in Quick Race mode,2,,,971,14186,66
-258380,Broadway Master,Win at Broadway with a time of 1:49.87 or lower in Quick Race mode,2,,,955,14186,67
-258381,Lock Up Master,Win at Lock Up with a time of 2:04.74 or lower in Quick Race mode,2,,,951,14186,68
-258382,Bedard Bridge Master,Win at Bedard Bridge with a time of 2:00.04 or lower in Quick Race mode,2,,,945,14186,69
-258383,1st Ave. Truck Stop Master,Win at 1st Ave. Truck Stop with a time of 1:40.19 or lower in Quick Race mode,2,,,941,14186,70
-258384,7th & Sparling Master,Win at 7th & Sparling with a time of 1:57.19 or lower in Quick Race mode,2,,,929,14186,71
-258385,9th & Frey Master,Win at 9th & Frey with a time of 1:58.23 or lower in Quick Race mode,2,,,936,14186,72
-258386,Spillway Master,Win at Spillway with a time of 2:16.49 or lower in Quick Race mode,2,,,932,14186,73
-258387,Liberty Gardens Reverse Master,Win at Liberty Gardens Reverse with a time of 1:11.49 or lower in Quick Race mode,2,,,926,14186,74
-258388,Broadway Reverse Master,Win at Broadway Reverse with a time of 1:46.28 or lower in Quick Race mode,2,,,924,14186,75
-258389,Lock Up Reverse Master,Win at Lock Up Reverse with a time of 2:06.47 or lower in Quick Race mode,2,,,925,14186,76
-258390,Bedard Bridge Reverse Master,Win at Bedard Bridge Reverse with a time of 2:06.12 or lower in Quick Race mode,2,,,922,14186,77
-258391,1st Ave. Truck Stop Reverse Master,Win at 1st Ave. Truck Stop Reverse with a time of 1:36.41 or lower in Quick Race mode,2,,,921,14186,78
-258392,7th & Sparling Reverse Master,Win at 7th & Sparling Reverse with a time of 1:54.58 or lower in Quick Race mode,2,,,911,14186,79
-258393,9th & Frey Reverse Master,Win at 9th & Frey Reverse with a time of 2:05.36 or lower in Quick Race mode,2,,,924,14186,80
-258394,Spillway Reverse Master,Win at Spillway Reverse with a time of 2:33.56 or lower in Quick Race mode,2,,,925,14186,81
-258395,14th and Vine Construction Master,Win at 14th and Vine Construction with a time of 24.03 or lower in Quick Race mode,2,,,953,14186,82
-258396,14th and Vine Master,Win at 14th and Vine with a time of 24.90 or lower in Quick Race mode,2,,,947,14186,83
-258397,Highway 1 Master,Win at Highway 1 with a time of 25.22 or lower in Quick Race mode,2,,,944,14186,84
-258398,Main Street Master,Win at Main Street with a time of 26.67 or lower in Quick Race mode,2,,,939,14186,85
-258399,Main Street Construction Master,Win at Main Street Construction with a time of 23.94 or lower in Quick Race mode,2,,,925,14186,86
-258400,Commercial Master,Win at Commercial with a time of 28.21 or lower in Quick Race mode,2,,,934,14186,87
-258401,14th and Vine Construction Reverse Master,Win at 14th and Vine Construction Reverse with a time of 25.03 or lower in Quick Race mode,2,,,931,14186,88
-258402,14th and Vine Reverse Master,Win at 14th and Vine Reverse with a time of 26.15 or lower in Quick Race mode,2,,,930,14186,89
-258403,Highway 1 Reverse Master,Win at Highway 1 Reverse with a time of 25.52 or lower in Quick Race mode,2,,,914,14186,90
-258404,Main Street Reverse Master,Win at Main Street Reverse with a time of 26.79 or lower in Quick Race mode,2,,,923,14186,91
-258405,Main Street Construction Reverse Master,Win at Main Street Construction Reverse with a time of 25.89 or lower in Quick Race mode,2,,,920,14186,92
-258406,Commercial Reverse Master,Win at Commercial Reverse with a time of 27.14 or lower in Quick Race mode,2,,,917,14186,93
-258407,Drift King,"Perform a single drift that earns 100,000 points or more in any drift event in Underground or Quick Race mode",10,,,823,14186,94
-258408,Drifting for Days,Perform a single drift that goes for 45 seconds or longer in any drift event in Underground or Quick Race mode,10,,,852,14186,95
-258409,Do You Know What 'D.K.' Means?,"Reach a score of 100,588 on Drift Track 1 in 4 laps in Quick Race mode",5,,,849,14186,96
-258410,Learn by Doin' It,"Reach a score of 177,910 on Drift Track 2 in 4 laps in Quick Race mode",5,,,811,14186,97
-258411,Rip the E-brake,"Reach a score of 152,122 on Drift Track 3 in 4 laps in Quick Race mode",5,,,814,14186,98
-258412,Power Over,"Reach a score of 186,520 on Drift Track 4 in 4 laps in Quick Race mode",5,,,828,14186,99
-258413,"We Improvise, Alright?","Reach a score of 218,439 on Drift Track 5 in 4 laps in Quick Race mode",5,,,816,14186,100
-258414,This Time It Ain't Just About Being Fast,"Reach a score of 236,091 on Drift Track 6 in 4 laps in Quick Race mode",5,,,849,14186,101
-258415,"Man, I Can't Believe It","Reach a score of 190,710 on Drift Track 7 in 4 laps in Quick Race mode",5,,,823,14186,102
-258416,Is That Your Fantasy?,"Reach a score of 169,178 on Drift Track 8 in 4 laps in Quick Race mode",5,,,821,14186,103
-258417,I Live My Life a Quarter Mile at a Time,Win a drag race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,834,14186,104
-258418,It Don't Matter if You Win by an Inch or a Mile,Win a sprint race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,799,14186,105
-258419,Let's Go for a Little Ride,Win a circuit race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,804,14186,106
-258420,You Drive Like You've Done This Before,Win a lap knockout race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,791,14186,107
-258424,I Feel the Need...,Win a circuit race with an average speed of 150MP/H or more in Quick Race mode,3,,,988,14186,108
-258339,Still a Buster,Win a drag race in a level 3 performance car on hard difficulty with all perfect shifts (requires a minimum of 5 total shifts),10,,,749,14186,109
-258421,Getting Noticed,Reach 1 million style points,5,,,1977,14186,110
-258422,Hotshot,Reach 2 million style points,10,,,1477,14186,111
-258423,King of the Underground,Reach 3 million style points,25,,,1132,14186,112
+258312,"3-6-9, Damn, You Fine",Win your first race in Underground mode!,1,,,5432,14189,0
+258313,Rookie Tournament,Win the rookie tournament in Underground mode,3,progression,,4092,14189,1
+258326,"You Know, This Ain't No 10-Second Race",Win the rookie tournament in Underground mode on hard difficulty,5,missable,,3486,14189,2
+258314,"All Go, No Show!","Win the ""All Go, No Show!"" tournament in Underground mode",5,progression,,3772,14189,3
+258327,"To the Window, to the Wall","Win the ""All Go, No Show!"" tournament in Underground mode on hard difficulty",10,missable,,3291,14189,4
+258315,Downtown Series,"Win the ""Downtown Series"" tournament in Underground mode",5,progression,,3290,14189,5
+258328,"I'm So Good, Man","Win the ""Downtown Series"" tournament in Underground mode on hard difficulty",10,missable,,2906,14189,6
+258316,Saturday Night Drive,"Win the ""Saturday Night Drive"" tournament in Underground mode",5,progression,,2902,14189,7
+258329,"On Green, I'm Going For It","Win the ""Saturday Night Drive"" tournament in Underground mode on hard difficulty",10,missable,,2531,14189,8
+258317,Dead Calm,"Win the ""Dead Calm"" tournament in Underground mode",5,progression,,2591,14189,9
+258330,How Do Ya Like Them Apples?!,"Win the ""Dead Calm"" tournament in Underground mode on hard difficulty",10,missable,,2313,14189,10
+258318,Import Tuner Drift Event,"Win the ""Import Tuner Drift Event"" tournament in Underground mode",5,progression,,2368,14189,11
+258331,To Know That I Can Control Something That's Out of Control...,"Win the ""Import Tuner Drift Event"" tournament in Underground mode on hard difficulty",10,missable,,2079,14189,12
+258319,Get the Point!,"Win the ""Get the Point!"" tournament in Underground mode",5,progression,,2165,14189,13
+258332,"It's a Beautiful, Beautiful Thing","Win the ""Get the Point!"" tournament in Underground mode on hard difficulty",10,missable,,1952,14189,14
+258320,Art Center Sprint Tourney,"Win the ""Art Center Sprint Tourney"" tournament in Underground mode",5,progression,,1958,14189,15
+258333,Speed. I Am Speed,"Win the ""Art Center Sprint Tourney"" tournament in Underground mode on hard difficulty",10,missable,,1770,14189,16
+258321,Rush Hour,"Win the ""Rush Hour"" tournament in Underground mode",5,progression,,1941,14189,17
+258334,A Body Moving Through Space and Time,"Win the ""Rush Hour"" tournament in Underground mode on hard difficulty",10,missable,,1755,14189,18
+258322,First Dibs,"Win the ""First Dibs"" tournament in Underground mode",5,progression,,1789,14189,19
+258335,"We're Lighter, We're Faster...","Win the ""First Dibs"" tournament in Underground mode on hard difficulty",10,missable,,1617,14189,20
+258323,Eddie's Posse Part 1,"Win the ""Eddie's Posse Part 1"" tournament in Underground mode",5,progression,,1599,14189,21
+258336,I Think I Deserve a Little Appreciation!,"Win the ""Eddie's Posse Part 1"" tournament in Underground mode on hard difficulty",10,missable,,1449,14189,22
+258324,Eddie's Posse Part 2,"Win the ""Eddie's Posse Part 2"" tournament in Underground mode",5,progression,,1519,14189,23
+258337,The Only Thing That Matters Is Who Is Behind the Wheel,"Win the ""Eddie's Posse Part 2"" tournament in Underground mode on hard difficulty",10,missable,,1387,14189,24
+258325,Legend of the Street,"Win the ""Legend of the Street"" circuit race in Underground mode",10,win_condition,,1448,14189,25
+258338,"Remember: The Car Is You, You Are the Car","Win the ""Legend of the Street"" circuit race in Underground mode on hard difficulty",25,missable,,1309,14189,26
+258340,Circuit Up and Comer,Get featured in the Modified Mag magazine by reaching rank 10 in circuit,3,,,2980,14189,27
+258341,Sprint Up and Comer,Get featured in the Sport Compact Car magazine by reaching rank 9 in sprint,3,,,2658,14189,28
+258342,Drift Up and Comer,Get featured in the Chrom & Flammen magazine by reaching rank 10 in drift,3,,,2738,14189,29
+258343,Drag Challenger,Get featured in the Turbo and High-Tech Performance magazine by reaching rank 7 in drag,4,,,2076,14189,30
+258344,Drift Challenger,Get featured in the Import Tuner magazine by reaching rank 8 in drift,4,,,2313,14189,31
+258345,Circuit Challenger,Get featured in the Import Racer magazine by reaching rank 8 in circuit,4,,,2404,14189,32
+258346,Circuit Professional,Get featured in the Super Street magazine by reaching rank 6 in circuit,5,,,2023,14189,33
+258347,Spirited Sprinter,Get featured in the Sport Compact Car magazine by reaching rank 6 in sprint,5,,,1953,14189,34
+258348,Drift Professional,Get featured in the Import Tuner magazine by reaching rank 4 in drift,5,,,1671,14189,35
+258349,Simply the Best,Get featured in the Hot4s magazine by winning all tournament events,10,,,1518,14189,36
+258350,I'm Number One!,Get featured in Stuff magazine by winning the overall title,10,,,1457,14189,37
+258351,Solid Performance,Get featured in the Autopress magazine by installing all level 1 performance upgrades,5,,,3171,14189,38
+258352,Turbocharged,Get featured in the Super Street magazine by installing all level 2 performance upgrades,10,missable,,2145,14189,39
+258353,Souped-Up,Get featured in the Maxi Tuning magazine by installing all level 3 performance upgrades,25,missable,,1599,14189,40
+258354,Totally Famous,Get featured in Option magazine by building a car with a 1 star reputation,3,,,4033,14189,41
+258355,Looking Good!,Get featured in the Elaborare magazine by installing all level 1 visual upgrades,5,missable,,2661,14189,42
+258356,A Sight to Behold,Get featured in the Maxi Tuning magazine by installing all level 2 visual upgrades,10,missable,,1428,14189,43
+258357,The Talk of the Town,Get featured in the Hot4s magazine by installing all level 3 visual upgrades,25,missable,,1166,14189,44
+258358,Dream Car,Get featured in Dub magazine by installing all 4 unique visual upgrades and 9 other level 3 visual upgrades,25,missable,,1031,14189,45
+258359,Dominant Dragster,Get featured in the Turbo and High-Tech Performance magazine by setting a drag track record on hard difficulty,5,missable,,2488,14189,46
+258360,Champion of the Circuit,Get featured in the Import Racer magazine by setting a circuit track record on hard difficulty,5,missable,,1893,14189,47
+258361,Devilish Drifter,Get featured in the Import Tuner magazine by setting a drift track record,10,missable,,973,14189,48
+258362,Supercharged Sprinter,Get featured in the Sport Compact Car magazine by setting a sprint track record on hard difficulty,5,missable,,1826,14189,49
+258363,Olympic Square Master,Win at Olympic Square with a best lap time of 47.65 or lower in Quick Race mode,2,,,1036,14189,50
+258364,Atlantica Master,Win at Atlantica with a best lap time of 47.02 or lower in Quick Race mode,2,,,1007,14189,51
+258365,Inner City Master,Win at Inner City with a best lap time of 50.15 or lower in Quick Race mode,2,,,998,14189,52
+258366,Stadium Master,Win at Stadium with a best lap time of 58.06 or lower in Quick Race mode,2,,,994,14189,53
+258367,National Rail Master,Win at National Rail with a best lap time of 50.76 or lower in Quick Race mode,2,,,982,14189,54
+258368,Market Street Master,Win at Market Street with a best lap time of 1:11.59 or lower in Quick Race mode,2,,,967,14189,55
+258369,Terminal Master,Win at Terminal with a best lap time of 56.13 or lower in Quick Race mode,2,,,962,14189,56
+258370,Port Royal Master,Win at Port Royal with a best lap time of 47.61 or lower in Quick Race mode,2,,,953,14189,57
+258371,Olympic Square Reverse Master,Win at Olympic Square Reverse with a best lap time of 47.59 or lower in Quick Race mode,2,,,949,14189,58
+258372,Atlantica Reverse Master,Win at Atlantica Reverse with a best lap time of 46.66 or lower in Quick Race mode,2,,,935,14189,59
+258373,Inner City Reverse Master,Win at Inner City Reverse with a best lap time of 49.54 or lower in Quick Race mode,2,,,933,14189,60
+258374,Stadium Reverse Master,Win at Stadium Reverse with a best lap time of 59.83 or lower in Quick Race mode,2,,,934,14189,61
+258375,National Rail Reverse Master,Win at National Rail Reverse with a best lap time of 51.35 or lower in Quick Race mode,2,,,930,14189,62
+258376,Market Street Reverse Master,Win at Market Street Reverse with a best lap time of 1:18.37 or lower in Quick Race mode,2,,,925,14189,63
+258377,Terminal Reverse Master,Win at Terminal Reverse with a best lap time of 53.94 or lower in Quick Race mode,2,,,919,14189,64
+258378,Port Royal Reverse Master,Win at Port Royal Reverse with a best lap time of 48.76 or lower in Quick Race mode,2,,,920,14189,65
+258379,Liberty Gardens Master,Win at Liberty Gardens with a time of 1:09.87 or lower in Quick Race mode,2,,,971,14189,66
+258380,Broadway Master,Win at Broadway with a time of 1:49.87 or lower in Quick Race mode,2,,,955,14189,67
+258381,Lock Up Master,Win at Lock Up with a time of 2:04.74 or lower in Quick Race mode,2,,,951,14189,68
+258382,Bedard Bridge Master,Win at Bedard Bridge with a time of 2:00.04 or lower in Quick Race mode,2,,,945,14189,69
+258383,1st Ave. Truck Stop Master,Win at 1st Ave. Truck Stop with a time of 1:40.19 or lower in Quick Race mode,2,,,941,14189,70
+258384,7th & Sparling Master,Win at 7th & Sparling with a time of 1:57.19 or lower in Quick Race mode,2,,,929,14189,71
+258385,9th & Frey Master,Win at 9th & Frey with a time of 1:58.23 or lower in Quick Race mode,2,,,936,14189,72
+258386,Spillway Master,Win at Spillway with a time of 2:16.49 or lower in Quick Race mode,2,,,932,14189,73
+258387,Liberty Gardens Reverse Master,Win at Liberty Gardens Reverse with a time of 1:11.49 or lower in Quick Race mode,2,,,926,14189,74
+258388,Broadway Reverse Master,Win at Broadway Reverse with a time of 1:46.28 or lower in Quick Race mode,2,,,924,14189,75
+258389,Lock Up Reverse Master,Win at Lock Up Reverse with a time of 2:06.47 or lower in Quick Race mode,2,,,925,14189,76
+258390,Bedard Bridge Reverse Master,Win at Bedard Bridge Reverse with a time of 2:06.12 or lower in Quick Race mode,2,,,922,14189,77
+258391,1st Ave. Truck Stop Reverse Master,Win at 1st Ave. Truck Stop Reverse with a time of 1:36.41 or lower in Quick Race mode,2,,,921,14189,78
+258392,7th & Sparling Reverse Master,Win at 7th & Sparling Reverse with a time of 1:54.58 or lower in Quick Race mode,2,,,911,14189,79
+258393,9th & Frey Reverse Master,Win at 9th & Frey Reverse with a time of 2:05.36 or lower in Quick Race mode,2,,,924,14189,80
+258394,Spillway Reverse Master,Win at Spillway Reverse with a time of 2:33.56 or lower in Quick Race mode,2,,,925,14189,81
+258395,14th and Vine Construction Master,Win at 14th and Vine Construction with a time of 24.03 or lower in Quick Race mode,2,,,953,14189,82
+258396,14th and Vine Master,Win at 14th and Vine with a time of 24.90 or lower in Quick Race mode,2,,,947,14189,83
+258397,Highway 1 Master,Win at Highway 1 with a time of 25.22 or lower in Quick Race mode,2,,,944,14189,84
+258398,Main Street Master,Win at Main Street with a time of 26.67 or lower in Quick Race mode,2,,,939,14189,85
+258399,Main Street Construction Master,Win at Main Street Construction with a time of 23.94 or lower in Quick Race mode,2,,,925,14189,86
+258400,Commercial Master,Win at Commercial with a time of 28.21 or lower in Quick Race mode,2,,,934,14189,87
+258401,14th and Vine Construction Reverse Master,Win at 14th and Vine Construction Reverse with a time of 25.03 or lower in Quick Race mode,2,,,931,14189,88
+258402,14th and Vine Reverse Master,Win at 14th and Vine Reverse with a time of 26.15 or lower in Quick Race mode,2,,,930,14189,89
+258403,Highway 1 Reverse Master,Win at Highway 1 Reverse with a time of 25.52 or lower in Quick Race mode,2,,,914,14189,90
+258404,Main Street Reverse Master,Win at Main Street Reverse with a time of 26.79 or lower in Quick Race mode,2,,,924,14189,91
+258405,Main Street Construction Reverse Master,Win at Main Street Construction Reverse with a time of 25.89 or lower in Quick Race mode,2,,,921,14189,92
+258406,Commercial Reverse Master,Win at Commercial Reverse with a time of 27.14 or lower in Quick Race mode,2,,,918,14189,93
+258407,Drift King,"Perform a single drift that earns 100,000 points or more in any drift event in Underground or Quick Race mode",10,,,824,14189,94
+258408,Drifting for Days,Perform a single drift that goes for 45 seconds or longer in any drift event in Underground or Quick Race mode,10,,,852,14189,95
+258409,Do You Know What 'D.K.' Means?,"Reach a score of 100,588 on Drift Track 1 in 4 laps in Quick Race mode",5,,,849,14189,96
+258410,Learn by Doin' It,"Reach a score of 177,910 on Drift Track 2 in 4 laps in Quick Race mode",5,,,812,14189,97
+258411,Rip the E-brake,"Reach a score of 152,122 on Drift Track 3 in 4 laps in Quick Race mode",5,,,815,14189,98
+258412,Power Over,"Reach a score of 186,520 on Drift Track 4 in 4 laps in Quick Race mode",5,,,828,14189,99
+258413,"We Improvise, Alright?","Reach a score of 218,439 on Drift Track 5 in 4 laps in Quick Race mode",5,,,817,14189,100
+258414,This Time It Ain't Just About Being Fast,"Reach a score of 236,091 on Drift Track 6 in 4 laps in Quick Race mode",5,,,849,14189,101
+258415,"Man, I Can't Believe It","Reach a score of 190,710 on Drift Track 7 in 4 laps in Quick Race mode",5,,,823,14189,102
+258416,Is That Your Fantasy?,"Reach a score of 169,178 on Drift Track 8 in 4 laps in Quick Race mode",5,,,821,14189,103
+258417,I Live My Life a Quarter Mile at a Time,Win a drag race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,834,14189,104
+258418,It Don't Matter if You Win by an Inch or a Mile,Win a sprint race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,800,14189,105
+258419,Let's Go for a Little Ride,Win a circuit race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,806,14189,106
+258420,You Drive Like You've Done This Before,Win a lap knockout race with the difficulty set to hard and traffic set to maximum while reaching a top speed of 200MP/H in Quick Race mode,4,,,793,14189,107
+258424,I Feel the Need...,Win a circuit race with an average speed of 150MP/H or more in Quick Race mode,3,,,988,14189,108
+258339,Still a Buster,Win a drag race in a level 3 performance car on hard difficulty with all perfect shifts (requires a minimum of 5 total shifts),10,,,749,14189,109
+258421,Getting Noticed,Reach 1 million style points,5,,,1979,14189,110
+258422,Hotshot,Reach 2 million style points,10,,,1478,14189,111
+258423,King of the Underground,Reach 3 million style points,25,,,1132,14189,112

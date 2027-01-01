@@ -1,15 +1,15 @@
 id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336202,"Oh Mary, Quite Contrary",Finish Conduct Unbecoming,5,progression,2023-08-22 05:55:57,2411,7387,1
-336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1401,7387,2
-336204,"Loud and Clear, Boss",Finish Got Protection?,10,progression,2023-08-24 05:22:43,1437,7387,3
+336203,A Brother in Arms,Finish Marked Men,10,progression,2023-08-24 05:30:42,1402,7387,2
+336204,"Loud and Clear, Boss",Finish Got Protection?,10,progression,2023-08-24 05:22:43,1438,7387,3
 336205,"I'm your gang boss now, Honey","Finish To Victor, the Spoils",10,progression,2023-08-24 06:15:23,1352,7387,4
-336206,How was I to Know Better?,Finish Robbing the Cradle,5,progression,2023-08-24 06:43:02,1117,7387,5
-336207,"Lance T. Vance, T For Trust",Finish The Audition,5,progression,2023-08-24 06:53:09,1077,7387,6
+336206,How was I to Know Better?,Finish Robbing the Cradle,5,progression,2023-08-24 06:43:02,1118,7387,5
+336207,"Lance T. Vance, T For Trust",Finish The Audition,5,progression,2023-08-24 06:53:09,1078,7387,6
 336208,The Manila Billa,Finish Blitzkrieg,10,progression,2023-08-25 04:57:49,895,7387,7
 336209,You Stupid Gorilla,"Finish Turn on, Tune in, Bug out",3,progression,2023-08-25 05:56:54,793,7387,8
-336210,You passed stupid and kept on going,Finish Where it Hurts Most,10,progression,2023-08-28 01:03:03,713,7387,9
+336210,You passed stupid and kept on going,Finish Where it Hurts Most,10,progression,2023-08-28 01:03:03,714,7387,9
 336211,Family Is What Matters,Finish Light My Pyre,10,progression,2023-09-01 03:16:32,655,7387,10
-336212,"I Love You Man, Like a Son, or a Dog",Finish Havana Good Time,10,progression,2023-08-25 02:42:24,1044,7387,11
+336212,"I Love You Man, Like a Son, or a Dog",Finish Havana Good Time,10,progression,2023-08-25 02:42:24,1045,7387,11
 336213,"What's Popping, Partner?",Finish The Bum Deal,10,progression,2023-08-25 03:45:22,988,7387,12
 336214,Too Much Love in the Air,Finish Kill Phil: Part 2,10,progression,2023-08-26 07:00:48,727,7387,13
 336215,"Once You've Been With Reni, Nothing Compares",Finish In the Air Tonight,5,progression,2023-08-28 02:52:54,676,7387,14
@@ -42,7 +42,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336231,Beat Them,Unlock the Hired Muscle outfit,3,,2023-08-24 06:55:54,1011,7387,56
 336232,Shady Business,Unlock the Repo-Man outfit,3,,2023-08-24 06:54:12,1027,7387,57
 336233,Pimp My Vic,Unlock the Leisure outfit,3,,2023-08-24 06:57:11,1000,7387,58
-336234,Running Wild,Unlock the Tracksuit outfit,3,,2023-08-25 05:29:30,831,7387,59
+336234,Running Wild,Unlock the Tracksuit outfit,3,,2023-08-25 05:29:30,832,7387,59
 336235,So Many Pockets,Unlock the Smuggler outfit,3,missable,2023-08-25 05:32:58,788,7387,60
 336236,Going Dark,Unlock the Hood outfit,3,missable,2023-08-25 04:50:19,747,7387,61
 336237,We Built This City,Own all 30 empire sites,25,,2023-08-26 06:43:42,575,7387,62
@@ -50,7 +50,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336239,Crim Reaper,Complete 15 jobs on the Loan Shark business,5,,2023-08-24 07:45:10,730,7387,64
 336240,Mack Daddy,Complete 15 jobs on the Prostitution business,5,,2023-08-27 12:34:15,760,7387,65
 336241,Smack Daddy,Complete 6 jobs on the Drugs business,5,,2023-08-27 13:45:01,514,7387,66
-336242,Pirate Captain,Complete 6 jobs on the Smuggling business,5,missable,2023-09-30 01:10:51,473,7387,67
+336242,Pirate Captain,Complete 6 jobs on the Smuggling business,5,missable,2023-09-30 01:10:51,474,7387,67
 336243,Heist Meister,Complete 6 jobs on the Robbery business,5,missable,2023-08-27 22:21:26,454,7387,68
 336287,And Through It All They Offer Me Protection,Complete 30 jobs on the Protection Racket business,10,,2023-08-27 12:48:17,303,7387,69
 336288,Chicks for Free,Complete 30 jobs on the Loan Shark business,10,,2023-08-24 07:59:30,308,7387,70
@@ -69,10 +69,10 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336358,(I Want A) Bicycle Race,Get a new best time on BMX Time Trials Course 8 of 2 mins 10 secs or less using a BMX.,5,,2023-08-23 00:33:21,385,7387,83
 336248,Defying the Laws of Gravity,Beat every 'Sanchez Time Trials' course,10,,2023-08-23 01:22:52,472,7387,84
 336339,She's Got a Chain That It Seems to Me,Get a new best time on Sanchez Time Trials Course 1 of 1 min 35 secs or less using a Sanchez.,5,,2023-08-23 00:49:00,373,7387,85
-336340,Reminds Me of Childhood Memories,Get a new best time on Sanchez Time Trials Course 2 of 1 min 25 secs or less using a Sanchez.,5,,2023-08-23 00:53:58,432,7387,86
+336340,Reminds Me of Childhood Memories,Get a new best time on Sanchez Time Trials Course 2 of 1 min 25 secs or less using a Sanchez.,5,,2023-08-23 00:53:58,433,7387,86
 336341,Where Everything Was as Fresh as the Bright Blue Sky,Get a new best time on Sanchez Time Trials Course 3 of 1 min 45 secs or less using a Sanchez.,5,,2023-08-23 00:58:27,337,7387,87
-336342,Now and Then When I See Her Seat,Get a new best time on Sanchez Time Trials Course 4 of 1 min 5 secs or less using a Sanchez.,5,,2023-08-23 00:59:44,405,7387,88
-336343,She Takes Me Away to That Special Place,Get a new best time on Sanchez Time Trials Course 5 of 1 min 20 secs or less using a Sanchez.,5,,2023-08-23 01:02:17,383,7387,89
+336342,Now and Then When I See Her Seat,Get a new best time on Sanchez Time Trials Course 4 of 1 min 5 secs or less using a Sanchez.,5,,2023-08-23 00:59:44,406,7387,88
+336343,She Takes Me Away to That Special Place,Get a new best time on Sanchez Time Trials Course 5 of 1 min 20 secs or less using a Sanchez.,5,,2023-08-23 01:02:17,384,7387,89
 336344,"And if I Ride Too Long, I'd Probably Break Down and Cry",Get a new best time on Sanchez Time Trials Course 6 of 1 min 55 secs or less using a Sanchez.,5,,2023-08-23 01:04:34,344,7387,90
 336345,Where Do We Go?,Get a new best time on Sanchez Time Trials Course 7 of 1 min 55 secs or less using a Sanchez.,5,,2023-08-23 01:08:15,354,7387,91
 336346,"Oh, Where Do We Go Now?",Get a new best time on Sanchez Time Trials Course 8 of 1 min 55 secs or less using a Sanchez.,5,,2023-08-23 01:10:29,368,7387,92
@@ -80,8 +80,8 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336348,"Now, Now, Now, Now, Now, Now, Now",Get a new best time on Sanchez Time Trials Course 10 of 2 mins 40 secs or less using a Sanchez.,5,,2023-08-23 01:15:43,371,7387,94
 336349,Sweet Bike o' Mine,Get a new best time on Sanchez Time Trials Course 11 of 2 mins 40 secs or less using a Sanchez.,5,,2023-08-23 01:18:35,397,7387,95
 336350,Sweet Dirty Bike,Get a new best time on Sanchez Time Trials Course 12 of 2 mins 35 secs or less using a Sanchez.,5,,2023-08-23 01:22:52,357,7387,96
-336249,I'm a Racing Quad Passing By,Beat every 'Quad Time Trials' course,5,,2023-08-22 07:37:22,487,7387,97
-336359,Revvin' up Your Engine,Get a new best time on Quad Time Trials Course 1 of 1 min 5 secs or less using a Quad.,5,,2023-08-22 07:41:32,363,7387,98
+336249,I'm a Racing Quad Passing By,Beat every 'Quad Time Trials' course,5,,2023-08-22 07:37:22,488,7387,97
+336359,Revvin' up Your Engine,Get a new best time on Quad Time Trials Course 1 of 1 min 5 secs or less using a Quad.,5,,2023-08-22 07:41:32,364,7387,98
 336360,Listen to Her Howlin' Roar,Get a new best time on Quad Time Trials Course 2 of 1 min 2 secs or less using a Quad.,5,,,324,7387,99
 336361,Metal Under Tension,Get a new best time on Quad Time Trials Course 3 of 1 min 5 secs or less using a Quad.,5,,,327,7387,100
 336362,Beggin' You to Touch and Go,Get a new best time on Quad Time Trials Course 4 of 1 min 10 secs or less using a Quad.,5,,,321,7387,101
@@ -94,16 +94,16 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336368,We'll Get There Fast,Get a new best time on Watersports Course 6 of 5 mins 10 secs or less using a Jet Ski.,5,,2023-09-29 01:41:13,230,7387,108
 336369,And Then We'll Take It Slow,Get a new best time on Watersports Course 7 of 4 mins or less using a Jet Ski.,5,,,238,7387,109
 336370,That's Where We Wanna Go,Get a new best time on Watersports Course 8 of 5 mins or less using a Jet Ski.,5,,,221,7387,110
-336245,We Gonna Rock Down to Electric Avenue,Complete all Turismo races,25,,2023-09-12 22:03:34,328,7387,111
+336245,We Gonna Rock Down to Electric Avenue,Complete all Turismo races,25,,2023-09-12 22:03:34,329,7387,111
 336315,"Here She Comes, Full Blast and Top Down",Get a new best time on Turismo - Escobar Run-Way of 2 mins 25 secs,5,,,274,7387,112
 336316,"Hot Shoe, Burnin' Down the Avenue",Get a new best time on Turismo - Downtown Showdown of 2 mins 20 secs,5,,2023-09-12 21:58:32,315,7387,113
 336317,Model Citizen Zero Discipline,Get a new best time on Turismo - Port Sports of 1 min 50 secs,5,,,269,7387,114
 336318,"Ain't Nothin' Like It, Her Shiny Machine",Get a new best time on Turismo - Rum & Salsa Sting of 1 min 45 secs,5,,2026-11-30 21:18:08,289,7387,115
 336319,Got the Feel for the Wheel,Get a new best time on Turismo - Cuban Wheels of 1 min 30 secs,5,,,289,7387,116
-336320,"She's Blinding, I'm Flying",Get a new best time on Turismo - Fools Rush of 1 min 50 secs,5,,2026-11-30 20:48:11,307,7387,117
-336321,Right Behind the Rear-View Mirror Now,Get a new best time on Turismo - High Stakes Highway of 1 min 50 secs,5,,2026-11-30 20:58:25,283,7387,118
-336322,"Got the Feeling, Power Steering",Get a new best time on Turismo - Asphalt Assault of 2 mins 10 secs,5,,,246,7387,119
-336323,"Pistons Popping, Ain't No Stopping Now",Get a new best time on Turismo - Supercharged Circuit of 2 mins 20 secs,5,,2023-09-12 21:37:18,304,7387,120
+336320,"She's Blinding, I'm Flying",Get a new best time on Turismo - Fools Rush of 1 min 50 secs,5,,2026-11-30 20:48:11,308,7387,117
+336321,Right Behind the Rear-View Mirror Now,Get a new best time on Turismo - High Stakes Highway of 1 min 50 secs,5,,2026-11-30 20:58:25,284,7387,118
+336322,"Got the Feeling, Power Steering",Get a new best time on Turismo - Asphalt Assault of 2 mins 10 secs,5,,,247,7387,119
+336323,"Pistons Popping, Ain't No Stopping Now",Get a new best time on Turismo - Supercharged Circuit of 2 mins 20 secs,5,,2023-09-12 21:37:18,305,7387,120
 336252,Pretty in Pink,Complete every checkpoint side mission,25,,2023-09-29 21:05:03,260,7387,121
 336326,Riding in a Material Way,Get a new best time of 2 mins 30 secs or less in Mashin' Up The Mall,5,,,213,7387,122
 336327,Don't Rock the Boat Baby,Get a new best time of 1 min 30 secs or less in Haiti Hover Race,5,,,254,7387,123
@@ -121,7 +121,7 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336250,Don't Stop 'Til You Get a Hole in One,Get at least 900pts on Swinger's Club side mission.,10,,2023-09-06 06:54:35,302,7387,135
 337478,Like Toy Soldiers,Get a 6 stars wanted level (while not on a mission),5,,2023-08-27 13:31:59,397,7387,136
 337479,It's the Eye of the Tiger,"Have 84% accuracy or greater with at least 1,000 bullets shot",5,,2026-11-25 02:54:07,346,7387,137
-337480,"I'm Gonna Go, Go, Go",Perform a 30 seconds wheelie,10,,2023-08-22 08:57:41,456,7387,138
+337480,"I'm Gonna Go, Go, Go",Perform a 30 seconds wheelie,10,,2023-08-22 08:57:41,457,7387,138
 336254,10 Red Balloons,Burst 10 Red Balloons,5,,2023-08-23 02:30:09,707,7387,139
 336255,20 Floating in the Summer Sky,Burst 20 Red Balloons,5,,2023-08-23 02:42:39,645,7387,140
 336256,"30 Panic Bells, It's Red Alert!",Burst 30 Red Balloons,5,,2023-08-23 02:51:33,610,7387,141
@@ -132,17 +132,17 @@ id,titulo,descricao,pontos,tipo,ganha_hc,jogadores_hc,jogadores_total,ordem
 336261,80 Knights of the Air,Burst 80 Red Balloons,5,,2023-08-23 04:00:41,525,7387,146
 336262,90 Scramble in the Summer Sky,Burst 90 Red Balloons,5,,2023-08-23 04:06:16,524,7387,147
 336263,As 99 Red Balloons Go By,Burst 99 Red Balloons,5,,2023-08-23 04:13:21,519,7387,148
-336244,Now in the Street There Is Violence,Complete all 35 rampages,25,,2023-08-24 02:31:51,406,7387,149
+336244,Now in the Street There Is Violence,Complete all 35 rampages,25,,2023-08-24 02:31:51,407,7387,149
 336279,Might as Well Jump,Execute 12 unique jumps,10,,2023-08-23 04:48:25,447,7387,150
 336280,Go Ahead and Jump,Execute 36 unique jumps,25,,2023-08-23 06:07:20,402,7387,151
 336253,In Cars,Seize 32 vehicles for the Civil Asset Forfeiture Impound,25,,2023-09-28 22:15:37,369,7387,152
 336371,Charred Cholo,Get a PP Cholo Sabre after finishing 'Cholo Victory',5,missable,2026-11-30 02:33:40,389,7387,160
-336372,Don't Give It to the Drunkard,Get a BP/PP Barracks OL from 'Truck Stop',4,missable,2026-11-30 02:45:23,354,7387,161
-336373,I Got Protection Now,"Get a PP Admiral from 'Truck Stop', then convert it to a EP/PP Admiral in 'Got Protection?'",10,missable,2026-11-30 03:47:35,319,7387,162
-336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,345,7387,163
+336372,Don't Give It to the Drunkard,Get a BP/PP Barracks OL from 'Truck Stop',4,missable,2026-11-30 02:45:23,355,7387,161
+336373,I Got Protection Now,"Get a PP Admiral from 'Truck Stop', then convert it to a EP/PP Admiral in 'Got Protection?'",10,missable,2026-11-30 03:47:35,320,7387,162
+336374,Fallen For It,Get a H Black Stallion after finishing 'Marked Men',4,missable,2026-11-30 04:15:44,346,7387,163
 336375,'Cause That's My Fun Day,Get a FP/PP Black Quad from 'When Funday Comes',5,missable,2026-11-30 04:40:55,336,7387,164
 336376,Should Have Run When You Could,Get an H Bobcat after finishing 'Takin' Out the White-Trash',5,missable,2026-11-30 05:07:31,351,7387,165
-336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1060,7387,166
+336377,Papá Está Que Quema,Get a FP Cuban Hermes after finishing 'Papi don't Screech',1,missable,2023-08-25 02:34:19,1061,7387,166
 336378,That Ain't Workin',Get a FP Cream Pony from 'Money for Nothing',1,missable,2023-08-24 07:04:50,387,7387,167
 336379,That's the Way You Do It,Get a PP Light Blue Pony after finishing 'Money for Nothing',3,missable,2023-08-24 07:14:32,410,7387,168
 336380,Ebony and White Cream,Get a White Comet after finishing 'Leap and Bound',2,missable,2023-08-25 03:37:54,479,7387,169
